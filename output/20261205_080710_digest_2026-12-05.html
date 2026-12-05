@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lloyd&#x27;s Market Digest · 2026-12-05</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon-16x16.png" />
+  <link rel="shortcut icon" href="../assets/favicon.ico" />
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="437496fb-55fb-49de-a10e-e6f4d61e9a73"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,600;6..72,700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f3f5f8;
+      --surface: #ffffff;
+      --surface-alt: #eef2f7;
+      --ink: #0d1b2a;
+      --ink-soft: #334a62;
+      --line: #d4dde8;
+      --brand: #0f4c81;
+      --brand-strong: #0a3559;
+      --accent: #be8f33;
+      --accent-soft: #f7ecd5;
+      --shadow: 0 18px 45px rgba(13, 27, 42, 0.1);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      font-family: "Manrope", "Avenir Next", "Segoe UI", sans-serif;
+      line-height: 1.6;
+      background:
+        radial-gradient(circle at 0% 0%, rgba(190, 143, 51, 0.18), transparent 36%),
+        radial-gradient(circle at 100% 10%, rgba(15, 76, 129, 0.16), transparent 34%),
+        linear-gradient(180deg, #f7f8fa 0%, #eef2f7 100%);
+    }
+    .page {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 30px 16px 52px;
+    }
+    header {
+      background: linear-gradient(120deg, rgba(10, 53, 89, 0.96), rgba(15, 76, 129, 0.92));
+      color: #f8fbff;
+      padding: 24px 20px;
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      position: relative;
+      overflow: hidden;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      inset: auto -80px -90px auto;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(190, 143, 51, 0.34), transparent 70%);
+      pointer-events: none;
+    }
+    header img {
+      width: 72px;
+      height: 72px;
+      object-fit: contain;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.92);
+      padding: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.65);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+      position: relative;
+      z-index: 1;
+    }
+    header .title-block {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      position: relative;
+      z-index: 1;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.45rem, 2.9vw, 2.2rem);
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+      font-family: "Newsreader", Georgia, serif;
+    }
+    header .meta {
+      color: rgba(236, 243, 250, 0.95);
+      font-size: 14px;
+    }
+    .digest-nav {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .nav-btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13px;
+      color: #ffffff;
+      background: linear-gradient(120deg, var(--brand), var(--brand-strong));
+      border: 1px solid rgba(7, 38, 65, 0.45);
+      padding: 9px 13px;
+      border-radius: 10px;
+      box-shadow: 0 10px 20px rgba(10, 53, 89, 0.18);
+      transition: transform 120ms ease, box-shadow 120ms ease;
+    }
+    .nav-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 13px 26px rgba(10, 53, 89, 0.24);
+    }
+    .nav-btn.nav-home {
+      background: linear-gradient(120deg, #113a5d, #0d2f4b);
+    }
+    .nav-btn.nav-latest {
+      background: linear-gradient(120deg, #7c5c1d, #a97a22);
+      border-color: rgba(124, 92, 29, 0.5);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: minmax(280px, 1.12fr) minmax(0, 0.88fr);
+      gap: 18px;
+      margin-top: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border-radius: 16px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      box-shadow: 0 8px 30px rgba(13, 27, 42, 0.06);
+    }
+    .card h2 {
+      margin-top: 0;
+      font-size: 1.15rem;
+      color: var(--brand-strong);
+      letter-spacing: 0.2px;
+      font-family: "Newsreader", Georgia, serif;
+    }
+    .summary {
+      font-size: 15px;
+      color: var(--ink);
+    }
+    .visual-expand {
+      margin-top: 12px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--surface-alt);
+      overflow: hidden;
+    }
+    .visual-expand summary {
+      cursor: pointer;
+      list-style: none;
+      font-weight: 700;
+      color: var(--brand-strong);
+      font-size: 13px;
+      padding: 10px 12px;
+      border-bottom: 1px solid transparent;
+    }
+    .visual-expand[open] summary {
+      border-bottom-color: var(--line);
+      background: rgba(15, 76, 129, 0.06);
+    }
+    .visual-expand .visual-body {
+      padding: 10px;
+    }
+    .visual-expand img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      display: block;
+    }
+    .visual-expand p {
+      margin: 8px 0 0;
+      font-size: 12px;
+      color: var(--ink-soft);
+    }
+    .themes ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      color: var(--ink-soft);
+    }
+    .themes li {
+      background: var(--surface-alt);
+      border: 1px solid var(--line);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--brand-strong);
+    }
+    .section-title {
+      margin: 26px 0 12px;
+      font-size: 20px;
+      color: var(--ink);
+      font-family: "Newsreader", Georgia, serif;
+    }
+    .story-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+    }
+    .story {
+      background: var(--surface);
+      border-radius: 14px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      box-shadow: 0 5px 14px rgba(13, 27, 42, 0.04);
+    }
+    .story h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+    }
+    .story a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .story a:hover {
+      text-decoration: underline;
+    }
+    .story .meta {
+      font-size: 12px;
+      color: var(--ink-soft);
+      margin-bottom: 8px;
+    }
+    .story .why {
+      font-size: 13px;
+      color: var(--brand);
+      margin-bottom: 8px;
+    }
+    .story ul {
+      padding-left: 18px;
+      margin: 0;
+      color: var(--ink-soft);
+      font-size: 13px;
+    }
+    footer {
+      margin-top: 32px;
+      font-size: 12px;
+      color: var(--ink-soft);
+      text-align: center;
+    }
+    @media (max-width: 860px) {
+      .grid { grid-template-columns: 1fr; }
+      .page { padding: 20px 12px 42px; }
+      header { padding: 20px 16px; }
+    }
+    @media print {
+      body {
+        background: white;
+        color: var(--ink);
+      }
+      header {
+        background: white !important;
+        color: var(--ink) !important;
+        box-shadow: none;
+        border-bottom: 2px solid var(--ink);
+      }
+      .card,
+      .story {
+        box-shadow: none !important;
+        border: 1px solid #ccc !important;
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <img src="London_Lloyds_Market_News_Digest.png" alt="Lloyd's Market Digest logo" />
+      <div class="title-block">
+        <h1>Lloyd's Market Executive Digest</h1>
+        <div class="meta">2026-12-05 · Executive Briefing</div>
+      </div>
+    </header>
+
+    <nav class="digest-nav">
+      <a class="nav-btn nav-home" href="../index.html">Go Back to Home</a>
+      <a class="nav-btn nav-latest" href="digest_2026-12-05.html">Go to the Latest Digest</a>
+    </nav>
+
+    <div class="grid">
+      <section class="card">
+        <h2>Executive summary</h2>
+        <div class="summary">18 highlights selected for 2026-12-05. Sources include: www.businessinsurance.com, www.insurancejournal.com, www.insurancetimes.co.uk, www.reinsurancene.ws.</div>
+        <details class="visual-expand">
+          <summary>View LinkedIn Visual Summary</summary>
+          <div class="visual-body">
+            <img src="{{ linkedin_image_src }}" alt="{{ linkedin_image_alt }}" />
+            <p>Generated from the same day's LinkedIn digest text.</p>
+          </div>
+        </details>
+      </section>
+      <section class="card themes">
+        <h2>Key themes</h2>
+        <ul>
+          <li>Market News</li>
+<li>Reinsurance</li>
+<li>Capital</li>
+<li>Commercial Insurance</li>
+<li>Global Market</li>
+<li>Risk</li>
+        </ul>
+      </section>
+    </div>
+
+    <h2 class="section-title">Highlights</h2>
+    <div class="story-grid">
+      <article class="story"><h3><a href="https://www.reinsurancene.ws/mea-platform-and-wcl-extend-collaboration-to-support-ai-led-operations-across-london-market/">mea Platform and WCL extend collaboration to support AI-led operations across London market - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 0.85</div><div class="why"><strong>Why it matters:</strong> Describes a London market tech collaboration (mea and WCL) affecting underwriting, placement, settlement and claims.</div><ul><li>mea has expanded its collaboration with WCL, integrating WCL’s messaging capabilities, including enabledPlacing, into mea’s AI platform. WCL clients can access mea’s processes while retaining existing connectivity arrangements.</li>
+<li>The integration is intended to bring submissions from digital placement channels and email into a consolidated workflow. mea will organise information and compare submissions with insurers’ underwriting appetite to support responses.</li>
+<li>The offering also connects underwriting with premium accounting, financial settlement and claims administration through WCL’s links to Velonetic bureau services.</li>
+<li>Insurers can take the combined services under one contract or retain their existing WCL connections and commercial terms. The companies say the approach is designed to reduce repeated data handling and preserve existing connectivity investments.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/afdb-launches-7-9m-programme-to-strengthen-climate-resilience-in-sudan/">AfDB launches $7.9m programme to strengthen climate resilience in Sudan - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 0.82</div><div class="why"><strong>Why it matters:</strong> Details on disaster risk financing, drought insurance, and insurance market mechanisms (ARC/ADRiFi) relevant to Lloyd&#x27;s market coverage.</div><ul><li>The African Development Bank Group has launched a $7.9 million programme to help Sudan anticipate climate-related disasters and arrange financing before they occur. The World Food Programme will implement it with the African Risk Capacity Group.</li>
+<li>Of the investment, $5 million is for financial protection: a $2 million contingency fund for localised droughts, $2 million for drought insurance premiums and $1 million for a pilot scheme covering extreme drought events.</li>
+<li>The programme will also strengthen early warning, climate risk assessment, emergency preparedness and institutional capacity, and assess flood risks and possible locally tailored insurance solutions.</li>
+<li>Assistance may include food, water and food vouchers, school feeding and animal fodder. Women, children, smallholder farmers and pastoralists are priority beneficiaries, with communities helping identify vulnerable households.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/nationwide-to-enter-lloyds-with-specialty-insurer-acquisition/">Nationwide to enter Lloyd’s with specialty insurer acquisition - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 0.80</div><div class="why"><strong>Why it matters:</strong> News about Nationwide entering Lloyd&#x27;s market via acquisition.</div><ul><li>Nationwide Mutual Insurance Company has agreed to acquire UK-based Dale Partners Group Ltd. and its subsidiaries to gain a foothold in the Lloyd’s insurance market.</li>
+<li>The acquisition is expected to close in 2027.</li>
+<li>Jersey private equity fund CVC Strategic Opportunities II LP will sell its stake after three years supporting Dale’s specialty insurance expansion.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/04/894621.htm">Woolworths Says 14 Million Australian Customers&#x27; Data Exposed in Cyber Breach</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 0.78</div><div class="why"><strong>Why it matters:</strong> Cyber breach at a major retailer with potential cyber insurance implications for the Lloyd&#x27;s market.</div><ul><li>Woolworths said cybercriminals accessed personal data belonging to 14 million Australian customers and members, including names, dates of birth, addresses, email addresses and phone numbers.</li>
+<li>Details of its Everyday Rewards loyalty programme were also accessed. Woolworths restricted access to the programme’s app and website as a precaution; credit card details, bank information and passwords were not affected.</li>
+<li>New Zealand customers were not affected. Woolworths notified the Australian Cyber Security Centre and the Office of the Australian Information Commissioner.</li>
+<li>The article reports recent cybersecurity incidents at Australian organisations including Origin Energy, Coles, Regis Healthcare and Monash.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/simon-global-group-plans-us-expansion-from-hawaii-base/">Simon Global Group plans US expansion from Hawaii base - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 0.75</div><div class="why"><strong>Why it matters:</strong> Mentions SXG Underwriting as a Lloyd&#x27;s coverholder and SG Re reinsurance, linking to Lloyd&#x27;s market activity.</div><ul><li>Simon Global Group is preparing to enter the U.S. mainland, using Hawaii as its initial base. It has a consulting entity there and is applying for a reinsurance broker licence.</li>
+<li>The group is targeting California, New Jersey and Atlanta, Georgia, citing the established presence of Korean and Japanese companies in those areas. It plans to obtain local licences and recruit locally.</li>
+<li>Founded in Japan in 2010, the group has expanded into Korea, Malaysia, Indonesia and other markets, and has around 150 employees across seven countries and regions.</li>
+<li>Lee Chang-soo, formerly Vice President of DB Insurance, has been appointed President and CEO of Simon Global Insurance Brokerage. Chairman Simon Oh will focus on the group’s overseas network and expansion.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/swiss-re-expects-further-competitive-pressure-at-jan-1-sees-opportunities-to-grow-nat-cat-exposure/">Swiss Re expects further competitive pressure at Jan 1, sees opportunities to grow nat cat exposure - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 0.72</div><div class="why"><strong>Why it matters:</strong> Discusses reinsurance market dynamics, pricing, and nat-cat exposure affecting the Lloyd&#x27;s market.</div><ul><li>Swiss Re’s 2027 targets include a P&amp;C Re combined ratio below 87% and net income above $4.2bn; its 2026 targets are below 85% and $4.5bn respectively. It cited competitive market conditions for the higher combined ratio target.</li>
+<li>CEO Andreas Berger expects further competitive pressure at upcoming renewals, particularly in property catastrophe, but said Swiss Re sees opportunities to grow its natural catastrophe exposure while maintaining underwriting discipline and risk-adequate returns.</li>
+<li>Swiss Re said its gross natural catastrophe exposure grew by around 8% annually over the past five years. Berger described the business as one of its most profitable risk pools over the past decade, with an average nominal combined ratio below 70%.</li>
+<li>For its 2026 portfolio, Swiss Re reported nominal rate declines of around 8% in non-proportional property, increases of 5% in casualty and 1% in specialty. Pricing across its diversified portfolio remained broadly flat through the 2026 renewals.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/fitch-expects-resilient-insurance-markets-across-emerging-emea-in-2027/">Fitch expects resilient insurance markets across emerging EMEA in 2027 - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 0.72</div><div class="why"><strong>Why it matters:</strong> Covers regional insurance market outlooks, profitability, pricing and regulatory trends that impact Lloyd&#x27;s market participants.</div><ul><li>Fitch Ratings expects broadly resilient credit conditions across emerging EMEA insurance markets in 2027, assigning the region a neutral outlook. Türkiye is an exception, with a deteriorating outlook due to continued intense competition and lower expected investment income.</li>
+<li>Weak underwriting, particularly in compulsory motor insurance, is a key challenge. Fitch expects MTPL to remain heavily loss-making in 2027, while more rational pricing in the second half of the year may take time to improve financial results.</li>
+<li>Saudi Arabia’s profitability is expected to improve, supported by motor premium increases, investment income and pricing discipline; UAE profitability is expected to remain broadly stable. In both markets, inflation in claims costs and regional conflict are concerns.</li>
+<li>In Kazakhstan and Uzbekistan, competitive pricing and MTPL losses are expected to constrain underwriting results, with investment income supporting earnings. Kuwait is expected to remain profitable, although limited motor pricing flexibility and the loss of state-sponsored health insurance business may constrain premium growth.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/guarantco-secures-25m-axa-xl-insurance-capacity-via-willis-to-advance-development-finance/">GuarantCo secures $25m AXA XL insurance capacity via Willis to advance development finance - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 0.72</div><div class="why"><strong>Why it matters:</strong> Involves AXA XL&#x27;s UK &amp; Lloyd&#x27;s business and private insurance risk-sharing—of interest to Lloyd&#x27;s market participants.</div><ul><li>GuarantCo, part of PIDG, secured USD 25 million of credit insurance from AXA XL’s UK &amp; Lloyd’s Business through broker Willis.</li>
+<li>The cover applies to a GuarantCo transaction in Nigeria’s agricultural sector, which closed in 2025. GuarantCo transferred USD 25 million of exposure to AXA XL to create capacity for new guarantees.</li>
+<li>The insurance complements development finance institution counter-guarantees, including a USD 100 million arrangement with the Swedish International Development Cooperation Agency (Sida).</li>
+<li>GuarantCo and AXA XL said the transaction demonstrates a risk-sharing model that they believe could be scaled to support further private insurer participation in development finance.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/04/894652.htm">Markets/Coverages: Howden Offers Critical Infrastructure Cover for War Exclusion Gaps</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 0.72</div><div class="why"><strong>Why it matters:</strong> Discusses a new insurance wording by Howden addressing war/political violence gaps for critical infrastructure, a topic in Lloyd&#x27;s market coverage.</div><ul><li>Howden has launched specialist insurance wording intended to address potential gaps in conventional war and political violence cover for critical infrastructure.</li>
+<li>The wording removes the Five Powers exclusion and expands sabotage to include deliberate destructive activity involving foreign powers, intelligence services and their agents.</li>
+<li>It is designed for declared onshore, offshore and subsea property, including cables, pipelines and offshore installations, subject to agreed risk details.</li>
+<li>The policy also includes bespoke provisions covering repair and reinstatement, declared asset values and claim notification.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/gilroy-garlic-festival-security-company-must-face-lawsuits-over-mass-shooting-court-rules/">Gilroy Garlic Festival security company must face lawsuits over mass shooting, court rules - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 0.72</div><div class="why"><strong>Why it matters:</strong> Covers liability risk and potential underwriting implications for security contractors, relevant to Lloyd&#x27;s market risk.</div><ul><li>A California appeals court ruled that First Alarm Security &amp; Patrol must face lawsuits brought by survivors and victims’ families over the 2019 Gilroy Garlic Festival shooting, reversing a lower court’s summary judgment in the company’s favour.</li>
+<li>The court said First Alarm had not shown that its contract excluded the section of perimeter fence where the gunman is believed to have entered. It said a jury could find that careless patrolling made the festival a softer target.</li>
+<li>The court affirmed summary judgments for the City of Gilroy and the Gilroy Garlic Festival Association, finding the association had no duty to harden the temporary festival perimeter against an unknown shooter.</li>
+<li>The festival, where three people were killed and 17 wounded, was cancelled indefinitely in 2022, with organisers citing pandemic uncertainty and the city’s insurance requirements. It returned in 2025 after organisers said insurance costs had declined.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/california-mexico-flood-losses-could-reach-hundreds-of-millions/">California, Mexico flood losses could reach hundreds of millions - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 0.72</div><div class="why"><strong>Why it matters:</strong> Discusses catastrophe losses and insured vs uninsured exposure in California/Mexico, informing Lloyd&#x27;s market risk and re/insurance considerations.</div><ul><li>Flooding and landslides in Southern California and western Mexico could cause hundreds of millions of dollars in economic losses, but insured losses are expected to be substantially lower, Aon said.</li>
+<li>The National Flood Insurance Program take-up rate is below 2% in affected Southern California counties, according to Marsh Re, indicating a significant protection gap for homes and businesses.</li>
+<li>A storm on 1 December brought heavy rain, flooding and strong winds to areas including Ventura and Los Angeles counties and Tijuana. A levee breach near California State University Channel Islands flooded homes and damaged farm infrastructure on the Oxnard Plain.</li>
+<li>Rainfall over areas affected by the 2025 Palisades and Eaton fires increased flood and debris-flow risks downstream. Marsh Re also cited the likelihood of a wetter-than-normal winter and the risk of further heavy rainfall and flash flooding.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/hamilton-re-promotes-jeremy-holding-parsons-to-head-of-specialty-reinsurance/">Hamilton Re promotes Jeremy Holding-Parsons to Head of Specialty Reinsurance - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 0.65</div><div class="why"><strong>Why it matters:</strong> Leadership appointment in a Bermuda-based specialty reinsurance platform; pertinent to reinsurance market coverage.</div><ul><li>Hamilton Insurance Group has promoted Jeremy Holding-Parsons to SVP, Head of Specialty Reinsurance at Hamilton Re, subject to Bermuda immigration approval.</li>
+<li>He will report to Susan Steinhoff, Hamilton Re’s Chief Underwriting Officer.</li>
+<li>Holding-Parsons joined Hamilton in October 2025 as Vice President of Specialty Reinsurance. His experience includes specialty underwriting, portfolio development and team leadership.</li>
+<li>Before joining Hamilton, he spent six years at AXA XL Re, most recently as Senior Specialty Underwriter, and five years at Sompo International Re as an Aviation Underwriter.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/reinsurers-face-narrower-margin-for-error-ahead-of-1-1-as-property-softening-continues-am-bests-lagomarsino/">Reinsurers face narrower margin for error ahead of 1.1 as property softening continues: AM Best’s Lagomarsino - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 0.65</div><div class="why"><strong>Why it matters:</strong> Discusses global non-life reinsurance market dynamics and January 1, 2027 renewals—factors impacting Lloyd&#x27;s capacity and pricing.</div><ul><li>AM Best maintained a stable outlook for global non-life reinsurance, citing record capital and continued discipline on treaty structures, while warning that the margin for error has narrowed.</li>
+<li>Property rates are expected to keep softening in 2027, but at a slower pace. Pressure is concentrated on loss-free accounts and higher layers; treaty terms and attachment points have largely held.</li>
+<li>US casualty remains a key pressure, with social inflation and litigation funding driving loss-cost severity. Reinsurers have cut capacity, reduced ceding commissions and sought stronger excess-of-loss pricing on a cedent-specific basis.</li>
+<li>Dedicated reinsurance capital is projected to rise 6% to a record $705 billion by year-end 2026, supported by retained earnings and growth in alternative capital. AM Best expects reinsurers to favour profitability over top-line growth.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/reinsurance-news/page/2946/">Reinsurance News archive - page 2946</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 0.65</div><div class="why"><strong>Why it matters:</strong> Contains Lloyd&#x27;s market update (Lloyd&#x27;s index on hold) within broader reinsurance news.</div><ul><li>The excerpt is a collection of headlines and brief summaries, rather than full articles, so it lacks detail.</li>
+<li>Swiss Re reported first-half 2016 net income of €486.1 million, down from €531.9 million a year earlier; gross premiums also declined.</li>
+<li>A parametric disaster insurance programme for farmers in China, backed by Swiss Re, was launched to cover flood, excessive rain and drought.</li>
+<li>Aon reported second-quarter net revenue down 1% to $2.8 billion, while organic revenue rose 3%.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancetimes.co.uk/news/high-five-catch-up-on-the-biggest-stories-this-week/1460516.article">High Five: Catch up on the biggest stories this week</a></h3><div class="meta">Source: www.insurancetimes.co.uk · Score: 0.65</div><div class="why"><strong>Why it matters:</strong> Covers London market players and issues affecting the Lloyd&#x27;s market (reinsurers, brokers, market events).</div><ul><li>The Insurance Times Awards recognised winners across 37 categories, spanning commercial and personal lines, broking, underwriting, claims, innovation, professional development and fraud mitigation.</li>
+<li>Biba will seek a replacement provider for its transportation insurance scheme after MR Ratcliffe Consultants, trading as Ratcliffes Insurance Brokers, entered administration and ceased trading.</li>
+<li>HDI Global UK and Ireland appointed Jenni Bell as property underwriting manager and Jack Craker as senior property underwriter; both were due to start on 7 December 2026.</li>
+<li>Climate campaign group Boycott Bloody Insurance protested in London on 1 December, urging Munich Re to rule out underwriting LNG expansion in Papua New Guinea.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/the-bi-top-10-for-the-week-of-nov-30-2026/">The BI Top 10 for the week of Nov. 30, 2026 - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 0.65</div><div class="why"><strong>Why it matters:</strong> Mentions Lloyd’s in related news; context includes Lloyd’s market activities.</div><ul><li>Business Insurance’s most-read stories for the week of 30 November 2026 included coverage of Warren Buffett’s insurance and reinsurance legacy.</li>
+<li>The weekly top 10 also covered EPIC appointing three regional presidents, Zurich hiring a group captives executive, cyber firms turning away hack victims amid a surge in AI-powered attacks, and a stable commercial lines outlook despite headwinds.</li>
+<li>Other stories in the top 10 addressed insurance questions after a parade postponement, workers’ compensation exclusivity, Marsh Re’s new North America chief actuary and child abuse claims affecting child welfare agencies.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/as-pressures-mount-european-insurers-to-remain-resilient/">As pressures mount, European insurers to remain ‘resilient’ - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 0.65</div><div class="why"><strong>Why it matters:</strong> Covers European insurer market conditions and UK capacity/competition relevant to Lloyd&#x27;s market dynamics.</div><ul><li>Fitch Ratings expects European insurers to remain resilient in 2027 despite geopolitical conflict, higher natural catastrophe losses and competitive pressures.</li>
+<li>French non-life insurers face political and sovereign uncertainty; Italy’s non-life sector faces more frequent weather-related losses and rising claims costs.</li>
+<li>Additional capacity in the UK non-life market is expected to intensify competition, curb revenue growth and push up combined ratios.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/n-j-bill-would-extend-parkinsons-disease-presumptions-to-first-responders/">N.J. bill would extend Parkinson’s disease presumptions to first responders - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 0.62</div><div class="why"><strong>Why it matters:</strong> Regulatory change on workers&#x27; comp/presumptions for first responders could affect claims costs and underwriting.</div><ul><li>New Jersey lawmakers will consider A.B. 5910 during the 2026–27 legislative session; the bill text is not yet available.</li>
+<li>The proposal would presume accidental disability for EMTs, police officers and paid firefighters diagnosed with Parkinson’s disease, and workers’ compensation eligibility for certain volunteer firefighters with the disease.</li>
+<li>The presumptions could make it easier for qualifying first responders to obtain benefits by shifting the burden of proving a connection between Parkinson’s disease and their service.</li></ul></article>
+    </div>
+
+    <footer>Generated 2026-12-05T08:07:10Z. Daily digest of public sources; links included for attribution.</footer>
+  </div>
+</body>
+</html>
