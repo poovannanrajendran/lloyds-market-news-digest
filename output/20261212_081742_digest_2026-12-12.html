@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lloyd&#x27;s Market Digest · 2026-12-12</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon-16x16.png" />
+  <link rel="shortcut icon" href="../assets/favicon.ico" />
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="437496fb-55fb-49de-a10e-e6f4d61e9a73"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,600;6..72,700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f3f5f8;
+      --surface: #ffffff;
+      --surface-alt: #eef2f7;
+      --ink: #0d1b2a;
+      --ink-soft: #334a62;
+      --line: #d4dde8;
+      --brand: #0f4c81;
+      --brand-strong: #0a3559;
+      --accent: #be8f33;
+      --accent-soft: #f7ecd5;
+      --shadow: 0 18px 45px rgba(13, 27, 42, 0.1);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      font-family: "Manrope", "Avenir Next", "Segoe UI", sans-serif;
+      line-height: 1.6;
+      background:
+        radial-gradient(circle at 0% 0%, rgba(190, 143, 51, 0.18), transparent 36%),
+        radial-gradient(circle at 100% 10%, rgba(15, 76, 129, 0.16), transparent 34%),
+        linear-gradient(180deg, #f7f8fa 0%, #eef2f7 100%);
+    }
+    .page {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 30px 16px 52px;
+    }
+    header {
+      background: linear-gradient(120deg, rgba(10, 53, 89, 0.96), rgba(15, 76, 129, 0.92));
+      color: #f8fbff;
+      padding: 24px 20px;
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      position: relative;
+      overflow: hidden;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      inset: auto -80px -90px auto;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(190, 143, 51, 0.34), transparent 70%);
+      pointer-events: none;
+    }
+    header img {
+      width: 72px;
+      height: 72px;
+      object-fit: contain;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.92);
+      padding: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.65);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+      position: relative;
+      z-index: 1;
+    }
+    header .title-block {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      position: relative;
+      z-index: 1;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.45rem, 2.9vw, 2.2rem);
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+      font-family: "Newsreader", Georgia, serif;
+    }
+    header .meta {
+      color: rgba(236, 243, 250, 0.95);
+      font-size: 14px;
+    }
+    .digest-nav {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .nav-btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13px;
+      color: #ffffff;
+      background: linear-gradient(120deg, var(--brand), var(--brand-strong));
+      border: 1px solid rgba(7, 38, 65, 0.45);
+      padding: 9px 13px;
+      border-radius: 10px;
+      box-shadow: 0 10px 20px rgba(10, 53, 89, 0.18);
+      transition: transform 120ms ease, box-shadow 120ms ease;
+    }
+    .nav-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 13px 26px rgba(10, 53, 89, 0.24);
+    }
+    .nav-btn.nav-home {
+      background: linear-gradient(120deg, #113a5d, #0d2f4b);
+    }
+    .nav-btn.nav-latest {
+      background: linear-gradient(120deg, #7c5c1d, #a97a22);
+      border-color: rgba(124, 92, 29, 0.5);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: minmax(280px, 1.12fr) minmax(0, 0.88fr);
+      gap: 18px;
+      margin-top: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border-radius: 16px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      box-shadow: 0 8px 30px rgba(13, 27, 42, 0.06);
+    }
+    .card h2 {
+      margin-top: 0;
+      font-size: 1.15rem;
+      color: var(--brand-strong);
+      letter-spacing: 0.2px;
+      font-family: "Newsreader", Georgia, serif;
+    }
+    .summary {
+      font-size: 15px;
+      color: var(--ink);
+    }
+    .visual-expand {
+      margin-top: 12px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--surface-alt);
+      overflow: hidden;
+    }
+    .visual-expand summary {
+      cursor: pointer;
+      list-style: none;
+      font-weight: 700;
+      color: var(--brand-strong);
+      font-size: 13px;
+      padding: 10px 12px;
+      border-bottom: 1px solid transparent;
+    }
+    .visual-expand[open] summary {
+      border-bottom-color: var(--line);
+      background: rgba(15, 76, 129, 0.06);
+    }
+    .visual-expand .visual-body {
+      padding: 10px;
+    }
+    .visual-expand img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      display: block;
+    }
+    .visual-expand p {
+      margin: 8px 0 0;
+      font-size: 12px;
+      color: var(--ink-soft);
+    }
+    .themes ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      color: var(--ink-soft);
+    }
+    .themes li {
+      background: var(--surface-alt);
+      border: 1px solid var(--line);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--brand-strong);
+    }
+    .section-title {
+      margin: 26px 0 12px;
+      font-size: 20px;
+      color: var(--ink);
+      font-family: "Newsreader", Georgia, serif;
+    }
+    .story-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+    }
+    .story {
+      background: var(--surface);
+      border-radius: 14px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      box-shadow: 0 5px 14px rgba(13, 27, 42, 0.04);
+    }
+    .story h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+    }
+    .story a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .story a:hover {
+      text-decoration: underline;
+    }
+    .story .meta {
+      font-size: 12px;
+      color: var(--ink-soft);
+      margin-bottom: 8px;
+    }
+    .story .why {
+      font-size: 13px;
+      color: var(--brand);
+      margin-bottom: 8px;
+    }
+    .story ul {
+      padding-left: 18px;
+      margin: 0;
+      color: var(--ink-soft);
+      font-size: 13px;
+    }
+    footer {
+      margin-top: 32px;
+      font-size: 12px;
+      color: var(--ink-soft);
+      text-align: center;
+    }
+    @media (max-width: 860px) {
+      .grid { grid-template-columns: 1fr; }
+      .page { padding: 20px 12px 42px; }
+      header { padding: 20px 16px; }
+    }
+    @media print {
+      body {
+        background: white;
+        color: var(--ink);
+      }
+      header {
+        background: white !important;
+        color: var(--ink) !important;
+        box-shadow: none;
+        border-bottom: 2px solid var(--ink);
+      }
+      .card,
+      .story {
+        box-shadow: none !important;
+        border: 1px solid #ccc !important;
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <img src="London_Lloyds_Market_News_Digest.png" alt="Lloyd's Market Digest logo" />
+      <div class="title-block">
+        <h1>Lloyd's Market Executive Digest</h1>
+        <div class="meta">2026-12-12 · Executive Briefing</div>
+      </div>
+    </header>
+
+    <nav class="digest-nav">
+      <a class="nav-btn nav-home" href="../index.html">Go Back to Home</a>
+      <a class="nav-btn nav-latest" href="digest_2026-12-12.html">Go to the Latest Digest</a>
+    </nav>
+
+    <div class="grid">
+      <section class="card">
+        <h2>Executive summary</h2>
+        <div class="summary">40 highlights selected for 2026-12-12. Sources include: newsnow.co.uk, www.artemis.bm, www.bankofengland.co.uk, www.businessinsurance.com, www.insurancejournal.com.</div>
+        <details class="visual-expand">
+          <summary>View LinkedIn Visual Summary</summary>
+          <div class="visual-body">
+            <img src="{{ linkedin_image_src }}" alt="{{ linkedin_image_alt }}" />
+            <p>Generated from the same day's LinkedIn digest text.</p>
+          </div>
+        </details>
+      </section>
+      <section class="card themes">
+        <h2>Key themes</h2>
+        <ul>
+          <li>Commercial Insurance</li>
+<li>Global Market</li>
+<li>Risk</li>
+<li>Market News</li>
+<li>Capital</li>
+<li>Reinsurance</li>
+        </ul>
+      </section>
+    </div>
+
+    <h2 class="section-title">Highlights</h2>
+    <div class="story-grid">
+      <article class="story"><h3><a href="https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/funded-reinsurance-policy-statement">PS23/26 – Funded reinsurance</a></h3><div class="meta">Source: www.bankofengland.co.uk · Score: 296.12</div><ul><li>The PRA’s final policy addresses risks from the growth of funded reinsurance, including the potential for concentrated counterparty exposures and simultaneous reinsurer financial strains that could lead to widespread recapture of liabilities, affecting firms, financial stability and policyholder protection.</li>
+<li>The policy retains a counterparty default adjustment approach using the financial fundamental spread and the criteria for upward credit-quality notches. It raises the maximum from three to four, adding a notch for funds-withheld arrangements where the cedant has legal title to the collateral assets.</li>
+<li>The final policy retains exemptions for certain intra-group arrangements and a savings provision for arrangements where all risks were transferred to the reinsurer on or before 30 September 2026. It also extends the period for firms to complete Part VII transfers to three years.</li>
+<li>The rules will take effect on 1 July 2027. The PRA says the policy is intended to support the long-term resilience of the UK life insurance sector and to provide a proportionate, risk-sensitive approach.</li></ul></article>
+<article class="story"><h3><a href="https://www.bankofengland.co.uk/prudential-regulation/publication/2024/july/funded-reinsurance-implementation-approach">SS5/24 – Funded reinsurance</a></h3><div class="meta">Source: www.bankofengland.co.uk · Score: 121.77</div><ul><li>The PRA’s supervisory statement sets expectations for UK life insurers acting as cedants in funded reinsurance arrangements, supplementing existing requirements rather than replacing them.</li>
+<li>The PRA highlights risks from potentially underestimated counterparty exposures, complex arrangements and uncertainty over whether management actions would work under stress. It also warns that funded reinsurance can create material uncertainty around collateral quality, liability valuation, contract recapture and multiple counterparty failures.</li>
+<li>Firms are expected to assess and manage funded reinsurance risks, with particular focus on whole-tail risk, which the PRA describes as involving infrequent but very large losses. The PRA expects firms to be prudent when recognising diversification benefits given uncertainty about potential losses.</li>
+<li>The statement covers ongoing risk management, solvency capital requirement calculations, decisions on new arrangements and the calculation of the Counterparty Default Adjustment. The PRA may review firms’ practices through supervisory meetings or Skilled Persons reviews, and will monitor market developments.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/colorado-court-overturns-145-million-comp-bad-faith-verdict/">Colorado court overturns $145 million comp bad faith verdict - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 15.47</div><ul><li>Colorado’s Court of Appeals unanimously overturned a jury’s approximately $145 million bad faith award against Berkshire Hathaway workers compensation insurer NorGUARD and ordered a new trial.</li>
+<li>The case concerned painter Fermin Salguero-Quijada, who suffered severe injuries in a 2021 ladder fall. NorGUARD initially denied his claim while investigating his employer; an administrative law judge later found the insurer responsible for his medical treatment.</li>
+<li>The court rejected NorGUARD’s argument that expert testimony on insurance industry standards was required to establish bad faith. It ruled that jurors should have been told to exclude economic losses from awards for physical impairment and disfigurement, as they had heard evidence about medical, rehabilitation and lifetime-care costs.</li>
+<li>The court said damages could be awarded if an insurer’s bad faith worsened an existing permanent injury, but did not address NorGUARD’s argument that the award was excessive.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/nephila-soft-closes-cat-platform-to-new-investors-for-2027-still-expects-flat-deployable-capital/">Nephila soft-closes cat platform to new investors for 2027, still expects flat deployable capital - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 14.81</div><ul><li>Nephila Capital has soft-closed its catastrophe-focused platform to new investors for the 1 January 2027 subscription date, citing softer pricing and its responsibility to existing investors.</li>
+<li>The firm expects total deployable capital across the platform to be broadly flat in 2027 compared with 2026, after returning profits from 2026 and deferring new subscriptions.</li>
+<li>CEO Jessica Laird said Nephila’s countercyclical approach involves taking more risk when pricing is strong and reducing risk as markets soften; the firm expects lower portfolio risk in 2027 and may deploy less capital than planned if opportunities do not meet its pricing requirements.</li>
+<li>Nephila said it engaged existing investors on 2027 allocations after wind season, sharing its outlook for softer pricing and discussing expected returns relative to investors’ cost of capital.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/principal-financial-outage-disrupts-retirement-plan-access-at-several-companies/">Principal Financial outage disrupts retirement plan access at several companies - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 13.92</div><ul><li>A multi-day outage at Principal Financial Group prompted several companies, including McCormick, to temporarily restrict employees from changing their retirement accounts. The blackout periods began on 2 December and will end when Principal deems the environment secure.</li>
+<li>Principal said it took customer-facing systems offline as a precaution after identifying suspicious activity in its technology environment. It said retirement savings remained invested and secure, insurance cover remained in place, and claims were being processed, with some potential delays.</li>
+<li>Other companies reporting blackout periods included American Express, Casey’s General Stores, First Community Bankshares and Fidelity National Financial. Casey’s said Principal had not provided an expected date for restoring normal account services.</li>
+<li>Principal provided workplace savings and retirement products to more than 42,000 defined-contribution plans, covering about 11.3 million eligible participants at the end of 2025. Evercore analysts said it was too early to assess possible effects on net flows or plan departures.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/11/895511.htm">UK Bosses Bring Forward Lay-Off Plans Before New Employment Rules Start</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 13.60</div><ul><li>Almost 24,000 employees were identified as at risk of redundancy in the first three weeks of November, nearly 3,000 more than in the same period last year and on course for the highest November total in at least seven years. Insolvency Service figures may understate the number because employers need only report planned cuts of 20 or more workers at one site.</li>
+<li>Business groups and employment lawyers say some redundancies planned for 2027 are being brought forward ahead of Employment Rights Act changes due on 1 January. These will let workers challenge dismissals after six months’ service rather than two years and remove the £123,000 cap on unfair-dismissal awards.</li>
+<li>Employers cite rising employment costs, including higher National Insurance Contributions, and concerns about employment tribunal waiting times and legal costs. The article also reports that firms are reviewing staffing and roles as they adapt to AI, particularly in financial services.</li>
+<li>A Chartered Management Institute survey found that one in five managers were reviewing new employees’ performance sooner than before, up from one in ten in April; 15% were cutting probation periods, almost three times the earlier share.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/court-rules-comp-insurer-must-be-allowed-to-challenge-causation/">Court rules comp insurer must be allowed to challenge causation - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 13.12</div><ul><li>New York’s Appellate Division, Third Department, unanimously overturned a Workers’ Compensation Board decision assigning Starr Indemnity &amp; Liability responsibility for a construction worker’s shoulder injuries.</li>
+<li>The worker alleged that repetitive construction activities caused occupational disease in both shoulders. The claim was initially established against another employer and insurer; the board later designated Interstate Drywall and Starr based on the worker’s employment history.</li>
+<li>The appeals court ruled that Starr, which joined the case after the claim was established, must be allowed to challenge causation, present evidence and cross-examine the worker’s treating physician.</li>
+<li>The court remanded the case to the board for further proceedings.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/carnival-to-pay-10-1-million-penalty-over-cruise-ship-pollution-violations-doj-says/">Carnival to pay $10.1 million penalty over cruise ship pollution violations, DoJ says - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 13.03</div><ul><li>Carnival Corporation agreed to pay a $10.1 million civil penalty and introduce fleet-wide corrective procedures over cruise ship pollution violations, according to the US Justice Department and EPA.</li>
+<li>The agencies said violations occurred thousands of times between 2017 and 2025 across 88 ships, including illegal wastewater discharges and failures to monitor and report as required.</li>
+<li>The settlement covers Carnival ships operating in US waters and requires a two-year compliance programme. Non-compliant vessels must stop discharging specified washwater and other wastewater until they meet EPA permit requirements.</li>
+<li>The agreement includes stipulated penalties for future non-compliance. It is open for public comment for 30 days and requires approval by a federal judge in the Southern District of Texas.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/attachment-discipline-third-party-capital-key-to-protecting-2027-reinsurer-profits-morningstar-dbrs/">Attachment discipline, third-party capital key to protecting 2027 reinsurer profits: Morningstar DBRS - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 11.37</div><ul><li>Morningstar DBRS says 2027 is likely to test reinsurers’ earnings power rather than their capital strength, as catastrophe losses may return closer to historical averages and property catastrophe rates continue to soften.</li>
+<li>Global insured catastrophe losses were about $92 billion in the first nine months of 2026, the lowest nine-month total since 2019. Secondary perils accounted for most losses; severe convective storms in North America and Europe made up over 50% of the total.</li>
+<li>The agency expects property catastrophe rates to fall by at least 10% at the January 2027 renewals, following declines of about 12% at January 2026 renewals and 20% at mid-year 2026 renewals.</li>
+<li>Global reinsurance capital reached a record $688 billion in the first half of 2026, while third-party capital rose 9% to $147 billion. Alternative capital has also expanded into casualty reinsurance through sidecars.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ascot-names-bermuda-ceo-reinsurance-head/">Ascot names Bermuda CEO, reinsurance head - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 11.13</div><ul><li>Ascot Group appointed Michael Watkins CEO of its Bermuda operation, responsible for strategy, underwriting performance and growth across the Bermuda platform. He will report to Elizabeth Johnson, president of specialty insurance and reinsurance.</li>
+<li>Ascot appointed Charles Craigs head of reinsurance, Bermuda. Reporting to Watkins, he will oversee property, casualty, marine and energy, and specialty treaty lines.</li>
+<li>Both appointments are subject to regulatory approval. Watkins most recently served as Ascot’s head of office in Bermuda; Craigs joined the company in 2024 as managing principal.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/katsuyuki-tajiri-to-lead-sompo-holdings-as-group-ceo-shinichi-hara-named-cfo/">Katsuyuki Tajiri to lead Sompo Holdings as Group CEO, Shinichi Hara named CFO - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 10.65</div><ul><li>Sompo Holdings has appointed Katsuyuki Tajiri as Group CEO and Shinichi Hara as Group CFO, effective 1 April 2027, subject to regulatory approval.</li>
+<li>Tajiri will succeed Mikio Okumura, who leaves the CEO role on 31 March 2027 after 37 years with Sompo and becomes Non-Executive Chairman and Senior Executive Advisor the following day. They will work together during the transition.</li>
+<li>Hara, currently Group CHRO, has nearly four decades of experience at Sompo, including more than two decades in finance-related roles. Yutaka Tokimasa, formerly Global CHRO at Medley, Inc., will succeed him as Group CHRO.</li>
+<li>Yohei Namiki, previously Deputy CEO, has been named CEO of Sompo Wellbeing, succeeding Yasuhiro Oba, who is retiring after nearly 40 years with the company. Sompo Wellbeing offers products and services covering health, retirement security and nursing care.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/kodak-goes-back-to-the-future-to-protect-records-from-cyberattacks/">Kodak goes back to the future to protect records from cyberattacks - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 10.57</div><ul><li>Kodak plans to resume producing microfilm in 2027, offering it as an analogue way to protect critical records from digital threats.</li>
+<li>The company says its newly formulated products can preserve documents for centuries and are intended for government agencies, universities, libraries and other organisations.</li>
+<li>Microfilm requires no electricity, does not depend on changing computer hardware and can preserve original records that cannot be digitally altered.</li>
+<li>The article says organisations are considering hybrid records management that combines digital technology with analogue backups amid concerns about AI-powered cyberattacks and vulnerable digital storage.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/guideone-names-general-counsel-as-ceo/">GuideOne names general counsel as CEO - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 10.55</div><ul><li>GuideOne Insurance named Travis Sheets president and CEO, effective 14 December 2026. He succeeds Ken Cadematori, who told the board earlier this year that he planned to retire.</li>
+<li>Sheets joined GuideOne in 2024 as senior vice-president, general counsel and secretary. He previously held legal roles at BH Companies, American Equity Investment Life Insurance and HNI.</li>
+<li>Cadematori will advise Sheets during the leadership transition.</li>
+<li>GuideOne is a specialty mutual insurer based in West Des Moines, Iowa, founded in 1947. It specialises in property and casualty cover for religious organisations and nonprofit and human services organisations.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/florida-citizens-may-call-1-525bn-of-everglades-re-ii-2025-1-cat-bonds-early/">Florida Citizens may call $1.525bn of Everglades Re II 2025-1 cat bonds early - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 10.21</div><ul><li>Florida Citizens is considering calling the $1.525 billion Everglades Re II Ltd. Series 2025-1 catastrophe bonds early in 2027, ahead of renewals, to bring its risk-transfer protection back towards the 1-in-100-year probable maximum loss level.</li>
+<li>The insurer’s projected exposure has fallen from about $129 billion for 2026 to $53.4 billion at year-end 2026, with a further decline of more than 12% to $46.85 billion projected for 2027. Its current risk-transfer tower is estimated to cover up to a 1-in-178-year event.</li>
+<li>Florida Citizens has $2.125 billion of catastrophe bonds in force, none scheduled to mature in 2027. If the 2025-1 bonds are redeemed early, $600 million of 2026-1 catastrophe bond coverage would remain.</li>
+<li>The latest estimate puts the 1-in-100-year probable maximum loss at about $4 billion. Board discussions indicated that around $650 million of traditional reinsurance might be targeted for purchase in 2027; the article says the precise adjustments to the risk-transfer programme remain to be clarified.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/the-bi-top-10-for-the-week-of-dec-7-202/">The BI Top 10 for the week of Dec. 7, 2026 - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 9.93</div><ul><li>A story about a reinsurer affected by a recent surge in cyberattacks was the most-read article on Business Insurance’s website during the week of 7 December 2026.</li>
+<li>The weekly top 10 also included stories on Aon’s profit-margin forecast following its USI acquisition, CFC hiring a former Markel executive and an appeal involving AssuredPartners and a former broker.</li>
+<li>Other featured stories covered Marsh’s appointments and a construction excess-casualty facility, Lockton’s claims appointment, and Congress approving a seven-year TRIA extension.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/australian-small-businesses-urged-to-strengthen-cyber-resilience-as-attacks-escalate-ica/">Australian small businesses urged to strengthen cyber resilience as attacks escalate: ICA - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 9.47</div><ul><li>The Insurance Council of Australia (ICA) is urging small and medium-sized enterprises to review their cyber resilience and consider whether cyber insurance is appropriate, following cyber incidents affecting Australian businesses and government departments.</li>
+<li>The ICA says smaller businesses may be particularly exposed because they often have fewer resources to prevent, manage and recover from attacks. It also notes that AI can enable more automated and sophisticated attacks.</li>
+<li>Australia’s Signals Directorate reported an average self-reported cybercrime cost of USD $55,400 per report for small businesses in 2025–26. APRA figures show approximately 28,000 cyber risks were insured in the year to June 2026, while comprehensive data on SME coverage remains limited.</li>
+<li>Depending on the policy, cyber insurance may help cover incident response, system and data restoration, business interruption and third-party liabilities, and may provide specialist response teams and legal assistance. The ICA stresses that insurance should complement security measures such as multi-factor authentication, secure backups, software updates and staff training.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/portfolio-optimisation-will-define-2027-warns-westfield-specialtys-macdonald/">Portfolio optimisation will define 2027, warns Westfield Specialty’s MacDonald - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 9.00</div><ul><li>Ross MacDonald of Westfield Specialty International expects portfolio optimisation to become a baseline requirement for casualty underwriting success in 2027, amid sustained rate reductions in 2026 and inflationary pressure on long-tail claims costs.</li>
+<li>He said insurers will need strong data, a clear understanding of portfolio composition and disciplined capacity deployment to sustain underwriting profitability; intense competition could tempt some to loosen underwriting discipline.</li>
+<li>MacDonald expects broker facilities and portfolio underwriting to keep evolving. He described a “squeezed middle”, with capacity increasingly concentrated among lead markets and established facilities, and said carriers are likely to apply tighter selection criteria to broker-led arrangements.</li>
+<li>He said successful facilities need balanced portfolios with sufficient scale and breadth, strong data and high participation, and should focus on portfolio optimisation rather than premium growth.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/storms-topple-buildings-kill-at-least-11/">Storms topple buildings, kill at least 11 - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 9.00</div><ul><li>Severe storms, reported to have been intensified by El Niño, swept through Asunción, Paraguay, on Wednesday, collapsing buildings and killing at least 11 people.</li>
+<li>More than 200 fallen trees across the metropolitan area brought down power lines, blocked flooded roads and disrupted traffic.</li>
+<li>The storms cut power to most of the capital. President Pedro Alliana declared a 30-day state of emergency.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/turkey-sets-tougher-rules-for-reinsurers/">Turkey sets tougher rules for reinsurers - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 8.87</div><ul><li>From 1 January 2027, Turkey will require reinsurers to meet tougher financial and technical criteria, according to Global Reinsurance.</li>
+<li>Requirements include at least $150 million in annual premiums, $100 million in equity, a two-year operating history and an investment-grade rating from one of five recognised agencies.</li>
+<li>The article says the rules could reshape treaty placements as the market approaches renewals.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/korea-qatar-sign-reinsurance-agreement-for-overseas-projects/">Korea, Qatar sign reinsurance agreement for overseas projects - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 8.85</div><ul><li>Korea Trade Insurance Corporation and Qatar Development Bank signed a reinsurance agreement to share risks on large overseas projects involving companies from both countries.</li>
+<li>The agreement aims to help Korean companies secure overseas contracts in defence, energy and infrastructure.</li>
+<li>The excerpt provides no further details on the agreement’s terms or coverage.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/changi-airport-breach-exposes-passengers-data/">Changi Airport breach exposes passengers’ data - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 8.72</div><ul><li>Singapore’s Changi Airport is investigating a data breach that occurred on 6 December.</li>
+<li>The breach exposed personal information linked to flight bookings, including passport details for about 1.7 million passengers.</li>
+<li>The airport said intruders accessed a cloud environment hosting its support systems.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/calidris-marks-market-entry-with-sidecar-transaction-and-leadership-expansion/">Calidris marks market entry with sidecar transaction and leadership expansion - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 8.23</div><ul><li>Bermuda-based Calidris Investment Partners has entered the market after completing its inaugural transaction: a casualty reinsurance sidecar, George Street Re, sponsored by QBE Re. Calidris was the lead investor.</li>
+<li>The transaction is valued at more than $550 million and gives Calidris’ investors access to QBE Re’s global casualty reinsurance portfolio.</li>
+<li>Calidris, founded in early 2025 and backed by RedBird Capital Partners, appointed Marcus Foley as Director of Quantitative Strategies and Natasha Osborne as Director of Finance and Operations.</li>
+<li>Andrew Brooks, former CEO of Ascot Group and Deputy Chair and Council member of Lloyd’s, joined Calidris’ Board as a Non-Executive Director.</li></ul></article>
+<article class="story"><h3><a href="http://newsnow.co.uk/h/Technology/Cyber+Security/Data+Breaches">Data Breaches</a></h3><div class="meta">Source: newsnow.co.uk · Score: 7.95</div><ul><li>The article describes data breaches as unauthorised access to, copying, loss or publication of personal, financial or confidential information, with possible exposure of details such as passwords, medical records and payment data.</li>
+<li>It says UK and EU GDPR rules require regulators to be notified within 72 hours of learning of a notifiable breach; affected people may also need to be told.</li>
+<li>The article cites the 2023 Clop exploitation of MOVEit Transfer, which one analyst count said affected more than 2,000 organisations, and 2024 attacks using stolen credentials on Snowflake customer accounts without multi-factor authentication, affecting companies including AT&amp;T and Ticketmaster.</li>
+<li>It highlights financial and legal consequences, including the ICO reducing a provisional £45 million Capita fine to £14 million, and Equifax agreeing in 2019 to pay at least $575 million after its 2017 breach.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/reinsurance-news/page/2953/">Reinsurance News archive - page 2953</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 7.92</div><ul><li>The excerpt is a list of Reinsurance News headlines and summaries dated 20–29 July 2016; it does not provide full article details.</li>
+<li>Swiss Re reported group net income of $637 million for Q2 2016, while catastrophe losses affected its P&amp;C Re segment, which recorded an underwriting loss.</li>
+<li>Aspen reported Q2 catastrophe losses of $65.1 million and a combined ratio of 100.7%.</li>
+<li>Aon Benfield reported $30 billion in global insured catastrophe losses in the first half of 2016, the highest first-half total since 2011.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/pra-strengthens-regulatory-safeguards-for-funded-reinsurance-in-uk-insurance-market/">PRA strengthens regulatory safeguards for funded reinsurance in UK insurance market - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 7.82</div><ul><li>The Prudential Regulation Authority has finalised rules requiring UK life insurers to hold more capital against risks from funded reinsurance, with requirements reflecting the structure and terms of each agreement.</li>
+<li>Insurers may reduce additional capital requirements if they secure specified contractual safeguards from reinsurers.</li>
+<li>The PRA said its framework aims to address concerns about insurers’ risk assessments and the quality of assets used as security, while discouraging excessive reliance on funded reinsurance.</li>
+<li>The rules are intended to strengthen insurers’ management of reinsurance arrangements and support the resilience of the UK life insurance market.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/travis-sheets/">Travis Sheets - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.75</div><ul><li>GuideOne Insurance named Travis Sheets president and CEO, effective 14 December 2026.</li>
+<li>Sheets joined the West Des Moines-based specialty mutual insurer in 2024 as senior vice-president, general counsel and secretary.</li>
+<li>Sheets succeeds Ken Cadematori, who told the board earlier in 2026 that he planned to retire.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/ai-adoption-emerges-as-key-priority-for-london-market-insurance-executives-iua/">AI adoption emerges as key priority for London market insurance executives: IUA - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 7.52</div><ul><li>An IUA survey of chief underwriting and claims officers found that technology adoption, including AI, is a growing priority across the London company insurance market. It ranked as underwriting’s second-biggest challenge, behind managing market cycles, and claims’ leading priority.</li>
+<li>Underwriting leaders expect AI to deliver its greatest value over the next three years in risk assessment and selection, with potential benefits also identified for portfolio oversight, accumulation control and policy wording preparation.</li>
+<li>Claims departments are adopting AI more cautiously: most surveyed leaders said their organisations were experimenting with it or using it for non-decision-making support and administrative activities.</li>
+<li>Claims leaders expect AI’s contribution to grow in triage, workflow coordination, document analysis and information extraction over the next three years.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/michael-watkins/">Michael Watkins - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.28</div><ul><li>Ascot Group named Michael Watkins chief executive of its Bermuda operation on 11 December 2026.</li>
+<li>Watkins joined Ascot in October 2019 and most recently served as head of office in Bermuda.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/krista-green/">Krista Green - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.23</div><ul><li>HDI Global Canada named Krista Green head of aviation on 11 December 2026.</li>
+<li>Green was previously vice-president of underwriting at Avro Insurance Managers.</li>
+<li>The excerpt provides no further details about the appointment.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancetimes.co.uk/news/gallagher-acquires-retail-insurance-broker/1460583.article">Gallagher acquires retail insurance broker</a></h3><div class="meta">Source: www.insurancetimes.co.uk · Score: 7.21</div><ul><li>Gallagher acquired Robins Row Insurance Holdings, a specialist retail broker serving high-net-worth, rural and commercial clients; financial terms were not disclosed.</li>
+<li>The deal adds approximately 7,000 clients and 35 insurance professionals to Gallagher’s UK operations. Robins Row has three offices across Hampshire, Suffolk and Sussex.</li>
+<li>Robins Row’s largest portfolio is in high-net-worth and private clients. It also provides agricultural and rural insurance, commercial cover for small and medium-sized businesses, and personal lines products.</li>
+<li>Gallagher said the acquisition strengthens its private-client and agriculture capabilities and expands its regional presence across southern and eastern England.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/charles-craigs/">Charles Craigs - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.13</div><ul><li>Ascot Group named Charles Craigs head of reinsurance, Bermuda, on 11 December 2026.</li>
+<li>Craigs joined Ascot in 2024 as managing principal.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/deutsche-ruck-secures-e100m-pontgaia-re-dac-catastrophe-bond-debut/">Deutsche Rück secures €100m Pontgaia Re DAC catastrophe bond debut - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 7.04</div><ul><li>Deutsche Rück has finalised its debut catastrophe bond, securing the targeted €100 million of multi-year retrocessional protection through Pontgaia Re DAC.</li>
+<li>The indemnity-triggered, per-occurrence cover protects Deutsche Rück’s public-insurer-related business. It covers German earthquake losses initially, with an option to add flood cover from year two; the four-year term runs to the end of 2030.</li>
+<li>The notes have an initial expected loss of 1.86% and were priced at a 2.9% risk interest spread, within the original guidance range of 2.75%–3.25%.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/agentic-ai-adoption-gathers-pace-across-insurance-sector-geneva-association-reports/">Agentic AI adoption gathers pace across insurance sector, Geneva Association reports - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 7.00</div><ul><li>The Geneva Association’s research, based on 53 insurance companies worldwide, found that 60% of surveyed insurers are putting agentic AI into operation or increasing its use.</li>
+<li>About two thirds of insurers using agentic AI reported positive returns. More than 80% reported productivity improvements, 50% reduced costs and around one in four increased revenue associated with adoption.</li>
+<li>Over the next three years, 42% expect agentic AI to become integral to their operations, while 34% anticipate more advanced implementation and wider business use.</li>
+<li>The report identifies workflow restructuring and skills shortages as challenges, and highlights data protection, cybersecurity, regulatory compliance, governance and human supervision as priorities for responsible adoption.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/shanghai-cross-border-reinsurance-pilot-a-credit-positive-for-chinese-non-life-insurers-am-best/">Shanghai cross-border reinsurance pilot a credit positive for Chinese Non-Life insurers: AM Best - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 6.50</div><ul><li>AM Best considers China’s Shanghai cross-border investment pilot credit positive, saying it could create overseas growth opportunities for selected insurers beyond the highly competitive domestic non-life market.</li>
+<li>The programme provides a dedicated USD 1 billion investment quota through the Shanghai International Reinsurance Centre for PICC Property and Casualty, Ping An Property Insurance, China Pacific Property Insurance and China Property &amp; Casualty Reinsurance.</li>
+<li>AM Best says linking offshore underwriting with offshore investment may improve geographical and revenue diversification and help insurers match overseas assets and liabilities.</li>
+<li>The pilot’s initial quota is described as modest, with its significance lying mainly in policy development and controlled testing; successful implementation could lead to more participating insurers or a higher quota.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancetimes.co.uk/news/london-based-specialty-insurance-carrier-secures-a-rating-after-acquisition/1460580.article">London-based specialty insurance carrier secures A- rating after acquisition</a></h3><div class="meta">Source: www.insurancetimes.co.uk · Score: 6.45</div><ul><li>Pinion Specialty Insurance secured an A- financial strength rating from AM Best, completing a requirement for entry into the US excess and surplus market.</li>
+<li>Following its acquisition of Catlin Specialty Insurance Company on 13 November 2026 and a capital injection, Pinion’s surplus increased to $100m. The transaction was approved by the Oklahoma Department of Insurance.</li>
+<li>Launched in February 2026 with a commitment of up to $180m from Barings, Pinion is developing a specialty insurance business focused on providing capacity to MGAs and programme administrators.</li>
+<li>Pinion said it is discussing opportunities with specialist MGAs across several US specialty classes. Its first underwriting programmes are expected to launch on 1 January 2027.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/daman-partners-with-cope-to-broaden-specialist-insurance-cover-for-gcc-businesses/">Daman partners with COPE to broaden specialist insurance cover for GCC businesses - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 6.12</div><ul><li>UAE-based National Insurance Company – Daman has signed an agreement with COPE Reinsurance Brokers to widen access to specialist property and business interruption insurance for businesses across the GCC.</li>
+<li>The cover is for risks linked to geopolitical events, including political violence, property damage and resulting business interruption. Capacity of up to USD 15 million per risk is available, subject to policy conditions and underwriting criteria.</li>
+<li>The initial geographical scope is the UAE, Bahrain, Kuwait and Saudi Arabia; the parties may also consider selected opportunities in other regional markets.</li>
+<li>Daman identified real estate, retail, manufacturing, hospitality, infrastructure, healthcare and education as sectors the arrangement is intended to serve.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancetimes.co.uk/news/the-biggest-people-moves-this-week/1460579.article">The biggest people moves this week</a></h3><div class="meta">Source: www.insurancetimes.co.uk · Score: 5.97</div><ul><li>Everywhen divisional head of operations Jason Harris left following a restructure, after 40 years in the industry and working for two firms.</li>
+<li>Pelagos Insurance Capital appointed Tim Barber as UK chief executive, subject to regulatory approval. He will lead its London operations and report to group chief executive Dan Burrows.</li>
+<li>Hood Group appointed Neil Galjaard as non-executive chair. He was previously divisional managing director at Markel UK for nine years.</li>
+<li>Lycetts announced regional appointments, including Jonny Davies to support its north-west private client business, Dawn Tait in Edinburgh, Imogen Rumsby in Yorkshire, and Jim Brunswick and Sarah Vaughan in rural insurance roles.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/catiq-increases-saskatchewan-manitoba-severe-storm-outbreak-loss-estimate-to-c935m/">CatIQ increases Saskatchewan &amp; Manitoba severe storm outbreak loss estimate to C$935m - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 5.66</div><ul><li>CatIQ raised its insured loss estimate for the severe storm outbreak in southern Saskatchewan and Manitoba on 9–10 June to CAD $935 million, from its previous estimate of CAD $923 million.</li>
+<li>The outbreak produced tornadoes, hail up to 10cm in diameter and record-breaking rainfall. Earlier estimates were CAD $728 million, CAD $850 million and CAD $923 million.</li>
+<li>CatIQ’s updated report breaks down property and motor losses by FSA (high-resolution CRESTA Zones). A fifth loss update, including updated FSA-level data, is scheduled for 9 June 2027.</li>
+<li>CatIQ’s president and CEO said the outbreak remains Canada’s largest insured-loss event of 2026; severe convective storms drove most of the country’s insured losses, with events affecting five named cities accounting for more than half of the annual loss total to date.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/ai-emerges-as-key-capability-gap-for-london-market-risk-teams-lma-teneo/">AI emerges as key capability gap for London Market risk teams: LMA &amp; Teneo - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 5.43</div><ul><li>Research by Teneo and the Lloyd’s Market Association surveyed 30 London Market chief risk officers and senior risk leaders about capability pressures in risk functions.</li>
+<li>83% said they would benefit from additional AI and technology resources; 57% said an AI and technology risk lead was underserved or absent.</li>
+<li>Over the next two years, 57% plan to invest in risk technology and automation, while 50% plan to invest in AI governance and risk management. 53% expect technology and cyber roles to be among the hardest risk capabilities to recruit for.</li>
+<li>Influencing and business partnering was identified as an important capability gap by 57% of respondents, compared with 43% for AI and data governance and 33% for technology fluency.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/cfc-appoints-jennifer-devereaux-as-interim-md-canada/">CFC appoints Jennifer Devereaux as Interim MD, Canada - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 5.08</div><ul><li>CFC has appointed Jennifer Devereaux as Interim Managing Director, Canada, where she will lead its Canadian business.</li>
+<li>Devereaux succeeds Kate Della Mora, who is leaving CFC after two and a half years.</li>
+<li>Devereaux has three decades of insurance industry experience, most recently as Markel’s Executive Underwriting Officer, Casualty. Her previous roles include senior underwriting positions at Markel Canada and work at Chubb, Munich Re, Arch Insurance, AIG, ACE, Aon and Marsh.</li>
+<li>CFC said the appointment would provide experienced leadership as it continues to build its Canadian business and work with brokers.</li></ul></article>
+    </div>
+
+    <footer>Generated 2026-12-12T08:17:42Z. Daily digest of public sources; links included for attribution.</footer>
+  </div>
+</body>
+</html>
