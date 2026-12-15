@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lloyd&#x27;s Market Digest · 2026-12-15</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon-16x16.png" />
+  <link rel="shortcut icon" href="../assets/favicon.ico" />
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="437496fb-55fb-49de-a10e-e6f4d61e9a73"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,600;6..72,700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f3f5f8;
+      --surface: #ffffff;
+      --surface-alt: #eef2f7;
+      --ink: #0d1b2a;
+      --ink-soft: #334a62;
+      --line: #d4dde8;
+      --brand: #0f4c81;
+      --brand-strong: #0a3559;
+      --accent: #be8f33;
+      --accent-soft: #f7ecd5;
+      --shadow: 0 18px 45px rgba(13, 27, 42, 0.1);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      font-family: "Manrope", "Avenir Next", "Segoe UI", sans-serif;
+      line-height: 1.6;
+      background:
+        radial-gradient(circle at 0% 0%, rgba(190, 143, 51, 0.18), transparent 36%),
+        radial-gradient(circle at 100% 10%, rgba(15, 76, 129, 0.16), transparent 34%),
+        linear-gradient(180deg, #f7f8fa 0%, #eef2f7 100%);
+    }
+    .page {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 30px 16px 52px;
+    }
+    header {
+      background: linear-gradient(120deg, rgba(10, 53, 89, 0.96), rgba(15, 76, 129, 0.92));
+      color: #f8fbff;
+      padding: 24px 20px;
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      position: relative;
+      overflow: hidden;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      inset: auto -80px -90px auto;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(190, 143, 51, 0.34), transparent 70%);
+      pointer-events: none;
+    }
+    header img {
+      width: 72px;
+      height: 72px;
+      object-fit: contain;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.92);
+      padding: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.65);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+      position: relative;
+      z-index: 1;
+    }
+    header .title-block {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      position: relative;
+      z-index: 1;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.45rem, 2.9vw, 2.2rem);
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+      font-family: "Newsreader", Georgia, serif;
+    }
+    header .meta {
+      color: rgba(236, 243, 250, 0.95);
+      font-size: 14px;
+    }
+    .digest-nav {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .nav-btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13px;
+      color: #ffffff;
+      background: linear-gradient(120deg, var(--brand), var(--brand-strong));
+      border: 1px solid rgba(7, 38, 65, 0.45);
+      padding: 9px 13px;
+      border-radius: 10px;
+      box-shadow: 0 10px 20px rgba(10, 53, 89, 0.18);
+      transition: transform 120ms ease, box-shadow 120ms ease;
+    }
+    .nav-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 13px 26px rgba(10, 53, 89, 0.24);
+    }
+    .nav-btn.nav-home {
+      background: linear-gradient(120deg, #113a5d, #0d2f4b);
+    }
+    .nav-btn.nav-latest {
+      background: linear-gradient(120deg, #7c5c1d, #a97a22);
+      border-color: rgba(124, 92, 29, 0.5);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: minmax(280px, 1.12fr) minmax(0, 0.88fr);
+      gap: 18px;
+      margin-top: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border-radius: 16px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      box-shadow: 0 8px 30px rgba(13, 27, 42, 0.06);
+    }
+    .card h2 {
+      margin-top: 0;
+      font-size: 1.15rem;
+      color: var(--brand-strong);
+      letter-spacing: 0.2px;
+      font-family: "Newsreader", Georgia, serif;
+    }
+    .summary {
+      font-size: 15px;
+      color: var(--ink);
+    }
+    .visual-expand {
+      margin-top: 12px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--surface-alt);
+      overflow: hidden;
+    }
+    .visual-expand summary {
+      cursor: pointer;
+      list-style: none;
+      font-weight: 700;
+      color: var(--brand-strong);
+      font-size: 13px;
+      padding: 10px 12px;
+      border-bottom: 1px solid transparent;
+    }
+    .visual-expand[open] summary {
+      border-bottom-color: var(--line);
+      background: rgba(15, 76, 129, 0.06);
+    }
+    .visual-expand .visual-body {
+      padding: 10px;
+    }
+    .visual-expand img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      display: block;
+    }
+    .visual-expand p {
+      margin: 8px 0 0;
+      font-size: 12px;
+      color: var(--ink-soft);
+    }
+    .themes ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      color: var(--ink-soft);
+    }
+    .themes li {
+      background: var(--surface-alt);
+      border: 1px solid var(--line);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--brand-strong);
+    }
+    .section-title {
+      margin: 26px 0 12px;
+      font-size: 20px;
+      color: var(--ink);
+      font-family: "Newsreader", Georgia, serif;
+    }
+    .story-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+    }
+    .story {
+      background: var(--surface);
+      border-radius: 14px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      box-shadow: 0 5px 14px rgba(13, 27, 42, 0.04);
+    }
+    .story h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+    }
+    .story a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .story a:hover {
+      text-decoration: underline;
+    }
+    .story .meta {
+      font-size: 12px;
+      color: var(--ink-soft);
+      margin-bottom: 8px;
+    }
+    .story .why {
+      font-size: 13px;
+      color: var(--brand);
+      margin-bottom: 8px;
+    }
+    .story ul {
+      padding-left: 18px;
+      margin: 0;
+      color: var(--ink-soft);
+      font-size: 13px;
+    }
+    footer {
+      margin-top: 32px;
+      font-size: 12px;
+      color: var(--ink-soft);
+      text-align: center;
+    }
+    @media (max-width: 860px) {
+      .grid { grid-template-columns: 1fr; }
+      .page { padding: 20px 12px 42px; }
+      header { padding: 20px 16px; }
+    }
+    @media print {
+      body {
+        background: white;
+        color: var(--ink);
+      }
+      header {
+        background: white !important;
+        color: var(--ink) !important;
+        box-shadow: none;
+        border-bottom: 2px solid var(--ink);
+      }
+      .card,
+      .story {
+        box-shadow: none !important;
+        border: 1px solid #ccc !important;
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <img src="London_Lloyds_Market_News_Digest.png" alt="Lloyd's Market Digest logo" />
+      <div class="title-block">
+        <h1>Lloyd's Market Executive Digest</h1>
+        <div class="meta">2026-12-15 · Executive Briefing</div>
+      </div>
+    </header>
+
+    <nav class="digest-nav">
+      <a class="nav-btn nav-home" href="../index.html">Go Back to Home</a>
+      <a class="nav-btn nav-latest" href="digest_2026-12-15.html">Go to the Latest Digest</a>
+    </nav>
+
+    <div class="grid">
+      <section class="card">
+        <h2>Executive summary</h2>
+        <div class="summary">40 highlights selected for 2026-12-15. Sources include: www.artemis.bm, www.businessinsurance.com, www.globalreinsurance.com, www.insurancejournal.com, www.insurancetimes.co.uk.</div>
+        <details class="visual-expand">
+          <summary>View LinkedIn Visual Summary</summary>
+          <div class="visual-body">
+            <img src="{{ linkedin_image_src }}" alt="{{ linkedin_image_alt }}" />
+            <p>Generated from the same day's LinkedIn digest text.</p>
+          </div>
+        </details>
+      </section>
+      <section class="card themes">
+        <h2>Key themes</h2>
+        <ul>
+          <li>Commercial Insurance</li>
+<li>Global Market</li>
+<li>Risk</li>
+<li>Market News</li>
+<li>Insurance News</li>
+<li>International</li>
+        </ul>
+      </section>
+    </div>
+
+    <h2 class="section-title">Highlights</h2>
+    <div class="story-grid">
+      <article class="story"><h3><a href="https://www.insurancetimes.co.uk/analysis/waleed-jabsheh-igis-new-mga-arm-is-centred-on-true-partnership-and-attracting-talent/1460527.article">Waleed Jabsheh: IGI’s new MGA arm is centred on ‘true partnership’ and ‘attracting talent’</a></h3><div class="meta">Source: www.insurancetimes.co.uk · Score: 23.84</div><ul><li>International General Insurance (IGI) established IGI Managing Agencies in September 2026 to partner with experienced underwriters and develop new MGA platforms, particularly in business lines that do not correlate with IGI’s existing portfolio.</li>
+<li>Its first venture, Cipher Underwriting, is a Bermuda-based cyber treaty reinsurance MGA led by Ari Chatterjee. IGI Managing Agencies owns 60% and will initially provide its primary capacity.</li>
+<li>Cipher’s initial portfolio is expected to consist mainly of Indian business, with reinsurance excess-of-loss and stop-loss structures. The article says IGI hoped to obtain Bermuda Monetary Authority approval by the end of 2026.</li>
+<li>IGI says the MGA model is intended to attract underwriting talent and build portfolios that complement its business without clashing with existing lines. It has no fixed list of future classes for the platform.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancetimes.co.uk/analysis/top-50-brokers-2026-the-liability-gap-between-brokings-biggest-and-smallest-players/1460340.article">Top 50 Brokers 2026: The liability gap between broking’s biggest and smallest players</a></h3><div class="meta">Source: www.insurancetimes.co.uk · Score: 20.15</div><ul><li>Insurance DataLab found the median liabilities-to-EBITDA ratio for the Top 50 Brokers rose from 7.46 times in 2025 to 8.21 times in 2026, compared with 4.07 times for brokers outside the ranking.</li>
+<li>Within the Top 50, the top 10’s median ratio fell from 17.83 to 16.76 times. The 11–25 group rose from 7.23 to 11.73 times, while the 26–50 group increased from 3.63 to 4.50 times.</li>
+<li>Brokers ranked 26–50 recorded revenue growth of 15.7% over the last reporting period. Half of this group saw their liabilities-to-EBITDA ratio increase, while half recorded an improvement.</li>
+<li>Outside the Top 50, the market’s median ratio improved from 4.37 to 4.07 times in 2026; 51% of businesses reported a reduction and 49% an increase.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/uber-drivers-sue-over-insurance-charges-allegedly-funneled-to-captive/">Uber drivers sue over insurance charges allegedly funneled to captive - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 16.48</div><ul><li>Four drivers have filed a proposed nationwide class action against Uber Technologies and its captive insurer, Aleka Insurance, alleging Uber overcharged drivers for insurance and routed much of the money to Aleka.</li>
+<li>The complaint says weekly fare statements include an insurance and operational expenses charge of about 10% to 30% of the customer’s fare. It cites an analysis of 100 trips by one New York driver, where the charge ranged from $13.75 to $50 and varied with fares and driver pay, rather than insurance risk.</li>
+<li>The drivers allege federal antitrust violations and breaches of California antitrust, false advertising and unfair competition laws. They seek triple damages, repayment, disclosure of Aleka’s role, and competitive bidding for coverage at its actual cost.</li>
+<li>Uber disputes the allegations, saying its reserves cover expected claims and related expenses rather than generate profit, and that drivers must have commercial auto insurance on the platform, which Uber pays for.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/14/895659.htm">Fermat Gains 10% as Bets on Catastrophe Bonds Defy Market Turmoil</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 16.41</div><ul><li>Fermat Capital Management, which oversees more than $12 billion in assets, is up more than 10% this year, compared with a 2.55% rise in the Bloomberg All Hedge Index through the end of November.</li>
+<li>Catastrophe bonds have benefited from a relatively calm recent period for major losses, while growing investor demand and increased issuance have supported the market. Fermat expects 2027 issuance to match or exceed this year’s record $26 billion, and forecasts the total market will exceed $80 billion.</li>
+<li>Cat-bond risk premiums had fallen to 4.25% by late November, their lowest level since 2017, while expected losses are gradually rising. Moody’s said investors are allocating more capital to transactions with higher expected losses and to securities covering risks including wildfires, floods and severe convective storms.</li>
+<li>The article says insured natural-catastrophe losses have risen by 5% to 7% annually over the long term, according to Swiss Re, and that inflation has increased rebuilding costs and led insurers to transfer more risk to capital markets.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/best-downgrades-curi-following-decision-to-exit-med-mal-market/">Best downgrades Curi following decision to exit med mal market - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 15.13</div><ul><li>A.M. Best downgraded Curi Insurance Group’s financial strength rating to B++ from A- after Curi announced it would exit the medical malpractice market. Five Curi insurer units remain under review with negative implications.</li>
+<li>Best cited competitive pressures, adverse loss reserve development, declining surplus and deteriorating operating performance behind Curi’s decision to leave the market. It said the exit would leave Curi with a more limited business profile, while describing its balance sheet strength as strong and operating performance as adequate.</li>
+<li>Curi is finalising a renewal rights agreement with The Doctors Co., subject to regulatory approval. Replacement coverage is expected for policies renewing on or after 1 July 2027; coverage will not transfer automatically.</li>
+<li>Curi plans to non-renew existing policies in phases and will continue handling claims from previously written business. Its remaining businesses include health care consulting, wealth management and investments.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/metas-instagram-facebook-whatsapp-recover-after-outage/">Meta’s Instagram, Facebook, WhatsApp recover after outage - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 14.63</div><ul><li>Meta restored Instagram, Facebook, WhatsApp and its Muse AI agent on Monday after an outage that affected users worldwide. Meta said an internal technical issue caused the disruption and that it was not a cyberattack.</li>
+<li>The disruption affected parts of WhatsApp Business Platform, including tools for marketing messages and customer chats, as well as Facebook Ads Manager and its Marketing API.</li>
+<li>Downdetector reports for Instagram in the US fell from about 34,000 late Sunday to more than 191 by 7:43 a.m. ET on Monday; users in Britain, Spain, India and Australia also reported problems.</li>
+<li>The article also reports that Microsoft restored services after an unrelated Azure outage, which disrupted customer access to storage and contributed to flight cancellations and delays at IndiGo.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/insurer-must-defend-church-daycare-in-lead-poisoning-suit-appeals-court/">Insurer must defend church daycare in lead-poisoning suit: Appeals court - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 14.02</div><ul><li>A federal appeals court ruled that Cincinnati Insurance must defend First Centenary United Methodist Church in a negligence lawsuit over a baby’s lead poisoning at the church’s Chattanooga daycare.</li>
+<li>The court found the daycare’s teacher’s professional liability coverage could apply: the mirrors the babies handled were part of their learning, and caregivers met Tennessee’s requirements to be legally eligible to teach in a daycare setting.</li>
+<li>The court said the policy’s pollution exclusion did not remove lead from the teacher’s coverage. It did not decide whether Cincinnati Insurance must pay any eventual judgment or settlement; that depends on the state-court case.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/zurich-names-leadership-team-for-combined-specialty-business/">Zurich names leadership team for combined specialty business - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 13.92</div><ul><li>Zurich named the leadership team for its combined global specialty business after completing its $10.9 billion acquisition of Beazley in October. The business has about $16 billion in annual premium.</li>
+<li>The appointments take effect on 1 January. Beazley’s Paul Bantick will lead underwriting and Troy Dehmann will be chief operating officer; Zurich’s Vinicio Cellerini will be chief commercial officer, and Beazley’s Fred Kleiterp will head Europe, captive reinsurance and alternative risk transfer.</li>
+<li>Five of the eight global underwriting divisions reporting to Bantick will be led by Beazley executives. Zurich executives will lead construction, credit and surety; financial lines; and energy.</li>
+<li>From April, the combined business will present a single face to the market in selected specialty lines. Zurich said it would develop a plan next year to combine the insurers’ North American property operations.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/14/895664.htm">Deadly Blast at TNT Producer Exposes Serbia&#x27;s Vulnerability</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 13.45</div><ul><li>A series of blasts at Prva Iskra-Namenska, an explosives manufacturer in Barič near Belgrade, killed 14 people, injured at least 1,700 and displaced hundreds of families.</li>
+<li>Authorities have not disclosed findings from the investigation. Serbian officials said they had not ruled out sabotage; an EU commissioner also said a terrorist attack could not be excluded.</li>
+<li>Serbia raised alert levels and increased security at other defence sites. The National Security Council met confidentially on Sunday.</li>
+<li>Prva Iskra supplied explosives, including TNT, to ammunition makers and European defence companies. A former army chief said the blast would have serious consequences for Serbia’s defence capabilities.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/14/895676.htm">Australia Cyber Assault Escalates With Origin Energy Hack, Leaks</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 13.37</div><ul><li>Woolworths said its e-commerce operations remained shut after two breaches, with no timeline for services to resume; it reported A$180 million in lost sales through 13 December, including about A$140 million in its Australian Food business.</li>
+<li>The cyberattacks also affected other Australian businesses: Origin Energy said it was investigating an attack on its 1Bill business, Monash IVF said stolen patient data had been published online, and Bunnings reported further unauthorised access to customer information.</li>
+<li>Monash IVF obtained an interim injunction from the Supreme Court of New South Wales to help prevent further access to, publication, distribution and promotion of the stolen data.</li>
+<li>Prime Minister Anthony Albanese met with leaders of OpenAI, Anthropic and Google to seek help with cybersecurity; Anthropic said it would work with Australia on cyber defence.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/apollos-athene-reveals-data-breach-as-ai-fueled-hacks-surge/">Apollo’s Athene reveals data breach as AI-fueled hacks surge - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 13.03</div><ul><li>Athene, the Apollo-owned retirement services provider, disclosed that hackers stole personal information relating to a “substantial” number of people in a breach earlier this month.</li>
+<li>Athene detected unauthorised activity on part of its IT systems on Wednesday and took some systems offline as a precaution. It said its response contained the activity and it had found no evidence of customer funds being lost.</li>
+<li>Athene said the incident was not expected to have a material impact on its financial results, and that its business and payments continued substantially in the ordinary course. It had not yet determined the breach’s full scope or impact, and its investigation was ongoing.</li>
+<li>The article reports a surge in cyber incidents affecting financial firms in recent months, with AI tools enabling faster and more sophisticated attacks.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/14/895730.htm">People Moves: Zurich Names Global Specialty Leaders as Beazley Integration Progresses; Ascot Bermuda Promotes Watkins as CEO, Craigs as Head of Reinsurance</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 12.90</div><ul><li>Zurich Insurance announced a new leadership structure for its combined Global Specialty business, describing the appointments as a milestone in integrating Zurich and Beazley. The team is intended to support its ambition of generating approximately US$1.5 billion in additional annual revenue from the combined business in the medium term.</li>
+<li>Zurich appointed Paul Bantick as chief underwriting officer, Troy Dehmann as chief operating officer, Vinicio Cellerini as chief commercial officer, Fred Kleiterp as head of Europe, Captive Reinsurance &amp; Alternative Risk Transfer, and Sid Medappa as head of Risk. It also named global heads for eight underwriting divisions, reporting to Bantick.</li>
+<li>Zurich plans to develop a plan in 2027 to bring together its North American property capabilities.</li>
+<li>Ascot appointed Michael Watkins as CEO of Ascot Bermuda and Charles Craigs as head of Reinsurance, Bermuda; both appointments are subject to regulatory approval. Watkins will lead Ascot’s Bermuda platform and oversee its insurance and reinsurance businesses, while Craigs will lead the Bermuda reinsurance business.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/s-c-bill-would-expand-ptsd-comp-coverage-for-first-responders/">S.C. bill would expand PTSD comp coverage for first responders - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 12.50</div><ul><li>South Carolina lawmakers are considering H.B. 3404, which would allow certain state and local government police officers and firefighters, including volunteers, to claim workers’ compensation for PTSD without a physical injury.</li>
+<li>Eligibility would require a medical diagnosis linked to a qualifying work-related traumatic event, such as witnessing a minor’s death or homicide, treating or transporting certain fatally injured people, or using or being subjected to deadly force. Claimants would also need to take part in designated state assistance programmes and exhaust their available clinical care.</li>
+<li>A treating physician would have to find the worker unable to work. For total incapacity, weekly benefits would be two-thirds of average weekly wages, subject to statutory limits, and generally capped at 500 weeks.</li>
+<li>Mental injuries arising from routine personnel actions would remain non-compensable unless the actions were extraordinary and unusual. The bill would also set criteria for work-aggravated mental health conditions following physical injuries.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/15/895811.htm">Serbs Label Deadly Blast at TNT Maker Environmental Disaster</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 11.75</div><ul><li>Serbia’s outgoing prime minister declared the blast at the Prva Iskra-Namenska explosives factory an environmental and technical-technological disaster, enabling procedures to provide aid to victims.</li>
+<li>The fire was still burning on Monday. Officials said investigators would establish the cause after it was under control; possible explanations raised by officials included sabotage, human error or a failure in the technological process.</li>
+<li>The Saturday blasts killed 14 people and injured at least 1,700. Hundreds of families were displaced, and residents were advised to use bottled water.</li>
+<li>Serbian authorities raised alert levels and increased security at other defence sites. The factory supplied explosives to ammunition makers and European defence companies.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/wash-bill-would-extend-ptsd-comp-cover-to-correctional-workers/">Wash. bill would extend PTSD comp cover to correctional workers - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 11.48</div><ul><li>Washington lawmakers have prefiled bipartisan S.B. 5087 to extend workers’ compensation coverage for PTSD to state correctional facility workers at sites where inmates are held in total confinement; employees of contract-operated facilities would be excluded.</li>
+<li>The bill would add eligible correctional workers to an existing exemption from the state law that generally excludes stress-related mental health conditions from occupational disease coverage.</li>
+<li>Workers hired after 1 January 2028 would need a pre-employment psychological examination by a Washington-licensed psychiatrist or psychologist to assess whether PTSD arose from previous exposures. Workers would remain eligible if their employer did not provide the examination.</li>
+<li>PTSD attributed to specified good-faith personnel actions, including disciplinary measures, performance evaluations, transfers, layoffs, demotions and terminations, would not be compensable. The proposed expansion would take effect on 1 January 2028.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/national-flood-insurance-program-extended-through-march-19/">National Flood Insurance Program extended through March - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 11.12</div><ul><li>The National Flood Insurance Program has been extended through 19 March 2027 under a short-term spending bill signed by President Trump to avert a government shutdown.</li>
+<li>The programme provides almost $1.3 trillion in flood insurance cover through nearly 4.5 million policies, according to the Congressional Research Service.</li>
+<li>A bill introduced by Sen. Cory Booker and four other Democrats would reauthorise the programme through September 2031, cap annual premium increases at 9%, revamp flood mapping and require a study of the feasibility of business interruption cover.</li>
+<li>The programme had been extended 36 times since the end of fiscal year 2017 and had lapsed several times, according to the Congressional Research Service.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/lockton-buys-stake-in-japanese-brokerage/">Lockton buys stake in Japanese brokerage - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 10.62</div><ul><li>Lockton agreed to acquire a 33.4% stake in Kyoritsu Insurance Brokers of Japan; the deal’s terms were not disclosed.</li>
+<li>The brokerage’s parent, Tokyo-based The Kyoritsu Co., will retain a 66.6% majority interest. The business is expected to operate as Kyoritsu Lockton Insurance Brokers from 1 January.</li>
+<li>Established in 1996, Kyoritsu Insurance Brokers has 11 offices across Japan.</li>
+<li>Lockton also plans a separate, Lockton-led Japanese joint venture in which it would hold a majority stake, subject to regulatory approvals.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/us-pc-industry-underwriting-gains-up-to-47-2bn-in-9m26-as-rate-rises-moderate-verisk-apcia/">US P&amp;C industry underwriting gains up to $47.2bn in 9M&#x27;26 as rate rises moderate: Verisk, APCIA - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 10.40</div><ul><li>The US property and casualty insurance industry recorded an estimated $47.2bn net underwriting gain in the first nine months of 2026, up from $35.3bn a year earlier. Its combined ratio, after policyholder dividends, fell to 92.8% from 94%.</li>
+<li>Net income after tax rose to $118bn and policyholders’ surplus to $1.33tn. However, new written premium growth slowed to 1.7%, from 5.5% in 2025 and 9% in 2024; net earned premium growth eased to 2.9% from 7.2%.</li>
+<li>Policyholder dividends increased by more than 300% year on year to $6.6bn, partly reflecting premium returns associated with recent Florida insurance reforms. Incurred losses and loss adjustment expenses fell 0.9%.</li>
+<li>Unusually low catastrophe-loss severity supported property results, despite a record number of catastrophic events. Homeowners and commercial property loss ratios generally improved, although reconstruction costs continued to affect homeowners claim severity and commercial property results varied by peril and claim mix.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ai-company-finds-ai-makes-for-a-good-job-interview-coach/">AI company finds AI makes for a good job interview coach - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 10.32</div><ul><li>Research released by Use.AI found that 63% of job seekers have used AI to communicate their professional skills more effectively.</li>
+<li>Applicants can use AI to anticipate interview questions and practise answers tailored to their employment history.</li>
+<li>The article says AI-assisted preparation may make it harder for employers to distinguish candidates’ professional abilities from their interview preparation.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/best-of-artemis-week-ending-december-13th-2026/">Best of Artemis, week ending December 13th 2026 - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 10.21</div><ul><li>The most-read articles for the week ending 13 December 2026 covered catastrophe bonds, insurance-linked securities (ILS), reinsurance capital and related risk transfer topics.</li>
+<li>Nephila Capital has soft-closed its catastrophe-focused platform to new investors for 2027, but expects deployable capital to remain flat year on year.</li>
+<li>A US Senate bill proposes a tax-neutral conduit for domestic catastrophe bond and ILS issuance; Abu Dhabi’s financial regulator also said it is committed to developing a local ILS market, with sidecars a focus.</li>
+<li>Florida Citizens may call $1.525 billion of Everglades Re II 2025-1 catastrophe bonds early, while analysts at TD Cowen expect the steepest property catastrophe reinsurance rate softening at January 2027 renewals in upper layers where catastrophe bonds compete most.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/willis-promotes-miles-to-north-america-construction-professional-liability-leader/">Willis promotes Miles to North America construction professional liability leader - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 10.08</div><ul><li>Willis promoted Jarques Miles to North America construction professional liability broking leader. Based in Chicago, he will lead the team’s strategic direction across North America.</li>
+<li>Miles was previously a senior broker at Willis, which he joined in April 2024. Before that, he spent almost 15 years at Aon, where he became senior vice president and executive director.</li>
+<li>Miles succeeds Cynthia Evanko Olinger, who has been named senior client advocate leader for North America construction.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/14/895711.htm">Data Center Insurers Weigh Catastrophe Bonds to Offload Risks</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 9.68</div><ul><li>Insurers are exploring catastrophe bonds to transfer data centre risks and expand cover capacity. About six brokers have held initial discussions with investors since the start of 2026; SCOR Investment Partners’ Sidney Rostan said a deal could emerge within six to 12 months, with a first transaction possible by the middle of next year.</li>
+<li>Catastrophe bonds let insurers transfer specified disaster risks to investors in return for coupon payments. Investors may lose some or all of their principal if the agreed event occurs, while issuers can set aside less capital against potential losses.</li>
+<li>Covering data centres presents a concentration challenge: a single site can cost up to $40 billion to build, and owners need cover for buildings, contents and third-party risks during construction and operation.</li>
+<li>Howden said severe tornado or hail events affected about 32% of US data centre floor space over the past decade, with 20 locations accounting for about 80% of the affected area.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/daman-cope-re-team-up-on-gcc-geopolitical-risk-cover/">Daman, Cope-Re team up on GCC geopolitical risk cover - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 9.03</div><ul><li>Daman, the United Arab Emirates’ National Insurance Company, has partnered with Cyprus-based Cope-Re Insurance and Reinsurance Brokers to offer GCC businesses cover for geopolitical risks.</li>
+<li>The cover includes political violence and related property damage and business interruption.</li>
+<li>The agreement will provide up to $15 million in capacity per risk in the UAE, Bahrain, Kuwait and Saudi Arabia.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/regulator-asks-spicejet-to-halt-flights-amid-maintenance-concerns/">Regulator asks SpiceJet to halt flights amid maintenance concerns - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 8.93</div><ul><li>India’s aviation regulator requested maintenance records for SpiceJet Ltd.’s operational aircraft and asked the airline to stop accepting new bookings, according to The Edge Singapore.</li>
+<li>The request complicates SpiceJet’s efforts to resume scheduled flights after it suspended operations to cut costs.</li>
+<li>The excerpt says higher jet fuel costs amid the U.S.-Iran conflict have more than doubled this year, while the loss-making airline’s cash reserves dwindled.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/deutsche-ruck-lands-first-catastrophe-bond/">Deutsche Rück lands first catastrophe bond - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 8.62</div><ul><li>Deutsche Rückversicherung AG has secured €100 million ($108 million) in reinsurance protection through its first catastrophe bond.</li>
+<li>The four-year bond covers earthquake losses in Germany for at least its first year, with an option to add flood coverage from the second year.</li>
+<li>The bond uses a per-occurrence indemnity trigger.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/lma-launches-climate-scenario-analysis-playbook-for-insurers/">LMA launches climate scenario analysis playbook for insurers - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 8.33</div><ul><li>The Lloyd’s Market Association, working with D.A. Carlin &amp; Company, has launched a playbook to help insurers use longer-term climate scenarios in short-term underwriting decisions and annual strategic planning.</li>
+<li>The guide sets out a six-step framework, starting with the business decision under consideration and covering exposure mapping, materiality and timing, risk interactions, scenario prioritisation and possible management responses.</li>
+<li>It develops eight scenarios across transition and litigation risks, including technology and policy changes, stranded assets, greenwashing claims, climate attribution litigation and alleged failures to adapt to physical climate risks.</li>
+<li>Each scenario considers potential effects across insurers’ business areas, indicators to monitor and possible responses; the playbook stresses collaboration across functions including underwriting, claims, risk, actuarial and investments.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/gallagher-buys-u-k-specialist-broker/">Gallagher buys U.K. specialist broker - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 8.23</div><ul><li>Arthur J. Gallagher and Company has acquired UK-based specialist broker Robins Row Insurance Holdings Ltd., Insurance Times reported.</li>
+<li>The deal expands Gallagher’s regional presence across southern and eastern England.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/marco-capital-completes-pro-global-acquisition-as-business-transitions-to-poloworks-brand/">Marco Capital completes Pro Global acquisition as business transitions to PoloWorks brand - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 8.18</div><ul><li>Marco Capital has completed its previously announced acquisition of Pro Global, combining it with PoloWorks to form a specialist insurance services platform.</li>
+<li>The combined business employs approximately 1,400 people and operates from 15 offices across the UK, Europe, North America, Latin America and Australia. Its services include underwriting support, claims, insurance management, delegated authority, broker services and consulting.</li>
+<li>Clients are expected to retain their existing contracts, service teams, relationship managers and services; Marco Capital said the transition would be managed to protect service continuity.</li>
+<li>Rob Gibbs will lead PoloWorks and Pro Global as CEO, with Simon Minshall as Executive Chairman. Steve Lewis is stepping down as Pro Global CEO.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/jarques-miles/">Jarques Miles - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.35</div><ul><li>Willis, a Willis Towers Watson business, named Jarques Miles North America construction professional liability broking leader.</li>
+<li>Miles is based in Chicago and was most recently a senior broker at Willis.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/capacity-marine-names-damon-vaughan-president/">Capacity Marine names Damon Vaughan President - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 7.18</div><ul><li>Capacity Marine Corporation, a specialist marine insurance brokerage operating under Octave Specialty Group, has appointed Damon Vaughan as president with immediate effect, following Walter Wynne’s retirement in May.</li>
+<li>Vaughan has more than 40 years’ experience in international marine insurance, spanning underwriting, reinsurance, brokerage operations and programme development in the US, London and Bermuda.</li>
+<li>Before joining Capacity Marine, Vaughan helped establish Theta Special Risk and co-founded marine MGA Tidal Solutions; he also held roles at McGill &amp; Partners and several other marine insurance and reinsurance organisations.</li>
+<li>Capacity Marine CEO Robert G. Lull cited Vaughan’s experience and industry relationships, and thanked Wynne for his leadership and contribution.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/cat-reinsurance-rate-declines-set-to-continue-in-2027-kbw/">Cat reinsurance rate declines set to continue in 2027: KBW - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 7.12</div><ul><li>KBW expects catastrophe reinsurance rates to fall by the mid-teens at 1 January 2027 renewals, with reinsurers likely to describe pricing as broadly adequate while applying greater selectivity.</li>
+<li>KBW links the expected reductions partly to very limited hurricane losses in 2026, which supported deployable capacity. It also expects competition to relax some terms and conditions tightened in 2023; inflation would reduce attachment points in real terms if they remain unchanged nominally.</li>
+<li>KBW reports gradual deterioration in casualty reinsurance margins, associated with slower primary casualty rate increases and modest but growing inflows of casualty reinsurance ILS capital. It expects ceded casualty loss ratios to rise faster than gross and net ratios as casualty markets soften.</li>
+<li>KBW expects reinsurers’ returns to decline in 2027, even with a normal level of catastrophe losses, citing falling property catastrophe reinsurance rates, slower primary casualty rate increases and rising ceding commissions.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/consilium-establishes-dedicated-transportation-division-to-expand-us-insurance-offering/">Consilium establishes dedicated transportation division to expand US insurance offering - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 6.95</div><ul><li>Consilium has established a dedicated Transportation Risk Solutions Division as part of its expansion in the US insurance market, focused on cover for transportation and logistics businesses.</li>
+<li>Chloe Hagger has been appointed to lead the division. She joins from Prices Forbes, where she was Director – North American Transportation, and brings 11 years of industry experience.</li>
+<li>The division will have its own underwriting capabilities, supported by Lloyd’s and London market capacity, and will use Consilium’s ATOMX platform alongside specialist underwriting expertise. Consilium says quotation responses will be available in less than 24 hours.</li>
+<li>Cover options include Motor Truck Cargo, with limits up to USD $25 million, Automobile Physical Damage, Warehousekeepers Legal Liability, Bailees Coverage, Dealers Open Lot, Garagekeepers Legal Liability, Shippers’ Interest and Transit policies.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancetimes.co.uk/news/marco-capital-completes-acquisition-of-pro-global/1460593.article">Marco Capital completes acquisition of Pro Global</a></h3><div class="meta">Source: www.insurancetimes.co.uk · Score: 6.93</div><ul><li>Marco Capital completed its acquisition of Pro Global following regulatory approval, combining it with existing business PoloWorks.</li>
+<li>The combined platform has approximately 1,400 employees across 15 offices and five regions, with services including underwriting support, delegated authority, claims management, insurance management and accounting.</li>
+<li>Rob Gibbs will lead both businesses as chief executive, while Simon Minshall will serve as executive chairman. Steve Lewis will step down as Pro Global chief executive.</li>
+<li>Pro Global’s operations will transition into a single PoloWorks business and brand. Existing client contracts, service teams, relationship managers and services will remain unchanged during the transition.</li></ul></article>
+<article class="story"><h3><a href="https://www.globalreinsurance.com/home/marco-capital-completes-pro-global-acquisition/1460595.article">Marco Capital completes Pro Global acquisition</a></h3><div class="meta">Source: www.globalreinsurance.com · Score: 6.92</div><ul><li>Marco Capital has completed its acquisition of Pro Global after receiving the required regulatory approvals. Pro Global will be integrated into PoloWorks under a single brand.</li>
+<li>The combined business will employ approximately 1,400 people across 15 offices and operate in the UK, Europe, North America, Latin America and Australia.</li>
+<li>Rob Gibbs will lead both businesses as CEO, with Simon Minshall as executive chairman. Steve Lewis will step down as Pro Global CEO.</li>
+<li>The combined platform will bring together services including underwriting support, claims, delegated authority, insurance management, broker services and operational consulting, alongside access to regulated insurance platforms and Marco Capital’s legacy solutions.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/tearfund-expands-parametric-drought-programme-to-mozambique-and-zimbabwe/">Tearfund expands parametric drought programme to Mozambique and Zimbabwe - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 6.85</div><ul><li>Tearfund has expanded its multi-country parametric drought insurance programme into Mozambique and Zimbabwe, with new funding from the InsuResilience Solutions Fund. The facility already operates in Malawi, Ethiopia, Pakistan and Nepal.</li>
+<li>The cover uses parametric triggers to provide rapid liquidity ahead of severe drought impacts. Risk capacity is supplied by the Natural Disaster Fund, with public funding blended with capacity from Hannover Re and MS Amlin.</li>
+<li>Over two years, Tearfund’s drought insurance payouts totalled $950,000 and assisted nearly 42,000 people. Recent payments supported 1,150 families in Pakistan and 2,772 in Ethiopia.</li>
+<li>The article says a $100,000 payout helped protect livestock, including goats, buffalo, cows and sheep.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/14/895684.htm">US DFC Approves $500 Million in Risk Insurance to Help Ukraine&#x27;s ERU Buy More LNG</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 6.79</div><ul><li>The US International Development Finance Corp (DFC) approved a further $400 million in political risk insurance for Energy Resources of Ukraine (ERU), taking its existing cover from $100 million to $500 million.</li>
+<li>DFC said the cover would support ERU’s natural gas trading and storage activities in Ukraine, with the aim of helping it buy more liquefied natural gas, mostly from the US and also from European suppliers.</li>
+<li>DFC investment chief Conor Coleman said the insurance would protect ERU against expropriation risk. No details were available on which firms would supply the LNG.</li>
+<li>The investment will come from DFC’s balance sheet, not the separate US-Ukraine Reconstruction Investment Fund.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancetimes.co.uk/news/insurance-times-advent-calendar-nick-wright/1460460.article">Insurance Times Advent Calendar: Nick Wright</a></h3><div class="meta">Source: www.insurancetimes.co.uk · Score: 6.58</div><ul><li>Nick Wright, Pen Underwriting’s chief business development officer, said his 2026 industry highlight was Biba’s announcement of next year’s conference theme, ‘The Human Element’.</li>
+<li>He said the industry should embrace digital enablement and AI while retaining human judgement, trust, relationships and expertise gained through real-life experience; he believes those striking the right balance will be the biggest winners.</li>
+<li>Wright thanked brokers, capacity providers, colleagues and customers for meeting 2026’s market challenges and delivering through tough trading conditions.</li>
+<li>For 2027, he wished the industry peace, prosperity and health, and called for a focus on distinguishing value from price and taking a long-term view.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/siriuspoint-backed-life-reinsurance-mga-sparkre-to-start-operations-on-jan-1/">SiriusPoint backed life reinsurance MGA SparkRe to start operations on Jan 1 - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 6.27</div><ul><li>SiriusPoint-backed SparkRe, a Zurich-based specialist life reinsurance MGA, is due to commence operations on 1 January 2027.</li>
+<li>SparkRe was founded by seven professionals who built SiriusPoint’s life reinsurance business. SiriusPoint will retain a significant ownership stake, provide long-term capacity support and have Executive Leadership Team members on SparkRe’s board.</li>
+<li>SparkRe will initially focus on short-term life reinsurance, across proportional and non-proportional structures, combining delegated underwriting authority, actuarial expertise and deal structuring.</li>
+<li>The founders said existing in-force business will continue as it is, with SparkRe handling the next renewal.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/national/2026/12/14/895755.htm">Register: Risky Future AI Tools for Insurance CX &#x27;Demo Day&#x27; on December 16</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 6.07</div><ul><li>Insurance Journal’s Risky Future series is hosting a free online “Insurance Customer Experience” Demo Day on Wednesday, 16 December 2026, starting at 1pm ET.</li>
+<li>The event is aimed at carriers, retail agencies, customer experience leaders, and digital and marketing teams. Demonstrations will cover tools for customer-journey stages including onboarding, servicing, claims and retention.</li>
+<li>Vendors are expected to demonstrate personalisation, omni-channel engagement, analytics and service automation. Each sponsored presentation, demo or case study will last 15–20 minutes.</li>
+<li>The listed speakers are representatives of Quandri, OutSystems and Cotality; the article describes their respective offerings in insurance agency operations, insurer applications and property data and workflows.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/lockton-acquires-33-4-stake-in-japans-kyoritsu-insurance-brokers/">Lockton acquires 33.4% stake in Japan’s Kyoritsu Insurance Brokers - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 5.67</div><ul><li>Lockton has agreed to acquire a 33.4% stake in Kyoritsu Insurance Brokers of Japan (KIB); Kyoritsu will retain a 66.6% majority interest.</li>
+<li>The business is expected to operate as Kyoritsu Lockton Insurance Brokers Co., Ltd. (KLIB) from 1 January 2027.</li>
+<li>Kyoritsu has 11 offices from Sapporo to Fukuoka and serves about 5,000 corporate clients, including around 400 listed companies.</li>
+<li>Lockton also plans to establish a separate Japan joint venture, in which it will hold a majority stake and Kyoritsu will participate.</li></ul></article>
+    </div>
+
+    <footer>Generated 2026-12-15T08:19:04Z. Daily digest of public sources; links included for attribution.</footer>
+  </div>
+</body>
+</html>
