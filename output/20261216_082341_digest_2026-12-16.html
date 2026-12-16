@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lloyd&#x27;s Market Digest · 2026-12-16</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon-16x16.png" />
+  <link rel="shortcut icon" href="../assets/favicon.ico" />
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="437496fb-55fb-49de-a10e-e6f4d61e9a73"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,600;6..72,700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f3f5f8;
+      --surface: #ffffff;
+      --surface-alt: #eef2f7;
+      --ink: #0d1b2a;
+      --ink-soft: #334a62;
+      --line: #d4dde8;
+      --brand: #0f4c81;
+      --brand-strong: #0a3559;
+      --accent: #be8f33;
+      --accent-soft: #f7ecd5;
+      --shadow: 0 18px 45px rgba(13, 27, 42, 0.1);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      font-family: "Manrope", "Avenir Next", "Segoe UI", sans-serif;
+      line-height: 1.6;
+      background:
+        radial-gradient(circle at 0% 0%, rgba(190, 143, 51, 0.18), transparent 36%),
+        radial-gradient(circle at 100% 10%, rgba(15, 76, 129, 0.16), transparent 34%),
+        linear-gradient(180deg, #f7f8fa 0%, #eef2f7 100%);
+    }
+    .page {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 30px 16px 52px;
+    }
+    header {
+      background: linear-gradient(120deg, rgba(10, 53, 89, 0.96), rgba(15, 76, 129, 0.92));
+      color: #f8fbff;
+      padding: 24px 20px;
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      position: relative;
+      overflow: hidden;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      inset: auto -80px -90px auto;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(190, 143, 51, 0.34), transparent 70%);
+      pointer-events: none;
+    }
+    header img {
+      width: 72px;
+      height: 72px;
+      object-fit: contain;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.92);
+      padding: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.65);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+      position: relative;
+      z-index: 1;
+    }
+    header .title-block {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      position: relative;
+      z-index: 1;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.45rem, 2.9vw, 2.2rem);
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+      font-family: "Newsreader", Georgia, serif;
+    }
+    header .meta {
+      color: rgba(236, 243, 250, 0.95);
+      font-size: 14px;
+    }
+    .digest-nav {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .nav-btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13px;
+      color: #ffffff;
+      background: linear-gradient(120deg, var(--brand), var(--brand-strong));
+      border: 1px solid rgba(7, 38, 65, 0.45);
+      padding: 9px 13px;
+      border-radius: 10px;
+      box-shadow: 0 10px 20px rgba(10, 53, 89, 0.18);
+      transition: transform 120ms ease, box-shadow 120ms ease;
+    }
+    .nav-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 13px 26px rgba(10, 53, 89, 0.24);
+    }
+    .nav-btn.nav-home {
+      background: linear-gradient(120deg, #113a5d, #0d2f4b);
+    }
+    .nav-btn.nav-latest {
+      background: linear-gradient(120deg, #7c5c1d, #a97a22);
+      border-color: rgba(124, 92, 29, 0.5);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: minmax(280px, 1.12fr) minmax(0, 0.88fr);
+      gap: 18px;
+      margin-top: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border-radius: 16px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      box-shadow: 0 8px 30px rgba(13, 27, 42, 0.06);
+    }
+    .card h2 {
+      margin-top: 0;
+      font-size: 1.15rem;
+      color: var(--brand-strong);
+      letter-spacing: 0.2px;
+      font-family: "Newsreader", Georgia, serif;
+    }
+    .summary {
+      font-size: 15px;
+      color: var(--ink);
+    }
+    .visual-expand {
+      margin-top: 12px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--surface-alt);
+      overflow: hidden;
+    }
+    .visual-expand summary {
+      cursor: pointer;
+      list-style: none;
+      font-weight: 700;
+      color: var(--brand-strong);
+      font-size: 13px;
+      padding: 10px 12px;
+      border-bottom: 1px solid transparent;
+    }
+    .visual-expand[open] summary {
+      border-bottom-color: var(--line);
+      background: rgba(15, 76, 129, 0.06);
+    }
+    .visual-expand .visual-body {
+      padding: 10px;
+    }
+    .visual-expand img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      display: block;
+    }
+    .visual-expand p {
+      margin: 8px 0 0;
+      font-size: 12px;
+      color: var(--ink-soft);
+    }
+    .themes ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      color: var(--ink-soft);
+    }
+    .themes li {
+      background: var(--surface-alt);
+      border: 1px solid var(--line);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--brand-strong);
+    }
+    .section-title {
+      margin: 26px 0 12px;
+      font-size: 20px;
+      color: var(--ink);
+      font-family: "Newsreader", Georgia, serif;
+    }
+    .story-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+    }
+    .story {
+      background: var(--surface);
+      border-radius: 14px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      box-shadow: 0 5px 14px rgba(13, 27, 42, 0.04);
+    }
+    .story h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+    }
+    .story a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .story a:hover {
+      text-decoration: underline;
+    }
+    .story .meta {
+      font-size: 12px;
+      color: var(--ink-soft);
+      margin-bottom: 8px;
+    }
+    .story .why {
+      font-size: 13px;
+      color: var(--brand);
+      margin-bottom: 8px;
+    }
+    .story ul {
+      padding-left: 18px;
+      margin: 0;
+      color: var(--ink-soft);
+      font-size: 13px;
+    }
+    footer {
+      margin-top: 32px;
+      font-size: 12px;
+      color: var(--ink-soft);
+      text-align: center;
+    }
+    @media (max-width: 860px) {
+      .grid { grid-template-columns: 1fr; }
+      .page { padding: 20px 12px 42px; }
+      header { padding: 20px 16px; }
+    }
+    @media print {
+      body {
+        background: white;
+        color: var(--ink);
+      }
+      header {
+        background: white !important;
+        color: var(--ink) !important;
+        box-shadow: none;
+        border-bottom: 2px solid var(--ink);
+      }
+      .card,
+      .story {
+        box-shadow: none !important;
+        border: 1px solid #ccc !important;
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <img src="London_Lloyds_Market_News_Digest.png" alt="Lloyd's Market Digest logo" />
+      <div class="title-block">
+        <h1>Lloyd's Market Executive Digest</h1>
+        <div class="meta">2026-12-16 · Executive Briefing</div>
+      </div>
+    </header>
+
+    <nav class="digest-nav">
+      <a class="nav-btn nav-home" href="../index.html">Go Back to Home</a>
+      <a class="nav-btn nav-latest" href="digest_2026-12-16.html">Go to the Latest Digest</a>
+    </nav>
+
+    <div class="grid">
+      <section class="card">
+        <h2>Executive summary</h2>
+        <div class="summary">40 highlights selected for 2026-12-16. Sources include: www.artemis.bm, www.businessinsurance.com, www.globalreinsurance.com, www.insurancejournal.com, www.reinsurancene.ws.</div>
+        <details class="visual-expand">
+          <summary>View LinkedIn Visual Summary</summary>
+          <div class="visual-body">
+            <img src="{{ linkedin_image_src }}" alt="{{ linkedin_image_alt }}" />
+            <p>Generated from the same day's LinkedIn digest text.</p>
+          </div>
+        </details>
+      </section>
+      <section class="card themes">
+        <h2>Key themes</h2>
+        <ul>
+          <li>Commercial Insurance</li>
+<li>Global Market</li>
+<li>Risk</li>
+<li>Catastrophe</li>
+<li>ILS</li>
+<li>Lloyds</li>
+        </ul>
+      </section>
+    </div>
+
+    <h2 class="section-title">Highlights</h2>
+    <div class="story-grid">
+      <article class="story"><h3><a href="https://www.businessinsurance.com/us-airline-insurance-rates-surge-as-losses-mount/">US airline insurance rates surge as losses mount - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 25.35</div><ul><li>US airlines renewing coverage in the fourth quarter face steep hull and liability rate increases, exceeding 50% in some cases; airlines viewed more favourably by insurers face increases of 10%–15%.</li>
+<li>Brokers report that sufficient capacity remains to complete placements, but some insurers are reducing participation or becoming more selective. Some have cut their share of individual airline programmes by 25%–50% compared with a year earlier.</li>
+<li>Recent major losses and higher repair and liability costs are weighing on insurer appetite. Brokers say insurers are revising estimates of potential US liability awards and becoming more cautious about the capacity they deploy.</li>
+<li>The increases follow estimated rises of 30%–50% for US airlines in the 2025 renewal season and contrast with typical technical rate increases of about 15% in the international airline market.</li></ul></article>
+<article class="story"><h3><a href="https://www.globalreinsurance.com/dubai-world-insurance-congress/dwic-2026-africa-should-embrace-mgas-to-bolster-insurance-penetration/1460573.article">DWIC 2026: Africa should ‘embrace’ MGAs to bolster insurance penetration</a></h3><div class="meta">Source: www.globalreinsurance.com · Score: 20.21</div><ul><li>Managing general agents (MGAs) are only beginning to enter African and CIMA re/insurance markets. DWIC 2026 roundtable participants said wider adoption could help broaden cover beyond established classes; reported penetration is below 2% in CIMA and around 2% or 2.3% in Africa outside South Africa, according to attendees.</li>
+<li>Participants described the market as traditional, with limited local appetite for newer classes such as cyber security and trade credit. One broking firm that was initially cautious said it now works with around five or six MGAs, which have provided access to opportunities it could not otherwise reach.</li>
+<li>Reinsurers said they want clear data, qualified underwriters and technology-driven underwriting from MGA partners. Other desired qualities included trust, transparency, specialist expertise, business-development capability and a distinctive value proposition.</li>
+<li>Attendees said MGAs can bring difficult-to-insure individual risks together into portfolios, potentially helping make risks such as agriculture and SME goods in transit insurable. They also warned that multiple MGAs or brokers may write parts of the same risk, making accumulation monitoring and integration between reinsurers and MGAs important.</li></ul></article>
+<article class="story"><h3><a href="https://www.globalreinsurance.com/home/pwcs-moore-uptick-in-new-reinsurance-syndicates-is-quite-a-change-at-lloyds/1460598.article">PWC’s Moore: Uptick in new reinsurance syndicates is ‘quite a change’ at Lloyd’s</a></h3><div class="meta">Source: www.globalreinsurance.com · Score: 17.75</div><ul><li>Andy Moore of PwC said new reinsurance syndicates and other entrants have increased the volume of reinsurance at Lloyd’s, including business previously placed with other reinsurers and now brought into Lloyd’s with third-party capital backing.</li>
+<li>Moore said interest in reinsurance at Lloyd’s increased during the 2023–24 hard market, when capacity was constrained. He cited existing reinsurance syndicates expanding line sizes and exposures, alongside new pure reinsurance syndicates; Awbury began underwriting in January 2025.</li>
+<li>Moore identified Lloyd’s aim to diversify its portfolio and London’s investment appeal as drivers of renewed reinsurance appetite. He said London Bridge 2, launched in 2022, enables institutional investment in Lloyd’s business and that investment through the vehicle was approaching £4bn–£5bn.</li>
+<li>Moore said Lloyd’s has seen more credit-only syndicates, following a change from a 6% limit on credit premium for each syndicate. He said this has concentrated credit risk into smaller pools with greater expertise, without substantially changing the market’s total credit-risk volume.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/court-backs-insurers-settlement-of-sewer-line-lawsuit/">Court backs insurer’s settlement of sewer line lawsuit - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 15.75</div><ul><li>Pennsylvania’s Commonwealth Court upheld the dismissal of claims against Selective Insurance and other defendants over the insurer’s settlement of a lawsuit involving the Borough of Loretto.</li>
+<li>Selective settled the federal lawsuit for $17,500 within policy limits, despite the borough’s objection and stated readiness to go to trial.</li>
+<li>The court found the policy gave Selective discretion to investigate or settle claims and did not require it to take the borough’s objection into account. It said the alleged effects on the borough’s insurance profile, coverage access and future costs were speculative.</li>
+<li>The court also dismissed claims including bad faith, breach of contract and legal malpractice; it said the borough had no actual financial loss because Selective paid the defence costs and settlement.</li></ul></article>
+<article class="story"><h3><a href="https://www.globalreinsurance.com/home/the-new-face-of-cyber-threat-why-trust-is-no-longer-enough/1460596.article">The new face of cyber threat: why trust is no longer enough</a></h3><div class="meta">Source: www.globalreinsurance.com · Score: 15.60</div><ul><li>The authors say AI is enabling cybercriminals to create convincing emails, documents, cloned voices and deepfake videos, while using multiple channels to target organisations and exploit trust.</li>
+<li>The article cites three examples: a 2019 voice-cloning fraud that secured a €220,000 transfer; a 2024 Hong Kong video-call scam involving 15 transfers totalling HK$200 million; and a 2025 UK retailer attack in which attackers obtained a password reset by impersonating an employee to a third-party IT help desk.</li>
+<li>The authors recommend independently verifying unexpected requests involving payments, credentials or sensitive data, questioning urgency and pressure, and encouraging employees to report concerns without fear of embarrassment.</li>
+<li>They argue organisations should treat cyber security as a business resilience issue, invest in awareness and build verification into everyday processes.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/allianz-sees-sconset-re-ii-life-sidecar-as-scalable-framework-pg3-also-an-investor/">Allianz sees Sconset Re II life sidecar as &quot;scalable framework.&quot; PG3 also an investor - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 14.52</div><ul><li>Allianz Life has launched Sconset Re II Ltd. with $5 billion of reinsurance covering its existing fixed index annuity portfolio.</li>
+<li>The five-year framework allows for additional reinsurance transactions, including up to $1.5 billion of business per year, according to the article.</li>
+<li>Investors backing the vehicle include T&amp;D Holdings, PG3, Allianz SE and Antares. PIMCO will manage most of the investment portfolio, while Antares will manage a portion through a direct lending strategy.</li>
+<li>Allianz says the arrangement is intended to support capital efficiency and business growth. It estimates that three $5 billion tranches could release up to $800 million to $900 million of capital.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/comcast-targets-wildfire-catastrophe-bond-protection-with-200m-hephaestus-re-ltd/">Comcast targets wildfire catastrophe bond protection with $200m+ Hephaestus Re Ltd. - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 14.03</div><ul><li>Comcast is entering the catastrophe bond market for the first time, seeking at least $200 million of multi-state wildfire protection through Hephaestus Re Ltd. (Series 2026-1).</li>
+<li>The cover is designed to protect Comcast against liability for wildfires deemed to have been ignited by its infrastructure or property. It includes smoke damage and mudslide impacts and applies across nine US states.</li>
+<li>Swiss Re Corporate Solutions is the ceding reinsurer, reinsuring One Belmont Insurance Company, a captive insurer affiliate owned by Comcast. The notes are structured on an indemnity and per-occurrence basis, with cover running from January 2027 to the end of November 2029.</li>
+<li>The $200 million of notes would cover part of a $400 million layer attaching at $600 million of losses and exhausting at $1 billion. The article says the issuance could increase to as much as $400 million, subject to investor appetite.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/principal-financial-restores-services-after-cyber-disruption/">Principal Financial restores services after cyber disruption - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 13.05</div><ul><li>Principal Financial Group said its systems were restored and customers could again access their accounts after a disruption lasting nearly two weeks.</li>
+<li>The company took customer-facing systems offline after identifying suspicious activity late on 2 December, saying this was to protect customer data and accounts.</li>
+<li>Principal’s investigation into the incident’s scope is ongoing with cybersecurity experts. The company said the disruption would not have a material financial impact.</li>
+<li>Fitch Ratings cited operational and reputational risks, and said data exposure, substantial costs or weaknesses in internal controls could put pressure on Principal’s ratings.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/15/895872.htm">Italian Data Center Prepares for Hackers as Europe Builds Digital Euro</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 12.65</div><ul><li>EU institutions agreed legislation for the European Central Bank to issue a digital euro; a pilot is scheduled for September 2027, with a full launch planned for 2029.</li>
+<li>The digital euro is intended to reduce reliance on US payment firms, which process two-thirds of card payments in the 20-nation euro zone. Its proposed features include offline payments and payments during power outages.</li>
+<li>The Bank of Italy and Germany’s Bundesbank jointly operate TARGET Services. The Italian facility monitors more than 13 million transactions daily, according to officials.</li>
+<li>Plans for the digital euro include three regions, each with multiple data centres, designed to withstand natural disasters or major disruption. The ECB says it is also designing for attacks from future quantum computers and considering ways to replace security codes quickly.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/insurance-giant-metlife-reveals-data-breach-as-cyber-hacks-surge/">Insurance giant MetLife reveals data breach as cyber hacks surge - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 12.30</div><ul><li>MetLife said a breach last month exposed certain information in its US group benefits portals; its investigation is ongoing.</li>
+<li>The company took certain systems offline for less than a day and has introduced additional security measures. It said it was not aware of fraudulent or attempted misuse of the affected data.</li>
+<li>MetLife said the incident did not affect its ability to meet customer obligations and is not expected to have a material impact on financial results.</li>
+<li>The article reports other recent incidents affecting Athene and Principal Financial Group, including stolen personal information at Athene and an outage at Principal that led some companies to declare retirement-plan access blackouts.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/holmes-murphy-names-kari-cooling-president-of-brokerage-services/">Holmes Murphy names Kari Cooling president of brokerage services - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 11.80</div><ul><li>Holmes Murphy named Kari Cooling president of brokerage services, effective 1 January. She will also remain executive vice-president and managing director of property casualty.</li>
+<li>Cooling succeeds Jay Reavis, who was named Holmes Murphy president. She joined the company as an intern 25 years ago and joined its board of managers in 2019 and executive committee in 2022.</li>
+<li>Reed McManigal, property casualty sales leader, was named to the board of managers. Brooks Deibele, employee benefits practice leader, and CFO Lindsay Chase were named to the executive committee.</li>
+<li>The appointments were announced alongside three other senior appointments and take effect on 1 January.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/marsh-to-drop-mclennan-from-corporate-name/">Marsh to drop McLennan from corporate name - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 11.72</div><ul><li>Marsh will change its legal name from Marsh &amp; McLennan Companies Inc. to Marsh Inc. on 1 January 2027; its shares will trade under the new corporate name from 4 January.</li>
+<li>The change completes a phased rebranding announced in October 2025, bringing the company’s insurance and reinsurance brokerage, employee benefits, investment and consulting businesses under the Marsh name.</li>
+<li>The company adopted the Marsh brand in January 2026 and changed its ticker from MMC to MRSH. Its brokerage became Marsh Risk, Oliver Wyman Group became Marsh Management Consulting, Guy Carpenter became Marsh Re, and Mercer became Marsh People and Investments; Oliver Wyman retained its marketplace name.</li>
+<li>Marsh also established a business and client services unit combining its technology, data and operations teams.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/zurich-sixth-street-to-launch-lloyds-reinsurance-syndicate/">Zurich, Sixth Street to launch Lloyd’s reinsurance syndicate - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 11.68</div><ul><li>Zurich Insurance Group and Sixth Street have agreed to launch a Lloyd’s reinsurance syndicate, subject to regulatory approval.</li>
+<li>Syndicate 6107, managed by Beazley, is due to be repositioned to underwrite Zurich business from 1 January 2027 and will reinsure part of Zurich’s property and casualty portfolio.</li>
+<li>Sixth Street will provide capital through Lloyd’s London Bridge 2 structure; Beazley Furlonge will be the managing agent. The amount of capacity was not disclosed.</li>
+<li>Zurich said the syndicate will provide additional multi-year reinsurance capacity to support its growth and generate fee income.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/zurich-partners-with-sixth-street-on-reinsurance-sidecar-syndicate-at-lloyds-uses-london-bridge-2/">Zurich partners with Sixth Street on reinsurance sidecar syndicate at Lloyd’s, uses London Bridge 2 - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 10.57</div><ul><li>Zurich Insurance Group and Sixth Street are launching a sidecar-style Lloyd’s reinsurance syndicate, managed by Beazley Furlonge Limited, to provide capacity for Zurich’s property and casualty portfolio.</li>
+<li>Zurich will reinsure part of its outward reinsurance programme to existing syndicate 6107, which is due to be repositioned to reinsure Zurich business from 1 January 2027. Sixth Street will provide the third-party capital, channelled through London Bridge 2 PCC.</li>
+<li>Zurich said the syndicate will add capacity to its existing reinsurance arrangements through a multi-year commitment. Zurich also expects fee income from the venture and said it will support the company’s future growth.</li>
+<li>Zurich described the initiative as the first joint venture since its acquisition of Beazley.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/ils-nyc-2027-conference-announcing-four-more-expert-speakers/">ILS NYC 2027 conference: Announcing four more expert speakers - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 10.47</div><ul><li>Artemis announced four additional speakers for its ILS NYC 2027 conference: Philipp Kusche of Howden Capital Markets &amp; Advisory, Michael Stahel of LGT ILS Partners, Samir Shah of Ledger Investing and Peter DiFiore of Neuberger ILS.</li>
+<li>The full-day catastrophe bond and insurance-linked securities conference will take place in New York on 5 February 2027. The agenda is yet to be announced.</li>
+<li>The programme is expected to include discussions on a 30-year milestone and the future of the ILS industry, alongside networking opportunities.</li>
+<li>More than 400 people attended the previous year’s conference; Artemis expects similar attendance in 2027.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/csu-anticipates-high-likelihood-of-an-active-2027-atlantic-hurricane-season/">CSU anticipates high likelihood of an active 2027 Atlantic hurricane season - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 10.28</div><ul><li>Colorado State University’s tropical meteorology team says there is a high likelihood of an active 2027 Atlantic hurricane season, based on current climate signals; it has not yet issued a quantitative forecast.</li>
+<li>The team expects very strong El Niño conditions to dissipate by summer 2027, with neutral ENSO or La Niña conditions possible during the August–October peak, potentially bringing more hurricane-favourable wind shear.</li>
+<li>Tropical Atlantic sea-surface temperatures were at record-warm levels for early December, and CSU believes the Atlantic Main Development Region is likely to be warmer than normal next summer, although conditions may change.</li>
+<li>CSU described 2026 as one of the quietest Atlantic seasons on record, with one hurricane—the fewest since 1925—and attributed much of the inactivity to strong El Niño and record-high vertical wind shear in the western tropical Atlantic.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/isc-names-former-gallagher-executive-as-cfo/">ISC names former Gallagher executive as CFO - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 9.97</div><ul><li>Integrated Specialty Coverages (ISC), a managing general agency and wholesale brokerage, appointed former Arthur J. Gallagher executive Vanja Trifunovic as chief financial officer.</li>
+<li>Trifunovic spent more than 20 years at Gallagher, including the past decade as West Coast regional CFO; earlier, she held financial roles at Brown &amp; Brown.</li>
+<li>ISC’s previous CFO, Brad Perilman, joined managing general underwriter Arden Insurance Services as CFO in August.</li>
+<li>Founded in 2016, ISC operates more than 40 specialty insurance programmes and writes more than $450 million in premium, according to its website.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/facultative-property-reinsurance-market-remains-competitive-ahead-of-2027-renewals-amwins-re/">Facultative property reinsurance market remains competitive ahead of 2027 renewals: Amwins Re - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 9.93</div><ul><li>The facultative property reinsurance market is competitive, with abundant capacity and rate reductions commonly reported at 10%–30%; some heavily marketed or oversubscribed placements have seen decreases exceeding 40%–50%.</li>
+<li>Reinsurers are offering larger line sizes, while cedents are testing alternatives to incumbent providers. Some are using larger individual carrier participations and less facultative support, and follow-form capacity is expanding.</li>
+<li>Pricing and appetite vary by risk. Tier 1 wind and Florida are seeing significant pricing pressure, while West Coast wildfire exposures and large municipal schedules remain challenging, according to Amwins Re EVP Jennifer Del Re.</li>
+<li>Accurate valuations, engineering reports, catastrophe exposure details and loss history can help reinsurers assess risks. Del Re also advised cedents to review limits, coverage provisions and panel composition, not price alone.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/southcentral/2026/12/15/895919.htm">Texas Lawmakers Urge Trump to Speed Up Screwworm Eradication Efforts</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 9.73</div><ul><li>A bipartisan letter signed by 103 current and incoming Texas House members urged President Donald Trump to accelerate efforts to eradicate New World screwworm, citing risks to food supplies, rural communities and livestock and agriculture industries.</li>
+<li>The article reports 42 confirmed Texas cases so far this month and 246 cases across Texas, New Mexico and Arizona since the parasite re-emerged in Texas in June; nearly 200 were in Texas.</li>
+<li>A $750 million sterile-fly facility is being built at Moore Air Base in Edinburg. It is scheduled for completion next April and is expected to produce about 300 million sterile flies a week.</li>
+<li>Lawmakers asked for faster facility construction, expedited development of safe treatments and financial support for ranchers and livestock producers to offset response costs.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/144a-property-catastrophe-bond-issuance-hits-24bn-in-2026-breaking-annual-record/">144A property catastrophe bond issuance hits $24bn in 2026, breaking annual record - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 9.56</div><ul><li>Settled Rule 144A property catastrophe bond issuance reached $24.086 billion in 2026, surpassing the previous annual record of just over $23.87 billion set in 2025.</li>
+<li>Newly settled bonds from Selective Insurance and North Carolina Farm Bureau added a combined $1 billion to the 2026 total.</li>
+<li>Artemis forecasts 2026 issuance of $26.636 billion for Rule 144A property cat bonds and just over $27.22 billion for all Rule 144A cat bonds; these totals could rise as more deals are marketed or scheduled to settle.</li>
+<li>Artemis projects total catastrophe bond issuance across the deal types it tracks, including privately placed deals, will exceed $27.62 billion, above the 2025 record of just over $25.6 billion.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/peak-re-poised-for-double-digit-premium-growth-sp/">Peak Re poised for double-digit premium growth: S&amp;P - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 9.18</div><ul><li>S&amp;P Global Ratings projects Peak Reinsurance AG’s premiums will grow by roughly 10% annually over the next two years.</li>
+<li>The Switzerland-based reinsurer is expected to expand selectively in Central and Eastern Europe and Latin America.</li>
+<li>Expansion is projected to lift Peak Re’s share of its Hong Kong-based parent’s gross written premiums to about 10% over two years, from 8% in 2025.</li>
+<li>S&amp;P says Peak Re’s relatively small scale and natural catastrophe exposure could continue to cause fluctuations in operating results.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/power-outage-has-fishy-explanation/">Power outage has fishy explanation - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 8.98</div><ul><li>An 18-inch gar apparently dropped by an osprey landed on a transformer in North Carolina, interrupting electricity to about 40 customers of Carteret-Craven Electric Cooperative.</li>
+<li>The outage lasted about 30 minutes; utility workers removed the fish and restored power.</li>
+<li>The cooperative said the officially recorded cause was “fish on a transformer”.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/msig-taps-axa-xl-executive-for-casualty-role/">MSIG taps Axa XL executive for casualty role - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 8.92</div><ul><li>MSIG USA named Lexi Bueno casualty portfolio manager on Tuesday.</li>
+<li>Bueno is based in Chicago and previously led Central US risk management within Axa XL’s US casualty team.</li>
+<li>She joined Axa XL as an underwriter in 2021, after working as a client manager at Willis Towers Watson.</li>
+<li>Bueno received a 2025 Business Insurance Break Out Award.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/farmers-now-targeting-up-to-600m-topanga-re-2026-1-multi-peril-catastrophe-bond/">Farmers now targeting up to $600m Topanga Re 2026-1 multi-peril catastrophe bond - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 8.72</div><ul><li>Farmers Insurance Group has raised its target for the Topanga Re (Series 2026-1) catastrophe bond to $500 million–$600 million, from an initial target of at least $450 million.</li>
+<li>The four-year reinsurance cover is intended to protect Farmers and subsidiary underwriting entities against certain US losses from named storms, earthquakes, severe weather and fire, on a per-occurrence and indemnity-trigger basis, through the end of 2030.</li>
+<li>The Class A notes have an initial base expected loss of 0.86%. Their risk-interest spread guidance has been updated to 3.25%, from an initial range of 3%–3.5%.</li>
+<li>If issued at $600 million, the deal would bring Farmers’ catastrophe-bond-backed reinsurance limit in force to about $1 billion, alongside its $400 million Topanga Re 2025-1 cover, which remains in force until the end of 2029.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/woolworths-loses-116m-to-cyberattack/">Woolworths loses $116M to cyberattack - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 8.63</div><ul><li>Woolworths Group Ltd. lost an estimated A$180 million (US$116 million) in sales in less than a week after a cyberattack forced it to suspend online orders.</li>
+<li>The retailer expects further losses until its digital store and internal systems are restored.</li>
+<li>The outage disrupted inventory management, product labelling, centralised CCTV monitoring and digital temperature logging for hot roast chickens.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/lma-and-iua-announce-five-committee-election-results-for-2027/">LMA and IUA announce five committee election results for 2027 - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 8.55</div><ul><li>The LMA and IUA announced election results for five market committees, with members taking up their positions from 2027.</li>
+<li>The committees cover personal accident, terrorism and political violence, worldwide property, renewable energy and power generation.</li>
+<li>Elected members will represent the underwriting community, address emerging risks and develop market-led solutions to technical and underwriting issues.</li>
+<li>The LMA and IUA said the joint committees provide a forum for their members to cooperate on issues affecting the London insurance market.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/rokstone-expands-aviation-underwriting-capacity/">Rokstone expands aviation underwriting capacity - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 8.53</div><ul><li>Rokstone Group Ltd., headquartered in London, has expanded its aviation division’s capabilities through a new international aviation binding authority.</li>
+<li>The authority provides up to $5 million in hull capacity and $40 million in liability capacity.</li>
+<li>It enables Rokstone Aviation to underwrite in the UK and European Economic Area for direct insurance and facultative reinsurance placements.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/australian-storm-losses-top-73m/">Australian storm losses top $73M - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 8.48</div><ul><li>Storms across Queensland and New South Wales from 11 to 17 November caused more than A$113 million (US$73 million) in insured losses, according to the Insurance Council of Australia, Insurance News reported.</li>
+<li>Strong winds, heavy rain and large hail tore off roofs, destroyed fences and caused water damage.</li>
+<li>The excerpt provides no further detail on the losses.</li></ul></article>
+<article class="story"><h3><a href="https://www.globalreinsurance.com/home/reinsurance-placement-tech-reaches-tipping-point-supercede-ceo/1460600.article">Reinsurance placement tech reaches ‘tipping point’: Supercede CEO</a></h3><div class="meta">Source: www.globalreinsurance.com · Score: 8.35</div><ul><li>Supercede CEO Jerad Leigh says growing adoption among cedants, brokers and reinsurers is creating a network effect and shifting demand for its reinsurance placement platform towards inbound uptake.</li>
+<li>The company has recently announced Ascot and Inigo as clients. Leigh says Supercede’s strategy began by focusing on reinsurance buyers, with brokers and counterparties joining through the placement process.</li>
+<li>Leigh says the platform gives cedants visibility of placements during renewals, helping them compare trading relationships and available capacity while there is still time to act.</li>
+<li>According to Leigh, the platform is used by eight of the 10 largest reinsurance brokers, seven of the top 10 reinsurer groups and four of the 20 largest Lloyd’s syndicates.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/paul-bantick-2/">Paul Bantick - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.72</div><ul><li>Zurich Insurance Group named the leadership team for its combined global specialty business after completing its $10.9 billion acquisition of London-based Beazley in October.</li>
+<li>Beazley Chief Underwriting Officer Paul Bantick will oversee underwriting operations for the combined specialty business, effective 1 January.</li>
+<li>The leadership team draws senior executives from both Zurich and Beazley.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/vinicio-cellerini/">Vinicio Cellerini - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.67</div><ul><li>Zurich Insurance Group named the leadership team for its combined global specialty business after acquiring London-based Beazley for $10.9 billion in October.</li>
+<li>Vinicio Cellerini, Zurich’s global head of customer and distribution management for commercial insurance, was named chief commercial officer.</li>
+<li>The leadership team includes senior executives from both Zurich and Beazley; the excerpt does not provide further details.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/troy-dehmann/">Troy Dehmann - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.63</div><ul><li>Zurich Insurance Group named the leadership team for its combined global specialty business after acquiring London-based Beazley for $10.9 billion in October.</li>
+<li>Beazley Chief Operating Officer Troy Dehmann will continue in the same role in the enlarged business.</li>
+<li>The excerpt does not provide further details about the leadership team.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/vanja-trifunovic/">Vanja Trifunovic - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.62</div><ul><li>Integrated Specialty Coverages (ISC), a managing general agency and wholesale brokerage, named Vanja Trifunovic chief financial officer.</li>
+<li>Trifunovic had been West Coast regional CFO at Arthur J. Gallagher &amp; Co.</li>
+<li>ISC’s previous CFO, Brad Perilman, joined managing general underwriter Arden Insurance Services as CFO in August.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/sid-medappa/">Sid Medappa - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.58</div><ul><li>Zurich Insurance Group named the leadership team for its combined global specialty business after acquiring London-based Beazley for $10.9 billion in October.</li>
+<li>Sid Medappa, Zurich’s chief risk officer for Asia Pacific, was named head of risk.</li>
+<li>The combined business’s leadership team includes senior executives from both Zurich and Beazley.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/lexi-bueno-3/">Lexi Bueno - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.50</div><ul><li>MSIG USA named Lexi Bueno casualty portfolio manager on 15 December 2026.</li>
+<li>Bueno is based in Chicago and previously led Central U.S. risk management within AXA XL’s U.S. casualty team.</li>
+<li>Bueno received a 2025 Business Insurance Break Out Award.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/kari-cooling/">Kari Cooling - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.38</div><ul><li>Holmes Murphy named Kari Cooling president of brokerage services, effective 1 January 2027.</li>
+<li>Cooling succeeds Jay Reavis, who was named Holmes Murphy president.</li>
+<li>Cooling will continue as executive vice president and managing director of property casualty.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/megan-mccarthy/">Megan McCarthy - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.30</div><ul><li>Megan McCarthy has joined Vantage as chief marketing officer of facultative reinsurance.</li>
+<li>She previously worked at Arch Re Facultative, most recently as managing director of the Northeast region.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/neutral-outlook-expected-for-latam-insurers-amid-regional-variations-fitch/">Neutral outlook expected for LatAm insurers amid regional variations: Fitch - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 7.22</div><ul><li>Fitch Ratings expects Latin American insurers’ credit fundamentals to remain broadly stable through 2027, supporting a neutral sector outlook across most of the region. Colombia is the exception, with a deteriorating outlook; 87% of Fitch-rated insurers have Stable Rating Outlooks, 9% Positive and 4% Negative, a distribution Fitch expects to remain largely unchanged.</li>
+<li>Brazil, Chile and Mexico are expected to anchor regional stability, supported by solid capitalisation, investment yields and profitability. Fitch forecasts Brazil’s non-life combined ratio at around 94% in 2027, and Mexico’s nominal premium growth to rise to 8.5% from 4.7% in 2026, with sector solvency coverage projected at 3.2x.</li>
+<li>Non-life margins face pressure across the region. Fitch expects Chile’s combined ratio to remain at 96%–98% in 2027, while Mexican insurers focused on motor, accident and health face rising medical costs and claims inflation, particularly where pricing flexibility is limited.</li>
+<li>Colombia is the main source of regional weakness: its non-life combined ratio is forecast at approximately 103% in 2027, up from 98% in 2025. Motor and mandatory traffic accident claims, earthquake reinstatement expenses, annuity reserve liabilities and the transition to IFRS 17 are expected to strain capital and earnings quality.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/ashley-maguire/">Ashley Maguire - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.20</div><ul><li>Schrager Hampson Aviation Insurance Group named Ashley Maguire group chief operating officer on 15 December 2026.</li>
+<li>Maguire was previously general manager of Schrager Hampson Aviation Insurance Agency.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/rachel-lewis/">Rachel Lewis - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.17</div><ul><li>Schrager Hampson Aviation Insurance Group named Rachel Lewis general manager of Schrager Hampson Aviation Insurance Agency.</li>
+<li>Lewis was previously the agency’s operations manager.</li></ul></article>
+    </div>
+
+    <footer>Generated 2026-12-16T08:23:41Z. Daily digest of public sources; links included for attribution.</footer>
+  </div>
+</body>
+</html>
