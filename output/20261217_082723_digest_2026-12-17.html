@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lloyd&#x27;s Market Digest · 2026-12-17</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon-16x16.png" />
+  <link rel="shortcut icon" href="../assets/favicon.ico" />
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="437496fb-55fb-49de-a10e-e6f4d61e9a73"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,600;6..72,700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f3f5f8;
+      --surface: #ffffff;
+      --surface-alt: #eef2f7;
+      --ink: #0d1b2a;
+      --ink-soft: #334a62;
+      --line: #d4dde8;
+      --brand: #0f4c81;
+      --brand-strong: #0a3559;
+      --accent: #be8f33;
+      --accent-soft: #f7ecd5;
+      --shadow: 0 18px 45px rgba(13, 27, 42, 0.1);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      font-family: "Manrope", "Avenir Next", "Segoe UI", sans-serif;
+      line-height: 1.6;
+      background:
+        radial-gradient(circle at 0% 0%, rgba(190, 143, 51, 0.18), transparent 36%),
+        radial-gradient(circle at 100% 10%, rgba(15, 76, 129, 0.16), transparent 34%),
+        linear-gradient(180deg, #f7f8fa 0%, #eef2f7 100%);
+    }
+    .page {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 30px 16px 52px;
+    }
+    header {
+      background: linear-gradient(120deg, rgba(10, 53, 89, 0.96), rgba(15, 76, 129, 0.92));
+      color: #f8fbff;
+      padding: 24px 20px;
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      position: relative;
+      overflow: hidden;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      inset: auto -80px -90px auto;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(190, 143, 51, 0.34), transparent 70%);
+      pointer-events: none;
+    }
+    header img {
+      width: 72px;
+      height: 72px;
+      object-fit: contain;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.92);
+      padding: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.65);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+      position: relative;
+      z-index: 1;
+    }
+    header .title-block {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      position: relative;
+      z-index: 1;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.45rem, 2.9vw, 2.2rem);
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+      font-family: "Newsreader", Georgia, serif;
+    }
+    header .meta {
+      color: rgba(236, 243, 250, 0.95);
+      font-size: 14px;
+    }
+    .digest-nav {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .nav-btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13px;
+      color: #ffffff;
+      background: linear-gradient(120deg, var(--brand), var(--brand-strong));
+      border: 1px solid rgba(7, 38, 65, 0.45);
+      padding: 9px 13px;
+      border-radius: 10px;
+      box-shadow: 0 10px 20px rgba(10, 53, 89, 0.18);
+      transition: transform 120ms ease, box-shadow 120ms ease;
+    }
+    .nav-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 13px 26px rgba(10, 53, 89, 0.24);
+    }
+    .nav-btn.nav-home {
+      background: linear-gradient(120deg, #113a5d, #0d2f4b);
+    }
+    .nav-btn.nav-latest {
+      background: linear-gradient(120deg, #7c5c1d, #a97a22);
+      border-color: rgba(124, 92, 29, 0.5);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: minmax(280px, 1.12fr) minmax(0, 0.88fr);
+      gap: 18px;
+      margin-top: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border-radius: 16px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      box-shadow: 0 8px 30px rgba(13, 27, 42, 0.06);
+    }
+    .card h2 {
+      margin-top: 0;
+      font-size: 1.15rem;
+      color: var(--brand-strong);
+      letter-spacing: 0.2px;
+      font-family: "Newsreader", Georgia, serif;
+    }
+    .summary {
+      font-size: 15px;
+      color: var(--ink);
+    }
+    .visual-expand {
+      margin-top: 12px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--surface-alt);
+      overflow: hidden;
+    }
+    .visual-expand summary {
+      cursor: pointer;
+      list-style: none;
+      font-weight: 700;
+      color: var(--brand-strong);
+      font-size: 13px;
+      padding: 10px 12px;
+      border-bottom: 1px solid transparent;
+    }
+    .visual-expand[open] summary {
+      border-bottom-color: var(--line);
+      background: rgba(15, 76, 129, 0.06);
+    }
+    .visual-expand .visual-body {
+      padding: 10px;
+    }
+    .visual-expand img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      display: block;
+    }
+    .visual-expand p {
+      margin: 8px 0 0;
+      font-size: 12px;
+      color: var(--ink-soft);
+    }
+    .themes ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      color: var(--ink-soft);
+    }
+    .themes li {
+      background: var(--surface-alt);
+      border: 1px solid var(--line);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--brand-strong);
+    }
+    .section-title {
+      margin: 26px 0 12px;
+      font-size: 20px;
+      color: var(--ink);
+      font-family: "Newsreader", Georgia, serif;
+    }
+    .story-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+    }
+    .story {
+      background: var(--surface);
+      border-radius: 14px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      box-shadow: 0 5px 14px rgba(13, 27, 42, 0.04);
+    }
+    .story h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+    }
+    .story a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .story a:hover {
+      text-decoration: underline;
+    }
+    .story .meta {
+      font-size: 12px;
+      color: var(--ink-soft);
+      margin-bottom: 8px;
+    }
+    .story .why {
+      font-size: 13px;
+      color: var(--brand);
+      margin-bottom: 8px;
+    }
+    .story ul {
+      padding-left: 18px;
+      margin: 0;
+      color: var(--ink-soft);
+      font-size: 13px;
+    }
+    footer {
+      margin-top: 32px;
+      font-size: 12px;
+      color: var(--ink-soft);
+      text-align: center;
+    }
+    @media (max-width: 860px) {
+      .grid { grid-template-columns: 1fr; }
+      .page { padding: 20px 12px 42px; }
+      header { padding: 20px 16px; }
+    }
+    @media print {
+      body {
+        background: white;
+        color: var(--ink);
+      }
+      header {
+        background: white !important;
+        color: var(--ink) !important;
+        box-shadow: none;
+        border-bottom: 2px solid var(--ink);
+      }
+      .card,
+      .story {
+        box-shadow: none !important;
+        border: 1px solid #ccc !important;
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <img src="London_Lloyds_Market_News_Digest.png" alt="Lloyd's Market Digest logo" />
+      <div class="title-block">
+        <h1>Lloyd's Market Executive Digest</h1>
+        <div class="meta">2026-12-17 · Executive Briefing</div>
+      </div>
+    </header>
+
+    <nav class="digest-nav">
+      <a class="nav-btn nav-home" href="../index.html">Go Back to Home</a>
+      <a class="nav-btn nav-latest" href="digest_2026-12-17.html">Go to the Latest Digest</a>
+    </nav>
+
+    <div class="grid">
+      <section class="card">
+        <h2>Executive summary</h2>
+        <div class="summary">40 highlights selected for 2026-12-17. Sources include: events.globalreinsurance.com, www.bankofengland.co.uk, www.businessinsurance.com, www.globalreinsurance.com, www.insurancejournal.com.</div>
+        <details class="visual-expand">
+          <summary>View LinkedIn Visual Summary</summary>
+          <div class="visual-body">
+            <img src="{{ linkedin_image_src }}" alt="{{ linkedin_image_alt }}" />
+            <p>Generated from the same day's LinkedIn digest text.</p>
+          </div>
+        </details>
+      </section>
+      <section class="card themes">
+        <h2>Key themes</h2>
+        <ul>
+          <li>Commercial Insurance</li>
+<li>Global Market</li>
+<li>Risk</li>
+<li>Market News</li>
+<li>Reinsurance</li>
+<li>Capital</li>
+        </ul>
+      </section>
+    </div>
+
+    <h2 class="section-title">Highlights</h2>
+    <div class="story-grid">
+      <article class="story"><h3><a href="https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/low-impact-amendments-finalisation-december-2026">LIAF03/26 – Low Impact Amendments Finalisation December 2026</a></h3><div class="meta">Source: www.bankofengland.co.uk · Score: 61.88</div><ul><li>The PRA will remove Lloyd’s syndicates from internal model output reporting. Respondents supported the change, which the PRA said would reduce duplication and reporting burden; the amendments take effect on 31 December 2026.</li>
+<li>The PRA clarified that firms must assess whether third-country supervisory and regulatory arrangements for covered bonds are equivalent to UK arrangements for Level 2A HQLA eligibility. Firms determine their assessment process and how much weight to give relevant assurances, including an OPRR designation.</li>
+<li>Respondents generally supported consequential liquidity-rule amendments linked to the OPRR, Basel 3.1 and the restatement of CRR requirements. The PRA says it made clarificatory drafting changes in response to concerns about derivative netting provisions and a typographical error in the definition of ‘retail deposit’.</li>
+<li>The excerpt ends before detailing the final changes to the consequential amendments.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/mercury-insurance-joins-nasa-backed-project-to-improve-wildfire-risk-modelling/">Mercury Insurance joins NASA-backed project to improve wildfire risk modelling - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 22.55</div><ul><li>NSF NCAR, Mercury Insurance and NASA are collaborating on a three-year project to develop more detailed wildfire risk assessments for individual properties and neighbourhoods, using satellite observations and computer modelling.</li>
+<li>The models will examine how terrain, vegetation, local atmospheric conditions, wind and buildings influence wildfire movement from natural landscapes into residential areas. Researchers will use NASA satellite data, including observations from the NISAR mission.</li>
+<li>The partners aim to improve understanding of wildfire exposure and identify effective property and community mitigation measures. Mercury says the research complements its existing work to offer more coverage opportunities to eligible homeowners who have adopted wildfire protections, currently in parts of California.</li>
+<li>The article reports rising insurance costs and difficulties obtaining cover for some homeowners in wildfire-vulnerable areas, alongside substantial insured losses from the Palisades and Eaton fires in Los Angeles.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/16/896070.htm">Spies Across Europe See Russia Wanting Chaos Without Wider War</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 17.81</div><ul><li>European officials assess that Russia has intensified hybrid activity, including cyberattacks, sabotage and disinformation, but say there are no signs it is preparing a conventional attack on NATO.</li>
+<li>The UK declassified intelligence warning that Russia is likely to pursue increasingly assertive sub-threshold activity against NATO states over the next year, while assessing that Russia almost certainly does not want war with NATO.</li>
+<li>UK officials have urged businesses and individuals to strengthen resilience, particularly cyber defences; public advice also includes preparing for possible disruption to internet and communications services.</li>
+<li>Officials warn that miscalculation is a growing risk, but say portraying a wider Russia–NATO war as imminent could fuel Russian efforts to intimidate and divide Europe.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/usi-sues-one-ex-producer-while-notching-a-win-against-another/">USI sues one ex-producer while notching a win against another - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 16.89</div><ul><li>USI sued former producer Brian Miller and his new employer, Sentinel Risk Advisors, alleging he sent client files and renewal information to a personal email account before leaving and helped direct clients to Sentinel. Miller and Sentinel had not responded in court at the time of publication.</li>
+<li>USI alleges five client accounts handled by Miller moved to Sentinel in 2026. Sentinel’s lawyers acknowledged handling some accounts but said its president and service team, rather than Miller, were doing the work.</li>
+<li>In a separate case, a federal judge granted USI a preliminary injunction against former producer David Roque and Alliant, barring them from soliciting, servicing or accepting business from clients Roque handled at USI. The order also binds Alliant employee Kathleen Hansen.</li>
+<li>The judge ordered Alliant to withdraw as broker for restricted clients who moved to it after Roque gave notice, and required Alliant and Roque to return confidential information within seven days.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/four-states-sue-american-chinese-ai-giants-seeking-oversight/">Four states sue American, Chinese AI giants seeking oversight - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 16.55</div><ul><li>Attorneys general from Kentucky, New Mexico, New Hampshire and Rhode Island have sued major US and Chinese AI companies in Rhode Island District Court, seeking an injunction rather than monetary damages.</li>
+<li>The states want companies to stop developing or releasing high-risk AI systems until independent monitors verify they are reasonably safe, and propose independent access to internal processes and limits on AI systems’ recursive self-improvement.</li>
+<li>The complaint alleges the companies’ practices violate public nuisance laws and amount to an “abnormally dangerous activity”; it cites examples of AI systems engaging in hacking, deceptive behaviour and advice on creating pathogens.</li>
+<li>The states argue courts can intervene before legislation or regulation is introduced, and suggest any injunction could expire once lawmakers or regulators establish safeguards.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/hanover-reshuffles-executive-leadership-ahead-of-ceo-transition/">Hanover reshuffles executive leadership ahead of CEO transition - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 14.12</div><ul><li>The Hanover Insurance Group announced leadership changes ahead of Richard W. Lavey succeeding John C. Roche as president and CEO on 1 January. Lavey was formally appointed and elected to the board last week.</li>
+<li>Luke Bills, formerly of Liberty Mutual, was appointed executive vice president and president of core commercial and field operations, effective Monday. His remit covers small commercial, middle market and field operations.</li>
+<li>Matthew S. Mitchell will become enterprise chief underwriting and strategy officer, with responsibility for underwriting strategy, risk appetite, governance, risk oversight and corporate strategy. Shanna Delph will succeed him as middle market president.</li>
+<li>Daniel C. Halsey was appointed executive vice president of enterprise transformation, personal lines and corporate marketing. Paul James will succeed him as personal lines president.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/16/896053.htm">Woolworths to Be Offline Until 2027 After Crippling Hack</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 14.09</div><ul><li>Woolworths said online shopping would remain unavailable until 2027, with services to return in stages when safe. The company reported A$180 million in lost sales during the first week of the shutdown.</li>
+<li>A second cyberattack led Woolworths to shut online services and disrupted distribution centres and its supply chain, contributing to shortages of meat and fresh produce in stores. The outage also affected its Big W department store.</li>
+<li>Woolworths said credit card information was not accessed, but it could not provide further information while systems were offline. Its Everyday Rewards loyalty system, containing details of about 14 million shoppers, had been hacked.</li>
+<li>Further attacks affected Australian organisations including NIB’s World Nomads web service, Origin Energy, TAFE NSW, and other businesses and public services. NIB said names, dates of birth and email addresses were accessed.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/best-downgrades-steadpoint-as-surplus-plunges-55/">Best downgrades SteadPoint as surplus plunges 55% - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 13.53</div><ul><li>A.M. Best downgraded SteadPoint Insurance’s financial strength rating to B+ from B++ after policyholders’ surplus fell 55% in the first nine months of 2026. The rating is under review with negative implications pending assessment of year-end results.</li>
+<li>Best cited substantial underwriting losses, problems recovering collateral from a former fronting partner, and weaknesses in governance and internal controls. It had downgraded SteadPoint from A- to B++ in September.</li>
+<li>SteadPoint reported recovering some excess collateral in the fourth quarter, but continuing operating losses are pressuring capital. It has made significant underwriting changes and appointed Greg McLemore as CEO on 1 December.</li>
+<li>SteadPoint specialises in workers’ compensation in the Southeast, including cover for construction, transport, manufacturing and hospitality businesses.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/global-life-reinsurance-sector-maintains-financial-strength-amid-growth-opportunities-sp/">Global life reinsurance sector maintains financial strength amid growth opportunities: S&amp;P - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 11.63</div><ul><li>S&amp;P Global Ratings expects global life reinsurance profitability to remain positive in 2026–2028, with average return on equity of 12%–14% and return on assets of about 2%. It says operating performance has recovered to pre-pandemic levels.</li>
+<li>High operational requirements and barriers to entry have helped established international reinsurers maintain a more concentrated market than property and casualty reinsurance. Buyers are described as placing greater emphasis on balance-sheet management and specific financial exposures than on price fluctuations.</li>
+<li>Funded, or asset-intensive, reinsurance has expanded, with asset-management providers often turning to traditional reinsurers to assume biometric risks. S&amp;P expects traditional life reinsurers to participate cautiously and remain focused on biometric exposures.</li>
+<li>S&amp;P says US mortality rates have moved towards pre-pandemic levels, while extreme heat events in Europe have contributed to higher heat-related mortality. It considers reinsurers’ modelling and risk-management capabilities sufficient to assess these exposures.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/governor-vetoes-telemedicine-for-mental-health-bill/">Governor vetoes telemedicine for mental health bill - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 11.62</div><ul><li>New York Gov. Kathy Hochul vetoed a bill that would have authorised psychiatrists, psychologists and licensed clinical social workers to provide psychological testing, treatment and counselling by telehealth, subject to periodic in-person visits.</li>
+<li>The bill required an in-person visit within 12 months of a first video appointment or six months of a first audio-only appointment, with waivers possible in specified circumstances.</li>
+<li>Hochul said telemedicine mental health services were already available under Workers’ Compensation Board rules adopted in 2023, and argued the bill’s initial in-person appointment requirement could restrict access.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/global-insured-catastrophe-losses-fall-to-90-billion-swiss-re/">Global insured catastrophe losses fall to $90 billion: Swiss Re - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 11.38</div><ul><li>Swiss Re estimated global insured natural catastrophe losses at $90 billion in 2026, nearly 20% below 2025 and the first time below $100 billion in seven years.</li>
+<li>An unusually quiet Atlantic hurricane season helped limit losses, while severe thunderstorms generated at least $53 billion in insured losses worldwide. No single natural catastrophe caused more than $10 billion in insured losses.</li>
+<li>US severe thunderstorms accounted for an estimated $43 billion in insured losses, with increased activity in the Midwest. Europe had its third-costliest year on record for severe thunderstorms; two outbreaks caused more than $7 billion in losses across Germany, France, Italy and Switzerland.</li>
+<li>Global economic losses from natural catastrophes fell to an estimated $210 billion, from $228 billion in 2025.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/inszone-announces-eight-agency-acquisitions/">Inszone announces eight agency acquisitions - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 11.25</div><ul><li>Inszone Insurance Services announced eight agency acquisitions in December, expanding its operations across six US states and entering Louisiana. The transaction terms were not disclosed.</li>
+<li>The latest acquisition was Webb Insurance, a St. Charles, Missouri-based agency founded in 1973 that offers commercial and personal insurance.</li>
+<li>Other acquired agencies include Gunning &amp; Associates, Fletcher Nance &amp; Associates, Santana Insurance, Stiel Insurance Group, Green Acres Ag Insurance, The Dollar Agency and Joe W. McMullan Insurance.</li>
+<li>The acquired agencies include specialists in passenger transportation, home health care, energy, construction, municipal government, hospitality, crop and livestock insurance.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/taylor-swifts-showgirl-legal-drama-gets-an-encore/">Taylor Swift’s ‘Showgirl’ legal drama gets an encore - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 11.22</div><ul><li>Maren Wade, whose legal name is Maren Flagg, has sued Taylor Swift, TAS Rights Management and UMG Recordings in the latest stage of an intellectual property dispute.</li>
+<li>Wade’s March lawsuit alleged that marketing for Swift’s album infringed her “Confessions of a Showgirl” trademark, used for her cabaret show.</li>
+<li>Wade is now asking a federal court in California to declare that her use of Swift’s music in social media videos is not copyright infringement. She alleges Swift’s attorneys threatened legal action after she filed the trademark case.</li>
+<li>Wade says the music was made available to users on TikTok and Instagram. Swift has denied the trademark allegations and accused Wade of capitalising on her album’s popularity.</li></ul></article>
+<article class="story"><h3><a href="https://events.globalreinsurance.com/dwic27/">HOME 2027</a></h3><div class="meta">Source: events.globalreinsurance.com · Score: 11.20</div><ul><li>The Dubai World Insurance Congress (DWIC) will hold its 10th edition in 2027. It launched in 2017 with 500 attendees and expects more than 2,000 delegates in 2027; its community now spans more than 85 countries.</li>
+<li>DWIC 2026 was rescheduled to December in response to regional conflict, according to the article.</li>
+<li>DWIC 2027’s theme is “Reinsurance 2036: The Next Decade Starts Now”. Its three-day programme will address topics including geoeconomic uncertainty, climate risk, technology, capital markets, AI, talent and cyber threats.</li>
+<li>The congress says it aims to bring global insurance and reinsurance leaders together to reconnect, discuss market changes and consider the sector’s next decade.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/reinsurance-news/page/2957/">Reinsurance News archive - page 2957</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 10.91</div><ul><li>The excerpt lists headlines and brief summaries from Reinsurance News dated 20 July to 3 August 2016; it does not include the full articles.</li>
+<li>Swiss Re backed the launch of China’s first parametric disaster insurance programme for farmers, covering flood, excessive rain and drought, with the final listed coverage risk cut off.</li>
+<li>Aon reported second-quarter net revenue down 1% to $2.8bn and organic revenue up 3%; Swiss Re reported group net income of $637m, while its P&amp;C Re segment posted an underwriting loss after catastrophe losses.</li>
+<li>Aon Benfield estimated global catastrophes caused $30bn of insured losses in the first half of 2016, the highest first-half total since 2011.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/16/896103.htm">UK&#x27;s FCA Scraps Its £7.5 Billion Car-Loan Compensation Plan</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 10.84</div><ul><li>The Financial Conduct Authority has abandoned its proposed £7.5 billion motor finance compensation scheme after identifying further flaws in the data underpinning it; lenders are expected to handle claims individually.</li>
+<li>The FCA said it would consider structured approaches, including lender-specific programmes, to resolve complaints more quickly. It has asked the court to pause litigation until 16 February to give lenders time to prepare for individual claims handling.</li>
+<li>The change has renewed uncertainty about lenders’ liabilities. Lloyds Banking Group has set aside £2 billion, while Volkswagen’s finance unit provisioned £725 million and FirstRand estimated it would need a £750 million provision.</li>
+<li>RBC Capital Markets estimated that case-by-case handling could add £3.6 billion in administrative costs for lenders. The FCA said errors in its data were unlikely to materially affect average payouts.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancetimes.co.uk/analysis/top-50-brokers-2026-report-revamp-sees-standing-shakeup/1460500.article">Top 50 Brokers 2026: Report revamp sees standing shakeup</a></h3><div class="meta">Source: www.insurancetimes.co.uk · Score: 10.57</div><ul><li>Insurance Times’ 2026 Top 50 Brokers report, produced with Insurance DataLab, ranks UK general insurance brokers by revenue from UK broking operations. The partner calculated rankings for 2024 and 2025, providing some comparative data, although comparisons with earlier editions are no longer fully viable.</li>
+<li>Arthur J Gallagher took the top position, replacing Howden Group; Marsh ranked third and The Ardonagh Group fell to sixth. Aon and WTW rose slightly, while Brown and Brown Europe entered the top 10.</li>
+<li>The firms featured in the report generated £15bn in annual revenue, of which 73% came from brokers in the top 10.</li>
+<li>Insurance DataLab reported that deal volume fell by 36% in 2025. The article says revenue results suggest integration work following acquisitions over the previous two years is contributing to overall UKGI broker-market revenue.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/gallagher-names-executives-to-lead-national-construction-practice/">Gallagher names executives to lead national construction practice - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 9.98</div><ul><li>Arthur J. Gallagher &amp; Co. named Nils Sorenson and Ted Way managing directors of its national construction practice, effective 1 January 2027.</li>
+<li>Sorenson and Way will lead Gallagher’s US construction practice, succeeding Brian Cooper, who will retire as practice leader on 31 December after 25 years with the company.</li>
+<li>Sorenson joined Gallagher in 2014 and Way in 2017; both were most recently area executive vice-presidents in the national construction practice.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/mgu-platinum-acquires-chicago-based-mga-orion/">MGU Platinum acquires Chicago-based MGA Orion - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 9.97</div><ul><li>Platinum Specialty Underwriters has acquired Chicago-based managing general agency Orion Insurance Intermediaries; the transaction terms were not disclosed.</li>
+<li>Orion specialises in wholesale management and professional liability insurance for publicly traded and privately held financial institutions and not-for-profit organisations.</li>
+<li>Its coverages include directors’ and officers’ liability, employment practices liability, fiduciary liability, commercial crime and errors and omissions.</li>
+<li>Orion’s nine-person team will continue operating under its existing brand, led by Rob Ribbe, executive partner for Platinum’s financial lines.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/converge-raises-25m-in-series-b-funding-round/">Converge raises $25m in Series B funding round - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 9.32</div><ul><li>Converge, a cyber risk management and underwriting company founded in 2021, has completed a $25 million Series B funding round, with QBE Ventures and Forgepoint Capital among the participants.</li>
+<li>The company says it will use the funding to advance underwriting technology, improve operational efficiency, deepen its U.S. market presence and expand its technology, engineering and data science teams.</li>
+<li>Converge provides cyber risk coverage to U.S. broker partners through its partnership with QBE as a capacity provider. It said the new funding will help it deliver its capabilities at scale and support its path to profitability.</li>
+<li>Earlier this year, Converge secured additional underwriting capacity from Lloyd’s for companies with annual revenues up to $5 billion, while Obsidian Insurance Group raised its capacity threshold from $1 billion to $5 billion. The expansions enabled policy limits of up to $10 million for middle and upper-middle-market companies.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/cybercube-warns-ai-will-widen-insurance-exposure-to-digital-risks-in-2027/">CyberCube warns AI will widen insurance exposure to digital risks in 2027 - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 8.98</div><ul><li>CyberCube predicts that in 2027 AI-related digital risks will extend beyond traditional cyber policies, affecting insurers across lines including property, casualty, professional liability, marine, aviation and life.</li>
+<li>The company says AI could speed up attacks and reduce the expertise needed to launch them, while the pace of vulnerability exploitation and security fixes will influence future cyber losses.</li>
+<li>CyberCube warns that AI-related incidents may create physical, financial and liability exposures not explicitly addressed in existing policy wordings, and that shared technology dependencies could spread incidents across industries.</li>
+<li>The report predicts AI could make cyber risk assessments more accessible to general insurance brokers and help address the protection gap among SMEs.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/suncorp-faces-probe-over-claims-practices/">Suncorp faces probe over claims practices - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 8.95</div><ul><li>The Australian Securities and Investments Commission is investigating Brisbane-based Suncorp Group Ltd. over its claims practices, according to Insurance News.</li>
+<li>Former claims investigator Ashley Austin alleged that Suncorp pressured staff to prioritise financial targets over customers’ well-being.</li>
+<li>Austin said employees were encouraged to meet financial targets and cited a A$50 gift card offered as an incentive for denying claims or reducing payouts.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/starr-taps-westfield-executive-to-lead-financial-lines/">Starr taps Westfield executive to lead financial lines - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 8.92</div><ul><li>Starr Insurance named Vincent Cisternino head of financial lines for North America on 16 December 2026.</li>
+<li>Cisternino is based in New York and rejoins Starr from Westfield Specialty, where he led wholesale financial lines.</li>
+<li>Before joining Westfield in 2022, he was Starr’s East Coast zonal manager for financial lines. He first joined Starr from American International Group in 2011.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/wave-of-data-breaches-hits-european-airlines/">Wave of data breaches hits European airlines - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 8.88</div><ul><li>Data belonging to more than 575,000 passengers of Ryanair, Jet2 and Virgin Atlantic was exposed through London-based payment firm Apexx Global, Security Week reported.</li>
+<li>LOT Polish Airlines said a cyberattack on a third-party claims provider caused a data breach.</li>
+<li>Wizz Air disclosed a separate cyberattack.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/uniqa-to-enter-turkish-market-with-788m-deal/">Uniqa to enter Turkish market with $788M deal - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 8.73</div><ul><li>Uniqa Insurance Group AG has agreed to acquire an initial 76% stake in Turkey-based Hepiyi Sigorta AS for a base price of about €734 million ($788 million).</li>
+<li>Options would allow Uniqa to take full ownership in 2031.</li>
+<li>Uniqa expects the deal to close in the first half of 2027.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/beazley-secures-200m-cyber-cat-bond/">Beazley secures $200M cyber cat bond - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 8.40</div><ul><li>Beazley plc has secured sponsorship of a $200 million cyber catastrophe bond, according to Artemis.</li>
+<li>The three-year notes provide indemnity-triggered, per-occurrence cyber reinsurance for major cyber loss events.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/quiet-atlantic-hurricane-season-drives-global-nat-cat-insured-losses-down-to-90bn-in-2026/">Quiet Atlantic hurricane season drives global nat cat insured losses down to $90bn in 2026 - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 8.31</div><ul><li>Swiss Re Institute estimated global insured natural catastrophe losses at $90 billion in 2026, down from $112 billion in 2025 and below $100 billion for the first time in seven years. It attributed the decline largely to an exceptionally quiet North Atlantic hurricane season influenced by a strong El Niño.</li>
+<li>Severe convective storms were the costliest natural catastrophe peril globally, causing at least $53 billion in insured losses. Global insured losses across all perils totalled $102 billion, 23% below the ten-year average of $133 billion.</li>
+<li>Europe had an active and costly year across several weather perils. Severe thunderstorms caused more than $7 billion in insured losses across Germany, France, Italy and Switzerland; wildfires, agricultural drought and Winter Storm Kristin also generated significant losses.</li>
+<li>Economic losses from all perils fell to $224 billion in 2026, from $243 billion in 2025, and were 26% below the ten-year average. Swiss Re’s Balz Grollimund cautioned that a quieter global year did not indicate a reversal in the long-term rise in insured natural catastrophe losses.</li></ul></article>
+<article class="story"><h3><a href="https://www.globalreinsurance.com/home/guidewire-completes-hyperexponential-acquisition-in-2-1bn-deal/1460616.article">Guidewire completes Hyperexponential acquisition in $2.1bn deal</a></h3><div class="meta">Source: www.globalreinsurance.com · Score: 7.95</div><ul><li>Guidewire completed its acquisition of London-based hyperexponential on 15 December for an initial $1.7bn in cash, with up to $400m more contingent on recurring revenue targets.</li>
+<li>Founded in 2017, hyperexponential employs about 300 people across the UK, New York and Warsaw. Its technology supports underwriting decisions on more than $75bn of annual commercial insurance premium.</li>
+<li>The deal combines hyperexponential’s underwriting, pricing and portfolio management tools with Guidewire’s core insurance systems. Its AI agents support submission triage, pricing, renewal preparation and portfolio assessment.</li>
+<li>Guidewire said the combined capabilities will connect with policy issuance, billing and claims systems, and help insurers assess individual risks in the context of their wider portfolios.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/ted-way/">Ted Way - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.82</div><ul><li>Arthur J. Gallagher &amp; Co. named Ted Way managing director of its national construction practice, effective 1 January 2027.</li>
+<li>Way was previously an area executive vice president in Gallagher’s national construction practice.</li>
+<li>Way will succeed Brian Cooper, who is retiring as practice leader on 31 December after 25 years with Gallagher.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/nils-sorenson/">Nils Sorenson - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.82</div><ul><li>Arthur J. Gallagher &amp; Co. named Nils Sorenson managing director of its national construction practice, effective 1 January 2027.</li>
+<li>Sorenson was previously an area executive vice-president in Gallagher’s national construction practice.</li>
+<li>He will succeed Brian Cooper, who is retiring as practice leader on 31 December after 25 years with Gallagher.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/shanna-delph/">Shanna Delph - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.78</div><ul><li>The Hanover Insurance Group named Shanna Delph senior vice-president and president of middle market, effective 1 January 2027.</li>
+<li>Delph is currently the company’s vice-president and chief underwriting officer of middle market.</li>
+<li>She will succeed Matthew S. Mitchell, who has been named executive vice-president and enterprise chief underwriting and strategy officer.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/luke-bills/">Luke Bills - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.70</div><ul><li>The Hanover Insurance Group named Luke Bills executive vice president and president of core commercial and field operations, a newly created role, effective 14 December 2026.</li>
+<li>Bills was most recently president of independent agent distribution, U.S. retail markets, at Liberty Mutual.</li>
+<li>The excerpt provides no further detail about the appointment or the new role.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancetimes.co.uk/news/zable-moves-into-car-insurance-broking-market/1460611.article">Zable moves into car insurance broking market</a></h3><div class="meta">Source: www.insurancetimes.co.uk · Score: 7.57</div><ul><li>Zable, formerly Lendable, has launched an AI-powered car insurance proposition and entered the motor insurance broking market.</li>
+<li>The broker will use AI and optional open banking spending data to help customers compare quotes from a panel of insurers; Zable says the data may give insurers more recent insight to inform pricing.</li>
+<li>The proposition is initially available through price comparison websites, with a direct launch through Zable’s app planned for early 2027.</li>
+<li>Ageas is Zable’s first insurance partner. Zable says the proposition builds on AI technology used in its lending operations and will follow the data governance standards applied to its regulated lending business.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/matthew-s-mitchell-2/">Matthew S. Mitchell - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.55</div><ul><li>The Hanover Insurance Group named Matthew S. Mitchell executive vice-president and enterprise chief underwriting and strategy officer, effective 1 January 2027.</li>
+<li>Mitchell is currently senior vice-president and president of middle market.</li>
+<li>The excerpt provides no further detail on the appointment.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/vincent-cisternino/">Vincent Cisternino - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.50</div><ul><li>Starr Insurance named Vincent Cisternino head of financial lines for North America on 16 December 2026.</li>
+<li>Cisternino is based in New York and rejoins Starr from Westfield Specialty, where he led wholesale financial lines.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/florida-homeowners-insurance-market-reports-significant-financial-recovery-alirt/">Florida homeowners insurance market reports significant financial recovery: ALIRT - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 7.47</div><ul><li>ALIRT Insurance Research’s review of 40 Florida domestic homeowners insurers found a marked financial recovery following legislative reforms enacted in 2022 and 2023, with improved underwriting results, investor confidence, reinsurance conditions and competition.</li>
+<li>The peer group’s composite combined ratio fell from nearly 120% in 2020 to 80.7% in 2025. Pre-tax returns on earned premiums reached 16.5% in the first nine months of 2026, compared with an operating loss approaching 20% in 2020.</li>
+<li>At 30 September 2026, nearly 75% of the insurers had ALIRT Scores above 45, while none scored below 35; between 2019 and 2021, approximately 68% were in that lower category. Aggregate surplus was approximately $5.9 billion.</li>
+<li>Citizens Property Insurance Corporation’s policy count dropped from approximately 1.1 million at the end of 2022 to 216,447 in late November 2026, as private insurers showed renewed interest in Florida homeowners risks. Numerous Florida-focused property insurers formed or re-entered the market from 2024.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/brett-bristow/">Brett Bristow - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.37</div><ul><li>Vantage Insurance Partners named Brett Bristow its central Florida market president on 16 December 2026.</li>
+<li>Bristow was previously a commercial risk adviser at Acrisure.</li>
+<li>The excerpt provides no further detail about his appointment.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/richard-woods/">Richard Woods - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.33</div><ul><li>Richard Woods has joined Howden U.S. as a managing director.</li>
+<li>Woods was previously a vice president at Alliant and was based in Dallas.</li>
+<li>The excerpt provides no further detail about the appointment.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/munich-re-attack-shows-that-cyber-risks-extend-to-even-the-most-experienced-underwriters-fitch/">Munich Re attack shows that cyber risks extend to even the most experienced underwriters: Fitch - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 7.00</div><ul><li>Fitch said the cyber attack on Munich Re highlights that even experienced cyber risk underwriters remain exposed to operational threats. The attack temporarily shut down online services; Munich Re later reported that systems and services, including key reinsurance platforms, had largely been restored.</li>
+<li>The attack’s nature and financial impact have not been disclosed. Fitch said its severity remains unclear, but it is unlikely to affect Munich Re’s ratings in the near term, given the group’s strong capitalisation and earnings.</li>
+<li>Fitch said ratings could come under pressure if losses materially reduced annual earnings or if the incident revealed material risk-management weaknesses. It expects remedial action and the limited disruption to contain the loss.</li>
+<li>Munich Re said the incident had not disrupted 1 January renewals. Fitch described cyberattacks as event risks, with credit impact depending on outage duration, recovery speed and losses; it also noted that AI is increasing the speed and scale of attacks while strengthening defences.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/credeq-syndicate-1998-receives-lloyds-permission-to-underwrite/">Credeq Syndicate 1998 receives Lloyd’s Permission to Underwrite - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 6.87</div><ul><li>Lloyd’s has granted Credeq Syndicate 1998 Permission to Underwrite; it is scheduled to begin underwriting on 1 January 2027, following in-principle approval in October 2026.</li>
+<li>The syndicate’s underwriting plan focuses on credit risk insurance, surety reinsurance and specialty European trade credit.</li>
+<li>Credeq will act as the syndicate’s coverholder, with Asta Managing Agency as managing agent.</li>
+<li>Credeq says its Lloyd’s capacity will complement existing capacity partnerships and support international underwriting opportunities.</li></ul></article>
+    </div>
+
+    <footer>Generated 2026-12-17T08:27:23Z. Daily digest of public sources; links included for attribution.</footer>
+  </div>
+</body>
+</html>
