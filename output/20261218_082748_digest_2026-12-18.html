@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lloyd&#x27;s Market Digest · 2026-12-18</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon-16x16.png" />
+  <link rel="shortcut icon" href="../assets/favicon.ico" />
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="437496fb-55fb-49de-a10e-e6f4d61e9a73"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,600;6..72,700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f3f5f8;
+      --surface: #ffffff;
+      --surface-alt: #eef2f7;
+      --ink: #0d1b2a;
+      --ink-soft: #334a62;
+      --line: #d4dde8;
+      --brand: #0f4c81;
+      --brand-strong: #0a3559;
+      --accent: #be8f33;
+      --accent-soft: #f7ecd5;
+      --shadow: 0 18px 45px rgba(13, 27, 42, 0.1);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      font-family: "Manrope", "Avenir Next", "Segoe UI", sans-serif;
+      line-height: 1.6;
+      background:
+        radial-gradient(circle at 0% 0%, rgba(190, 143, 51, 0.18), transparent 36%),
+        radial-gradient(circle at 100% 10%, rgba(15, 76, 129, 0.16), transparent 34%),
+        linear-gradient(180deg, #f7f8fa 0%, #eef2f7 100%);
+    }
+    .page {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 30px 16px 52px;
+    }
+    header {
+      background: linear-gradient(120deg, rgba(10, 53, 89, 0.96), rgba(15, 76, 129, 0.92));
+      color: #f8fbff;
+      padding: 24px 20px;
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      position: relative;
+      overflow: hidden;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      inset: auto -80px -90px auto;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(190, 143, 51, 0.34), transparent 70%);
+      pointer-events: none;
+    }
+    header img {
+      width: 72px;
+      height: 72px;
+      object-fit: contain;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.92);
+      padding: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.65);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+      position: relative;
+      z-index: 1;
+    }
+    header .title-block {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      position: relative;
+      z-index: 1;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.45rem, 2.9vw, 2.2rem);
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+      font-family: "Newsreader", Georgia, serif;
+    }
+    header .meta {
+      color: rgba(236, 243, 250, 0.95);
+      font-size: 14px;
+    }
+    .digest-nav {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .nav-btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13px;
+      color: #ffffff;
+      background: linear-gradient(120deg, var(--brand), var(--brand-strong));
+      border: 1px solid rgba(7, 38, 65, 0.45);
+      padding: 9px 13px;
+      border-radius: 10px;
+      box-shadow: 0 10px 20px rgba(10, 53, 89, 0.18);
+      transition: transform 120ms ease, box-shadow 120ms ease;
+    }
+    .nav-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 13px 26px rgba(10, 53, 89, 0.24);
+    }
+    .nav-btn.nav-home {
+      background: linear-gradient(120deg, #113a5d, #0d2f4b);
+    }
+    .nav-btn.nav-latest {
+      background: linear-gradient(120deg, #7c5c1d, #a97a22);
+      border-color: rgba(124, 92, 29, 0.5);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: minmax(280px, 1.12fr) minmax(0, 0.88fr);
+      gap: 18px;
+      margin-top: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border-radius: 16px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      box-shadow: 0 8px 30px rgba(13, 27, 42, 0.06);
+    }
+    .card h2 {
+      margin-top: 0;
+      font-size: 1.15rem;
+      color: var(--brand-strong);
+      letter-spacing: 0.2px;
+      font-family: "Newsreader", Georgia, serif;
+    }
+    .summary {
+      font-size: 15px;
+      color: var(--ink);
+    }
+    .visual-expand {
+      margin-top: 12px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--surface-alt);
+      overflow: hidden;
+    }
+    .visual-expand summary {
+      cursor: pointer;
+      list-style: none;
+      font-weight: 700;
+      color: var(--brand-strong);
+      font-size: 13px;
+      padding: 10px 12px;
+      border-bottom: 1px solid transparent;
+    }
+    .visual-expand[open] summary {
+      border-bottom-color: var(--line);
+      background: rgba(15, 76, 129, 0.06);
+    }
+    .visual-expand .visual-body {
+      padding: 10px;
+    }
+    .visual-expand img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      display: block;
+    }
+    .visual-expand p {
+      margin: 8px 0 0;
+      font-size: 12px;
+      color: var(--ink-soft);
+    }
+    .themes ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      color: var(--ink-soft);
+    }
+    .themes li {
+      background: var(--surface-alt);
+      border: 1px solid var(--line);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--brand-strong);
+    }
+    .section-title {
+      margin: 26px 0 12px;
+      font-size: 20px;
+      color: var(--ink);
+      font-family: "Newsreader", Georgia, serif;
+    }
+    .story-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+    }
+    .story {
+      background: var(--surface);
+      border-radius: 14px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      box-shadow: 0 5px 14px rgba(13, 27, 42, 0.04);
+    }
+    .story h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+    }
+    .story a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .story a:hover {
+      text-decoration: underline;
+    }
+    .story .meta {
+      font-size: 12px;
+      color: var(--ink-soft);
+      margin-bottom: 8px;
+    }
+    .story .why {
+      font-size: 13px;
+      color: var(--brand);
+      margin-bottom: 8px;
+    }
+    .story ul {
+      padding-left: 18px;
+      margin: 0;
+      color: var(--ink-soft);
+      font-size: 13px;
+    }
+    footer {
+      margin-top: 32px;
+      font-size: 12px;
+      color: var(--ink-soft);
+      text-align: center;
+    }
+    @media (max-width: 860px) {
+      .grid { grid-template-columns: 1fr; }
+      .page { padding: 20px 12px 42px; }
+      header { padding: 20px 16px; }
+    }
+    @media print {
+      body {
+        background: white;
+        color: var(--ink);
+      }
+      header {
+        background: white !important;
+        color: var(--ink) !important;
+        box-shadow: none;
+        border-bottom: 2px solid var(--ink);
+      }
+      .card,
+      .story {
+        box-shadow: none !important;
+        border: 1px solid #ccc !important;
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <img src="London_Lloyds_Market_News_Digest.png" alt="Lloyd's Market Digest logo" />
+      <div class="title-block">
+        <h1>Lloyd's Market Executive Digest</h1>
+        <div class="meta">2026-12-18 · Executive Briefing</div>
+      </div>
+    </header>
+
+    <nav class="digest-nav">
+      <a class="nav-btn nav-home" href="../index.html">Go Back to Home</a>
+      <a class="nav-btn nav-latest" href="digest_2026-12-18.html">Go to the Latest Digest</a>
+    </nav>
+
+    <div class="grid">
+      <section class="card">
+        <h2>Executive summary</h2>
+        <div class="summary">40 highlights selected for 2026-12-18. Sources include: www.artemis.bm, www.businessinsurance.com, www.globalreinsurance.com, www.insurancejournal.com, www.insurancetimes.co.uk.</div>
+        <details class="visual-expand">
+          <summary>View LinkedIn Visual Summary</summary>
+          <div class="visual-body">
+            <img src="{{ linkedin_image_src }}" alt="{{ linkedin_image_alt }}" />
+            <p>Generated from the same day's LinkedIn digest text.</p>
+          </div>
+        </details>
+      </section>
+      <section class="card themes">
+        <h2>Key themes</h2>
+        <ul>
+          <li>Commercial Insurance</li>
+<li>Global Market</li>
+<li>Risk</li>
+<li>Lloyds</li>
+<li>Market News</li>
+<li>Catastrophe</li>
+        </ul>
+      </section>
+    </div>
+
+    <h2 class="section-title">Highlights</h2>
+    <div class="story-grid">
+      <article class="story"><h3><a href="https://www.businessinsurance.com/google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement/">Google to pay $1 billion, let schools opt out of AI mode in FTC settlement - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 20.90</div><ul><li>Alphabet’s Google agreed to pay $1 billion to settle US Federal Trade Commission claims concerning children’s online privacy and the rollout of its Gemini chatbot to users under 13. Google did not admit to the allegations.</li>
+<li>Google will let K–12 school administrators globally choose a search version without AI Overviews, AI mode or Lens; students will retain access to web search, images, videos, news and Google Books. Parents can access the same controls through Family Link.</li>
+<li>The FTC alleged that Google introduced Gemini to children under 13 without parental consent, used its under-18 content policy for their accounts and rejected some proposed parental controls. Google disputed the FTC’s characterisations.</li>
+<li>The article describes the settlement as the largest to date under the Children’s Online Privacy Protection Act, surpassing the $400 million TikTok settlement reported in August.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/perspectives/risk-insurance-education-alliance/ai-futurecasting-preparing-work-not-just-workers.htm">AI &amp; Futurecasting: Preparing Work, Not Just Workers</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 17.65</div><ul><li>Futurecasting examines roles by their component activities to assess how AI may change tasks, increase the importance of human judgement and create new responsibilities.</li>
+<li>The article says AI is more likely to change the composition of roles than replace entire roles; changes can be uneven, shifting bottlenecks across workflows.</li>
+<li>Examples given include claims staff spending more time on complex customer situations, underwriters focusing more on risk judgement, and customer service representatives handling unusual problems and relationship-building.</li>
+<li>In workshops with a large mutual insurance company, leaders identified uneven automation opportunities and growing demand for skills including critical thinking, coaching, governance and cross-functional decision-making.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/us-lawmakers-overwhelmingly-pass-aviation-safety-bill-prompted-by-fatal-collision/">Lawmakers overwhelmingly pass aviation safety bill prompted by fatal collision - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 17.63</div><ul><li>The US House passed aviation safety legislation by 413 votes to nine; the Senate had approved it unanimously, and it now goes to President Donald Trump for signature.</li>
+<li>The bill requires larger aircraft to carry ADS-B In by the end of 2031 and requires aircraft broadcasting their position using ADS-B Out to receive those signals. It covers commercial and military aircraft, with an exemption for sensitive military missions.</li>
+<li>The legislation also requires a nationwide review of helicopter routes, a new FAA-Pentagon aviation coordination office, and measures to support air-traffic controller decision-making and training.</li>
+<li>The bill follows a January 2025 midair collision between an American Airlines regional jet and a US Army Black Hawk helicopter that killed 67 people. The NTSB said ADS-B could have alerted the crews before the collision.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/human-expertise-to-become-key-mga-differentiator-as-ai-reshapes-insurance-market-in-2027-mission/">Human expertise to become key MGA differentiator as AI reshapes insurance market in 2027: MISSION - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 17.47</div><ul><li>Ventis CEO Gareth Roberts and Lumara CEO David Aslin expect specialist underwriting, commercial flexibility and broker relationships to remain important to MGAs as AI changes insurance operations.</li>
+<li>Roberts expects rising claims costs to put pressure on property pricing, with the market potentially turning during 2027 and into 2028. He cited Q3 2026 figures showing property claim payments rose 1% on the previous quarter despite 4% fewer claims.</li>
+<li>Roberts identified timber-floored residential blocks and electric vehicle chargers in residential car parks as property risks of concern. He cited analysis finding plastic pipes accounted for 28% of more than 3,000 escape-of-water claims, and said typical losses had risen to around £3,000–£8,000.</li>
+<li>Roberts expects AI to automate administrative work and give underwriters more time for broker engagement, but warned that similar systems could make insurers’ pricing and underwriting decisions more alike. He also highlighted a shortage of experienced trading underwriters.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancetimes.co.uk/analysis/steven-wallace-and-graham-smart-charting-mclarens-course-from-uk-newcomer-to-100m-milestone/1460566.article">Steven Wallace and Graham Smart: Charting McLarens’ course from UK newcomer to $100m milestone</a></h3><div class="meta">Source: www.insurancetimes.co.uk · Score: 15.47</div><ul><li>McLarens entered the UK market in 2006, when UK insurers were consolidating supplier relationships and using smaller loss-adjuster panels. Its leaders say the firm aimed to compete through technical expertise, service quality and investment in people rather than price.</li>
+<li>The UK and Ireland business is now part of McLarens’ wider Emea operation, which is on track to exceed $100m in revenue in the current financial year. The company describes its growth as steady and controlled, with specialist practices developed in response to market demand.</li>
+<li>Executives identify compliance and governance, cybersecurity and technology investment as significant changes to the operating environment. They also say insurer clients are increasingly focused on sustainability and resilience in claims outcomes.</li>
+<li>McLarens is exploring automation, including an AI-based tool for screening claims documents. Its leaders warn that poorly considered AI could create problems and say technology should support, not replace, a people- and practitioner-led service.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/beacon-to-unite-global-media-under-business-insurance-brand/">Beacon to unite global media under Business Insurance brand - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 14.20</div><ul><li>Beacon International Group will consolidate its US, European and Asian insurance media operations under the Business Insurance brand from 1 March, bringing together Business Insurance and its London-based sister publication Commercial Risk.</li>
+<li>The existing titles, including Commercial Risk Europe, Commercial Risk Asia, Global Risk Manager and Construction Risk Manager, will be retained under the Business Insurance banner. Stewart Brown will lead the combined operation as CEO.</li>
+<li>The combined editorial operation will be led by Gavin Souter and Adrian Ladbury, with expanded coverage of international risk and insurance, particularly captive insurance and other emerging forms of risk transfer.</li>
+<li>Beacon plans to develop research and benchmarking programmes, digital services, conferences, podcasts and other offerings, and is pursuing further acquisitions. Further details on branding, products and events are due before the March launch.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/howden-appoints-new-vice-chairman-as-lockton-files-suit/">Howden appoints new vice chairman as Lockton files suit - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 13.83</div><ul><li>Howden U.S. appointed Gary Giulietti as vice chairman to help expand its real estate and construction practices. He had been president and managing executive at Lockton since 2000.</li>
+<li>Lockton filed a lawsuit against Howden, Giulietti and his son in the U.S. District Court for the Western District of Missouri, alleging they coordinated the transfer of clients and staff and misused confidential information. These are claims made in the complaint.</li>
+<li>The complaint says Giulietti’s son, daughter and five other Lockton associates joined Howden on Monday, when Lockton also received multiple client letters saying they would move to Howden.</li>
+<li>Howden and Lockton did not comment on the allegations; Lockton did not immediately respond to a request for comment and Howden declined to comment.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/salary-paid-during-leave-does-not-extend-deadline-to-reopen-comp-claim/">Salary paid during leave does not extend deadline to reopen comp claim - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 13.52</div><ul><li>An Iowa appeals court ruled that salary paid to an injured employee during medical leave did not extend the deadline to reopen his workers’ compensation claim.</li>
+<li>The court held that payments could extend the deadline only if made under the original award or settlement agreement; the three-year period began when the agreement was filed in November 2016.</li>
+<li>The court remanded the case with instructions to dismiss the employee’s 2022 review-reopening proceeding as time-barred.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/tsr-projects-8-atlantic-hurricanes-4-major-in-extended-range-2027-season-forecast/">TSR projects 8 Atlantic hurricanes, 4 major in extended range 2027 season forecast - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 13.35</div><ul><li>Tropical Storm Risk (TSR) forecasts 16 named storms, eight hurricanes and four major hurricanes in the 2027 Atlantic season, with an ACE index of 151 and activity around 25% above the 1991–2020 norm.</li>
+<li>TSR cites anticipated weakening of current El Niño conditions, warmer-than-average tropical Atlantic and Caribbean sea-surface temperatures, and favourable conditions indicated by climate models as factors behind its forecast.</li>
+<li>TSR assigns a 48% probability to ACE being in the upper tercile, 42% to the middle tercile and 10% to the lower tercile.</li>
+<li>The article cautions that this is an early long-range forecast and conditions may change; forecasts closer to and during the season generally carry more decision-making weight for insurance, reinsurance and ILS participants.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/osha-walkaround-rule-struck-down-nationwide/">OSHA walkaround rule struck down nationwide - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 13.07</div><ul><li>A federal judge in Texas granted business groups summary judgment, striking down OSHA’s 2024 walkaround rule and barring its enforcement nationwide.</li>
+<li>The rule allowed employees to designate outside representatives, including union representatives, to accompany OSHA inspectors when inspectors considered their participation reasonably necessary.</li>
+<li>The court ruled that OSHA exceeded its statutory authority by including third parties as employee representatives, and found the rule gave inspectors an impermissible veto over employees’ choices.</li>
+<li>The judge also found the rule violated the Fifth Amendment’s Takings Clause by requiring employers to admit third parties to private property without compensation.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/150bn-loss-event-needed-to-meaningfully-impact-cat-reinsurance-pricing-says-jefferies/">$150bn+ loss event needed to &#x27;meaningfully impact&#x27; cat reinsurance pricing, says Jefferies - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 12.62</div><ul><li>Jefferies expects softer property catastrophe reinsurance conditions to persist into 2027, with abundant capital and relatively benign losses favouring buyers. It estimates an insured catastrophe loss exceeding USD 150 billion would be needed to materially affect pricing.</li>
+<li>At the 1 January 2027 renewals, Jefferies expects further rate reductions and warns that changes to contract terms—including coverage, attachment points, aggregate protections, reinstatements and hours clauses—could erode underwriting returns beyond the effect of headline rates.</li>
+<li>Aon estimates global reinsurance capital reached approximately USD 800 billion by mid-2026, including around USD 145 billion of alternative capital. Jefferies says demand growth has slowed to single-digit billions, compared with more than USD 10 billion annually over the previous three years.</li>
+<li>Jefferies says casualty reinsurance discussions are increasingly focused on claims trends, reserve development and social inflation; it expects loss-free business to remain broadly stable, while portfolios affected by adverse development or inadequate rate increases face continued pricing pressure.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/washington-bill-would-restrict-employers-electronic-monitoring-of-workers/">Washington bill would restrict employers’ electronic monitoring of workers - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 12.57</div><ul><li>Washington lawmakers prefiled H.B. 1093, which would restrict employers’ use of electronic surveillance and AI to monitor workers, requiring advance notice and human review of decisions based on collected data.</li>
+<li>The bill would limit monitoring to specified purposes, prohibit most off-duty surveillance and restrict monitoring involving facial recognition, biometric information and workers’ personal activities. Employers would need to give written notice at least 30 days before introducing or significantly changing monitoring technology.</li>
+<li>Employers would have to use the least invasive technology necessary and generally destroy collected worker data within three years. The bill would also prohibit retaliation against workers exercising their rights.</li>
+<li>The Washington Department of Labor and Industries would enforce the requirements. The bill proposes civil penalties and allows workers to sue employers or technology vendors; if enacted, it would take effect on 1 July 2028.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/high-cost-comp-hospital-stays-average-nearly-146000-wcri/">High-cost comp hospital stays average nearly $146,000: WCRI - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 12.13</div><ul><li>A WCRI study found that the most expensive workers’ compensation inpatient stays averaged $145,777 and lasted about 18 days; spinal cord injuries, traumatic brain injuries and burns were among the costliest conditions.</li>
+<li>Inpatient hospital claims made up 4% of lost-time workers’ compensation claims but nearly 17% of total medical payments. The study examined claims with more than seven days of lost time and hospital stays from 2023 to 2025 across 27 states.</li>
+<li>The costliest 20% of inpatient episodes accounted for 59% of inpatient payments and cost nearly six times as much as other stays, which averaged $24,834.</li>
+<li>For high-cost episodes, average hospital payments were $221,555 for spinal cord injuries, $199,716 for traumatic brain injuries and concussions, and $168,648 for burns and chemical burns.</li></ul></article>
+<article class="story"><h3><a href="https://www.globalreinsurance.com/home/asta-ai-climate-risk-and-new-capital-forecasting-sources-of-lloyds-growth-in-2027/1460627.article">Asta: AI, climate risk and new capital: forecasting sources of Lloyd’s growth in 2027</a></h3><div class="meta">Source: www.globalreinsurance.com · Score: 11.97</div><ul><li>Lloyd’s expects total gross written premium in 2027 to rise by about 10% against the latest 2026 forecast, while like-for-like business is forecast to fall by 1.5%; growth is expected to come from new opportunities.</li>
+<li>Seema Bradbury says growth should be matched by strong underwriting governance, clear accountability and active cycle management, including resisting coverage creep and growth pursued at the expense of underwriting discipline.</li>
+<li>The article identifies AI and data centres, the climate transition, and political violence and terrorism cover as areas to watch. It highlights potential demand for affirmative AI cover and for insurance linked to renewables, storage and grid resilience.</li>
+<li>Lloyd’s plans targeted, risk-based oversight intended to streamline and simplify supervision while maintaining standards; Asta says this could reduce friction and costs for clients.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/axa-xl-combines-captive-and-structured-risk-units/">Axa XL combines captive and structured risk units - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 11.92</div><ul><li>Axa XL is combining its single-parent captives and structured risk solutions units in the Americas.</li>
+<li>Alonso Tello has been appointed head of alternative risk transfer in Axa XL’s alternative risk solutions business. Based in Toronto, he will lead a team focused on fronting arrangements, structured risk programmes and other customised risk financing solutions.</li>
+<li>The group captives business will remain separate, led by Joseph Davina. Tello and Davina both report to Sylvain Bouteillé, head of alternative risk solutions for the Americas.</li>
+<li>Axa XL established its Americas alternative risk solutions team in January, led by Bouteillé and focused on captives and structured solutions.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/dale-underwriting-and-lloyds-bank-restructure-100m-tier-1-capital-facility-through-london-bridge-2/">Dale Underwriting and Lloyds Bank restructure $100m Tier 1 capital facility through London Bridge 2 - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 11.53</div><ul><li>Dale Underwriting Partners has restructured its existing US$100 million Tier 1 capital facility with Lloyds Bank through the London Bridge 2 PCC infrastructure.</li>
+<li>The deal is the first time bank-provided Tier 1 capital has been used through London Bridge 2, and completes the second phase of Dale’s planned capital strategy.</li>
+<li>Dale said the restructuring consolidates its capital arrangements within a flexible, scalable structure and supports Syndicate 1729’s underwriting activities and future capital requirements.</li>
+<li>Norton Rose Fulbright advised Dale, Hogan Lovells Cadwalader advised Lloyds Bank, Clifford Chance advised London Bridge 2, and Artex Capital Solutions managed the London Bridge 2 cell.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/sunstar-taps-gallagher-executive-to-lead-large-account-business/">Sunstar taps Gallagher executive to lead large-account business - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 11.13</div><ul><li>Sunstar Insurance Group appointed former Arthur J. Gallagher executive Brian Talbot managing director of its Complex Organizations, Resources &amp; Expertise business unit, effective 14 December 2026.</li>
+<li>Reporting to COO Kyle Samuel, Talbot will help attract and retain large, sophisticated client accounts.</li>
+<li>Sunstar plans to expand the unit’s services to include alternative risk transfer, risk management, analytics and claims advocacy, greater product and industry specialisation, and private equity and M&amp;A advisory services.</li>
+<li>Talbot most recently led Gallagher’s Ohio market as area president. Before joining Gallagher in 2024, he was a senior vice-president and managing director at Foundation Risk Partners, overseeing Midwest brokerage sales and operations.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ikea-marathon-puts-risk-management-in-the-running/">IKEA marathon puts risk management in the running - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 10.65</div><ul><li>IKEA held its first indoor marathon at its London store, with 120 runners completing 34 laps across two floors of showroom and warehouse space.</li>
+<li>The 26.2-mile course passed shelves of fragile dinnerware; overtaking was prohibited in the Market Hall to reduce the risk of collisions.</li>
+<li>Runners could rest on display sofas and beds along the route.</li>
+<li>The event raised money for homelessness charity Shelter; finishers received Swedish meatballs and commemorative medals.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/dale-underwriting-partners-and-lloyds-bank-restructure-100m-capital-facility-through-london-bridge-2/">Dale Underwriting Partners and Lloyds Bank restructure $100m capital facility through London Bridge 2 - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 10.63</div><ul><li>Dale Underwriting Partners has restructured its existing US$100 million Tier 1 facility with Lloyds Bank through the London Bridge 2 (LB2) platform.</li>
+<li>The transaction is described as the first to use bank-provided Tier 1 capital through LB2. Dale said bringing the facility under the platform combines its arrangements in one structure and is expected to offer greater flexibility for future capital needs.</li>
+<li>Dale said the restructuring supports its plans to broaden its capital base and fund Syndicate 1729’s underwriting operations.</li>
+<li>Norton Rose Fulbright advised Dale; Hogan Lovells Cadwalader represented Lloyds Bank; Clifford Chance advised LB2; and Artex Capital Solutions managed the LB2 cell.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/supercede-introduces-ai-powered-access-to-reinsurance-placement-data-through-copilot-and-claude/">Supercede introduces AI-powered access to reinsurance placement data through Copilot and Claude - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 10.42</div><ul><li>Supercede has launched Supercede MCP, which connects its reinsurance placement platform with AI assistants including Microsoft Copilot and Claude, allowing buyers to query and work with their placement records using natural-language prompts.</li>
+<li>The integration supports asking questions about programmes, analysing placement activity across renewals and making record changes. Proposed amendments require user confirmation before they are saved.</li>
+<li>Supercede estimates the analysis capability could reduce the time involved by as much as 90 per cent.</li>
+<li>Supercede says access uses standard authorisation, does not require users to share their platform login credentials with the AI provider, and can be withdrawn at any time.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/inszone-enters-minnesota-with-agency-acquisition/">Inszone enters Minnesota with agency acquisition - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 10.02</div><ul><li>Inszone Insurance Services has acquired Empire Insurance Group, marking its entry into Minnesota; the transaction terms were not disclosed.</li>
+<li>Founded in 2009, Empire has 22 employees across three offices in Minnesota, including its headquarters in North Branch and offices in Wyoming and Lindstrom.</li>
+<li>Empire offers commercial insurance, surety bonds, employee benefits and personal lines coverage. Founder Christine Larson will become Inszone’s vice president for Minnesota.</li>
+<li>Inszone entered Louisiana the previous week and announced eight agency acquisitions that month.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/atrium-brings-in-new-investment-partners-to-advance-business-strategy-as-part-of-crc-group/">Atrium brings in new investment partners to advance business strategy as part of CRC Group - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 9.90</div><ul><li>Atrium has secured backing from a new group of institutional and industry investors to support the development of Lloyd’s Syndicates 609 and 2026, building on support from longstanding Lloyd’s Names.</li>
+<li>The investors include Flexpoint Ford, CVC Capital Partners, Pelagos Insurance Capital, The Corinthian Fund, Compre Group Holdings and a major pension fund. CVC will also work with Atrium to strengthen and expand its private asset management operations.</li>
+<li>The investment supports Atrium’s five-year ‘transform and build’ strategy, introduced in 2024, which focuses on long-term development and sustainable value for brokers, clients and capital providers.</li>
+<li>Atrium manages Syndicates 609 and 2026, which provide insurance and reinsurance cover across property, casualty and specialist business lines. The announcement follows an agreement to bring CRC’s Fractal Re portfolio back into the Lloyd’s market through Syndicate 2026.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/gallagher-acquires-california-wholesale-broker/">Gallagher acquires California wholesale broker - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 9.75</div><ul><li>Arthur J. Gallagher &amp; Co. said its US wholesale brokerage, binding authority and programmes division, Risk Placement Services, has acquired Gorst &amp; Compass Insurance, based in Woodland Hills, California.</li>
+<li>The transaction terms were not disclosed.</li>
+<li>Gorst &amp; Compass has about 75 employees and is a wholesale broker and managing general agency offering commercial property and casualty, personal lines and other specialist cover across the western US.</li>
+<li>The team, led by Bryan Clark, will join Risk Placement Services’ Western region wholesale operations.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/zurich-names-global-customer-and-distribution-head/">Zurich names global customer and distribution head - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 9.75</div><ul><li>Zurich Insurance Group appointed Petra Riga-Müller global head of customer and distribution management, effective 1 January.</li>
+<li>Riga-Müller succeeds Vinicio Cellerini, who was named chief commercial officer of Zurich’s combined global specialty business.</li>
+<li>Currently head of commercial insurance for Zurich Germany, Riga-Müller will be based in Zurich and report to Group CEO Mario Greco.</li>
+<li>She joined Zurich in 1999 and has held senior roles including head of distribution for Europe, the Middle East and Africa.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/beazley-secures-200m-polestar-re-cyber-cat-bond-priced-at-mid-guidance/">Beazley secures $200m PoleStar Re cyber cat bond, priced at mid guidance - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 9.59</div><ul><li>Beazley priced its fifth Rule 144A cyber catastrophe bond, PoleStar Re Ltd. Series 5, at the midpoint of initial guidance, securing the targeted $200 million of excess-of-loss cyber reinsurance protection.</li>
+<li>The three-year cover runs to the end of 2029 and consists of three indemnity-trigger, per-occurrence tranches: $60 million Class A at a 6.5% spread, $80 million Class B at 8.5%, and $60 million Class C at 10%.</li>
+<li>When the $160 million PoleStar Re 2024-2 notes mature at the end of the year, the new issuance will increase Beazley’s outstanding PoleStar Re cyber cat bond protection from $670 million to $710 million.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/report-business-interruption-dominates-refinery-loss-costs/">Report: Business interruption dominates refinery loss costs - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 9.45</div><ul><li>Business interruption represented 77% of refinery losses from 2020 to 2025, compared with 52% in 2015 to 2019, according to Liberty Specialty Markets, as reported by Asia Insurance Review.</li>
+<li>Liberty Specialty Markets said persistently high margins, ageing assets and increasingly complex equipment have increased the daily cost of refinery unit outages.</li>
+<li>Average global refining margins have tripled since 2019; the company said an incident involving the same asset now carries roughly three times the business interruption exposure it did seven years ago.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/annual-catastrophe-bond-issuance-record-broken-at-25-9bn/">Annual catastrophe bond issuance record broken at $25.9bn - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 9.34</div><ul><li>Catastrophe bond issuance in 2026 reached a record $25.9 billion after $585 million of deals from American Family Mutual Insurance Company, Beazley and Deutsche Rückversicherung settled, surpassing 2025’s $25.6 billion.</li>
+<li>Settled 2026 issuance also set records for Rule 144A property catastrophe bonds, at $24.86 billion, and all Rule 144A catastrophe bonds, at $25.45 billion.</li>
+<li>Artemis forecasts full-year 2026 issuance of $26.561 billion for Rule 144A property catastrophe bonds, $27.145 billion for all Rule 144A catastrophe bonds and $27.548 billion in total; figures may rise as further deals could settle or upsize.</li>
+<li>The outstanding catastrophe bond market exceeded $70 billion for the first time and, based on the current pipeline, is expected to remain above that level through the end of 2026.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/cyberattacks-halt-woolworths-online-sales-until-new-year/">Cyberattacks halt Woolworths’ online sales until new year - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 9.33</div><ul><li>Woolworths Group will keep its online shopping services suspended until the new year following cyberattacks in early December.</li>
+<li>The attacks exposed personal data belonging to 14 million Australian customers, including names, dates of birth, addresses, email addresses and phone numbers.</li>
+<li>The fallout also affected other businesses: poultry producer Inghams withdrew its fiscal earnings guidance, while liquor retailer Endeavour said some of its systems were affected.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/insurance-ma-to-surge-in-2027-as-organic-growth-slows-stonybrook/">Insurance M&amp;A to surge in 2027 as organic growth slows: Stonybrook - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 9.17</div><ul><li>Stonybrook expects insurance M&amp;A to increase in 2027 as slower organic premium growth pushes firms towards acquisitions and strategic hires; it says this could offer financial sponsors an alternative to an unattractive IPO market.</li>
+<li>The US P&amp;C market remained profitable, with a 93.1% Q3 combined ratio and $15.4bn of net underwriting income. However, direct premium growth slowed to 1.3% in Q3, its weakest Q3 pace since 2010.</li>
+<li>Benign catastrophe activity supported underwriting results: no single event in 2026 cost insurers more than $10bn in direct losses and expenses. Mid-year property catastrophe reinsurance pricing was around 15% lower for comparable peak-zone risks.</li>
+<li>Conditions varied by line: homeowners and personal motor remained profitable but began to normalise, commercial property pricing softened, and casualty faced pressure from claim severity, litigation costs and social inflation.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/insured-catastrophe-losses-set-to-fall-below-100b-swiss-re-institute/">Insured catastrophe losses set to fall below $100B: Swiss Re Institute - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 9.12</div><ul><li>Swiss Re Institute expects global insured natural catastrophe losses to fall to $90 billion this year, from $112 billion in 2025.</li>
+<li>It attributed the decline in part to an exceptionally quiet Atlantic hurricane season, driven by a strong El Niño; insured losses are expected to be below $100 billion for the first time in seven years.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/qbe-secures-400m-bridge-street-re-2027-1-catastrophe-bond/">QBE secures $400m Bridge Street Re 2027-1 catastrophe bond - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 9.06</div><ul><li>QBE has priced its Bridge Street Re Ltd. (Series 2027-1) catastrophe bond, securing the targeted $400 million of multi-year North American hurricane and earthquake retrocessional protection.</li>
+<li>The three-year cover runs from the start of 2027 to the end of 2029. The single tranche of Class A notes uses an industry-loss trigger on a per-occurrence basis and covers named storms and earthquakes across the United States, Puerto Rico, DC, the US Virgin Islands and Canada.</li>
+<li>The notes attach at $2.4 billion of territory-weighted per-occurrence industry losses and exhaust at $2.8 billion. Their initial attachment probability is 2.11% and expected loss is 1.85%.</li>
+<li>The notes were priced at an initial risk interest spread of 3.75%, within the 3.25%–4% guidance range. This is QBE’s fourth catastrophe bond and its third in the past two years.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/guidewire-closes-1-7b-hyperexponential-deal/">Guidewire closes $1.7B Hyperexponential deal - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 8.87</div><ul><li>Guidewire Software has completed its $1.7 billion acquisition of London-based Hyperexponential, which develops AI-based underwriting and pricing software for commercial and specialty property and casualty insurers.</li>
+<li>Guidewire could pay up to a further $400 million if Hyperexponential meets specified recurring revenue targets.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/allstate-reports-low-november-cat-losses-subrogation-benefit-from-eaton-wildfire/">Allstate reports low November cat losses, subrogation benefit from Eaton wildfire - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 8.35</div><ul><li>Allstate reported $40 million in pre-tax catastrophe losses for November, more than offset by an estimated $163 million pre-tax benefit from subrogation recoveries related to the 2025 Eaton wildfire in California. It recognised a net catastrophe benefit of $123 million pre-tax ($97 million after tax).</li>
+<li>Allstate’s catastrophe losses for October and November totalled $109 million pre-tax ($87 million after tax), bringing reported losses for the annual aggregate risk period to $3.481 billion.</li>
+<li>The risk period began on 1 April 2026. Allstate’s $150 million Sanders Re III Class B catastrophe bond tranche attaches at $4.78 billion in losses and covers losses up to $5.28 billion, subject to a $50 million per-event deductible.</li>
+<li>Not all reported losses necessarily erode the bond’s aggregate retention; the article says it is not possible to estimate how the qualifying losses compare with the bond’s attachment.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/acord-updates-cyber-insurance-data-standards-to-support-digital-transactions/">ACORD updates cyber insurance data standards to support digital transactions - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 8.13</div><ul><li>ACORD has introduced revised cyber liability insurance data standards, incorporated into its latest Property &amp; Casualty Data Standards release.</li>
+<li>The framework was developed by ACORD’s Cyber Liability Standards Project Group, comprising more than 40 member organisations, including carriers, brokers, MGAs and technology providers.</li>
+<li>The standards are available in XML and AL3 formats and are also included in ACORD’s JSON-based Next-Generation Digital Standards for API, microservices and IoT applications.</li>
+<li>New data structures cover cyber assets, insurance coverages, risk evaluations and claims. ACORD says the framework is intended to make data exchange more consistent and reduce repetitive manual input and data inconsistencies.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/petra-riga-muller/">Petra Riga-Müller - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.82</div><ul><li>Zurich Insurance Group named Petra Riga-Müller global head of customer and distribution management, effective 1 January 2027.</li>
+<li>She succeeds Vinicio Cellerini, who was named chief commercial officer of Zurich’s combined global specialty business.</li>
+<li>Riga-Müller is currently head of commercial insurance for Zurich Germany and will be based in Zurich.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/alonso-tello-2/">Alonso Tello - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.77</div><ul><li>Axa XL is combining its single-parent captives and structured risk solutions units in the Americas.</li>
+<li>Alonso Tello has been appointed head of alternative risk transfer. He is based in Toronto and was previously regional director of single-parent captives for the Americas.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/brian-talbot/">Brian Talbot - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.68</div><ul><li>Sunstar Insurance Group named Brian Talbot managing director of its Complex Organizations, Resources &amp; Expertise business unit, effective 14 December 2026.</li>
+<li>Talbot was most recently area president at Arthur J. Gallagher &amp; Co., where he led the firm’s Ohio market.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/joseph-vitale/">Joseph Vitale - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.63</div><ul><li>McGill and Partners named Joseph Vitale partner, treaty reinsurance, based in New York.</li>
+<li>Vitale joins from Aon Reinsurance Solutions, where he was executive managing director and head of the U.S. casualty and professional facilities practice.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancetimes.co.uk/news/poloworks-targets-organic-growth-in-2027-following-pro-global-acquisition/1460613.article">PoloWorks targets organic growth in 2027 following Pro Global acquisition</a></h3><div class="meta">Source: www.insurancetimes.co.uk · Score: 7.59</div><ul><li>Marco Capital completed its acquisition of Pro Global on 15 December 2026, combining it with PoloWorks to create a business of about 1,400 employees across 15 offices and five regions.</li>
+<li>PoloWorks and Pro Global are planned to come together under the PoloWorks brand early in 2027, offering services including underwriting support, claims management, audit and assurance, insurance management and operational consulting.</li>
+<li>Marco Capital and PoloWorks executives said organic growth would focus on offering existing clients access to the combined businesses’ specialist services; few clients currently use both.</li>
+<li>PoloWorks chief executive Rob Gibbs identified international opportunities including premium audit services in the US and support for MGAs globally, as well as potential work in more established insurance markets.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/london-market-extends-gemini-claims-platform-deal-with-ecliptic/">London market extends GEMINI Claims Platform deal with Ecliptic - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 7.56</div><ul><li>LIMOSS and Ecliptic signed a three-year contract to continue operating the GEMINI Market Service, with an option to extend to five years. The agreement was approved by the LMA Claims Committee, with support from two claims groups.</li>
+<li>GEMINI streamlines the engagement between carriers and third-party claims experts. Insurers can use its claims-lifecycle data to help manage expert fees, while experts can receive instructions, submit invoices and obtain settlement through the platform.</li>
+<li>Since launching in 2018, GEMINI has signed up 63 managing agents and carriers, and more than 1,500 expert companies. It settles over 6,000 expert invoices each month, and Ecliptic has processed more than USD230 million through the service, alongside volumes in other major currencies.</li>
+<li>Users can access GEMINI through a web portal or integrate it with major claims management systems via APIs. Recent API integrations support LIRMA and ILU bureau stamps.</li></ul></article>
+    </div>
+
+    <footer>Generated 2026-12-18T08:27:48Z. Daily digest of public sources; links included for attribution.</footer>
+  </div>
+</body>
+</html>
