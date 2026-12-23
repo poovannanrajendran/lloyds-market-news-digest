@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lloyd&#x27;s Market Digest · 2026-12-23</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon-16x16.png" />
+  <link rel="shortcut icon" href="../assets/favicon.ico" />
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="437496fb-55fb-49de-a10e-e6f4d61e9a73"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,600;6..72,700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f3f5f8;
+      --surface: #ffffff;
+      --surface-alt: #eef2f7;
+      --ink: #0d1b2a;
+      --ink-soft: #334a62;
+      --line: #d4dde8;
+      --brand: #0f4c81;
+      --brand-strong: #0a3559;
+      --accent: #be8f33;
+      --accent-soft: #f7ecd5;
+      --shadow: 0 18px 45px rgba(13, 27, 42, 0.1);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      font-family: "Manrope", "Avenir Next", "Segoe UI", sans-serif;
+      line-height: 1.6;
+      background:
+        radial-gradient(circle at 0% 0%, rgba(190, 143, 51, 0.18), transparent 36%),
+        radial-gradient(circle at 100% 10%, rgba(15, 76, 129, 0.16), transparent 34%),
+        linear-gradient(180deg, #f7f8fa 0%, #eef2f7 100%);
+    }
+    .page {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 30px 16px 52px;
+    }
+    header {
+      background: linear-gradient(120deg, rgba(10, 53, 89, 0.96), rgba(15, 76, 129, 0.92));
+      color: #f8fbff;
+      padding: 24px 20px;
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      position: relative;
+      overflow: hidden;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      inset: auto -80px -90px auto;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(190, 143, 51, 0.34), transparent 70%);
+      pointer-events: none;
+    }
+    header img {
+      width: 72px;
+      height: 72px;
+      object-fit: contain;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.92);
+      padding: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.65);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+      position: relative;
+      z-index: 1;
+    }
+    header .title-block {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      position: relative;
+      z-index: 1;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.45rem, 2.9vw, 2.2rem);
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+      font-family: "Newsreader", Georgia, serif;
+    }
+    header .meta {
+      color: rgba(236, 243, 250, 0.95);
+      font-size: 14px;
+    }
+    .digest-nav {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .nav-btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13px;
+      color: #ffffff;
+      background: linear-gradient(120deg, var(--brand), var(--brand-strong));
+      border: 1px solid rgba(7, 38, 65, 0.45);
+      padding: 9px 13px;
+      border-radius: 10px;
+      box-shadow: 0 10px 20px rgba(10, 53, 89, 0.18);
+      transition: transform 120ms ease, box-shadow 120ms ease;
+    }
+    .nav-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 13px 26px rgba(10, 53, 89, 0.24);
+    }
+    .nav-btn.nav-home {
+      background: linear-gradient(120deg, #113a5d, #0d2f4b);
+    }
+    .nav-btn.nav-latest {
+      background: linear-gradient(120deg, #7c5c1d, #a97a22);
+      border-color: rgba(124, 92, 29, 0.5);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: minmax(280px, 1.12fr) minmax(0, 0.88fr);
+      gap: 18px;
+      margin-top: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border-radius: 16px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      box-shadow: 0 8px 30px rgba(13, 27, 42, 0.06);
+    }
+    .card h2 {
+      margin-top: 0;
+      font-size: 1.15rem;
+      color: var(--brand-strong);
+      letter-spacing: 0.2px;
+      font-family: "Newsreader", Georgia, serif;
+    }
+    .summary {
+      font-size: 15px;
+      color: var(--ink);
+    }
+    .visual-expand {
+      margin-top: 12px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--surface-alt);
+      overflow: hidden;
+    }
+    .visual-expand summary {
+      cursor: pointer;
+      list-style: none;
+      font-weight: 700;
+      color: var(--brand-strong);
+      font-size: 13px;
+      padding: 10px 12px;
+      border-bottom: 1px solid transparent;
+    }
+    .visual-expand[open] summary {
+      border-bottom-color: var(--line);
+      background: rgba(15, 76, 129, 0.06);
+    }
+    .visual-expand .visual-body {
+      padding: 10px;
+    }
+    .visual-expand img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      display: block;
+    }
+    .visual-expand p {
+      margin: 8px 0 0;
+      font-size: 12px;
+      color: var(--ink-soft);
+    }
+    .themes ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      color: var(--ink-soft);
+    }
+    .themes li {
+      background: var(--surface-alt);
+      border: 1px solid var(--line);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--brand-strong);
+    }
+    .section-title {
+      margin: 26px 0 12px;
+      font-size: 20px;
+      color: var(--ink);
+      font-family: "Newsreader", Georgia, serif;
+    }
+    .story-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+    }
+    .story {
+      background: var(--surface);
+      border-radius: 14px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      box-shadow: 0 5px 14px rgba(13, 27, 42, 0.04);
+    }
+    .story h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+    }
+    .story a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .story a:hover {
+      text-decoration: underline;
+    }
+    .story .meta {
+      font-size: 12px;
+      color: var(--ink-soft);
+      margin-bottom: 8px;
+    }
+    .story .why {
+      font-size: 13px;
+      color: var(--brand);
+      margin-bottom: 8px;
+    }
+    .story ul {
+      padding-left: 18px;
+      margin: 0;
+      color: var(--ink-soft);
+      font-size: 13px;
+    }
+    footer {
+      margin-top: 32px;
+      font-size: 12px;
+      color: var(--ink-soft);
+      text-align: center;
+    }
+    @media (max-width: 860px) {
+      .grid { grid-template-columns: 1fr; }
+      .page { padding: 20px 12px 42px; }
+      header { padding: 20px 16px; }
+    }
+    @media print {
+      body {
+        background: white;
+        color: var(--ink);
+      }
+      header {
+        background: white !important;
+        color: var(--ink) !important;
+        box-shadow: none;
+        border-bottom: 2px solid var(--ink);
+      }
+      .card,
+      .story {
+        box-shadow: none !important;
+        border: 1px solid #ccc !important;
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <img src="London_Lloyds_Market_News_Digest.png" alt="Lloyd's Market Digest logo" />
+      <div class="title-block">
+        <h1>Lloyd's Market Executive Digest</h1>
+        <div class="meta">2026-12-23 · Executive Briefing</div>
+      </div>
+    </header>
+
+    <nav class="digest-nav">
+      <a class="nav-btn nav-home" href="../index.html">Go Back to Home</a>
+      <a class="nav-btn nav-latest" href="digest_2026-12-23.html">Go to the Latest Digest</a>
+    </nav>
+
+    <div class="grid">
+      <section class="card">
+        <h2>Executive summary</h2>
+        <div class="summary">40 highlights selected for 2026-12-23. Sources include: www.artemis.bm, www.businessinsurance.com, www.insurancejournal.com, www.insurancetimes.co.uk, www.reinsurancene.ws.</div>
+        <details class="visual-expand">
+          <summary>View LinkedIn Visual Summary</summary>
+          <div class="visual-body">
+            <img src="{{ linkedin_image_src }}" alt="{{ linkedin_image_alt }}" />
+            <p>Generated from the same day's LinkedIn digest text.</p>
+          </div>
+        </details>
+      </section>
+      <section class="card themes">
+        <h2>Key themes</h2>
+        <ul>
+          <li>Market News</li>
+<li>Commercial Insurance</li>
+<li>Global Market</li>
+<li>Risk</li>
+<li>Insurance News</li>
+<li>International</li>
+        </ul>
+      </section>
+    </div>
+
+    <h2 class="section-title">Highlights</h2>
+    <div class="story-grid">
+      <article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/22/896760.htm">AI-Enabled Cyberattacks Force Security Firms to Turn Away Clients</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 27.26</div><ul><li>Cybersecurity incident-response firms report a surge in demand linked to AI-enabled attacks: LevelBlue said requests for help had increased five-fold since September, while other providers said they were at capacity or turning away work.</li>
+<li>CrowdStrike recorded AI-assisted intrusions rising from 42 in September to 172 in October and 457 in November. Experts said AI tools are helping attackers automate and accelerate steps such as finding vulnerabilities and carrying out intrusions.</li>
+<li>The article reports that organisations are struggling to fix software flaws quickly enough. Managed service providers may need weeks to update clients’ systems, leaving some organisations unable to patch vulnerabilities promptly.</li>
+<li>Experts said attackers are moving from using AI to assist existing techniques towards more autonomous attacks, with varying levels of human involvement. The article says this lowers the time, cost and expertise needed to carry out some cybercrime.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/22/896644.htm">Bodyguards and Burner Phones: Europe&#x27;s Defense Firms Hike Security on Russia Threat</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 24.88</div><ul><li>A German defence-startup chief says he has spent a year in hiding after authorities warned him of an alleged Russian assassination plot. He described round-the-clock protection, frequent moves and limited contact with family.</li>
+<li>Reuters interviews with more than 20 defence firms in nine countries found companies strengthening executive and employee security, including using burner phones, limiting social media and changing uniforms to reduce visibility.</li>
+<li>NATO officials and European security agencies describe a rise in alleged Russian-linked hybrid activity, including cyberattacks, sabotage, threats and reconnaissance targeting defence firms and infrastructure connected to support for Ukraine. Russia denies carrying out hybrid attacks.</li>
+<li>A recent IISS report said Russia-linked sabotage incidents in Europe rose 16% in the year to September 2026. It identified Germany and Poland as the most targeted states, citing the importance of their transport, logistics and industrial networks to Ukraine’s war effort.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/competitive-pressures-to-continue-with-greater-scrutiny-of-pricing-adequacy-govrin-siriuspoint/">Competitive pressures to continue with greater scrutiny of pricing adequacy: Govrin, SiriusPoint - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 17.12</div><ul><li>SiriusPoint Group President and CEO David Govrin said 2026 brought abundant capacity, stronger competition and softer conditions in some reinsurance classes, with pricing and profitability varying by class and geography.</li>
+<li>Govrin expects competitive pressure to continue in 2027, alongside closer scrutiny of pricing adequacy and policy terms. He said geopolitical instability and technological change would affect pricing and capacity, and reinsurers may diverge in their appetite for growth.</li>
+<li>Wildfires, floods and severe convective storms are increasingly important to catastrophe exposure assessment, generating aggregate losses that remain challenging to model and price. SiriusPoint is investing in exposure management, while the industry is improving data, modelling and attention to accumulation.</li>
+<li>In casualty reinsurance, Govrin cited rising underlying loss costs, social inflation, litigation trends, claims severity and reserve adequacy as concerns. He expects more competition, including from alternative capital, but said the loss environment does not support significant pricing concessions.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/twia-board-adds-katrisk-to-new-cat-model-weights-2027-pml-indicated-higher-at-4-78bn/">TWIA Board adds KatRisk to new cat model weights. 2027 PML indicated higher at ~$4.78bn - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 16.66</div><ul><li>The Texas Windstorm Insurance Association (TWIA) Board selected revised catastrophe-model weightings for calculating its 2027 1-in-50-year probable maximum loss (PML): 15% each for the highest and lowest model outputs, and 35% each for the other two. The four models are Verisk Touchstone, RMS RiskLink, KatRisk and Cotality RQE; KatRisk is new to the blend.</li>
+<li>Using November 2025 exposure data and a 15% loss adjustment expense factor, the revised method indicates a 2027 PML of about $4.78 billion, above the earlier projection of about $4.4 billion. The estimate may change when updated exposure data is used; total insured values had risen only about 2% over the last year.</li>
+<li>TWIA’s potential 2027 risk-transfer requirement is estimated at around $2.43 billion, based on the indicated PML and a possible attachment point near $2.35 billion. These are provisional estimates, and the final requirement will depend on updated data and the funding available from the Catastrophe Reserve Trust Fund.</li>
+<li>TWIA has $1.05 billion of catastrophe bond protection in force through scheduled maturities in 2028. If the estimated risk-transfer need holds, the article says it might need to obtain about $1.35 billion more through traditional reinsurance or catastrophe bonds.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/email-fraud-loss-falls-under-berkley-units-5m-crime-cover-judge/">Email fraud loss falls under Berkley unit’s $5M crime cover: judge - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 15.99</div><ul><li>A Delaware judge ruled that a roughly $1.9 million email-fraud loss suffered by mobile phone accessories maker Zagg falls under the $5 million computer and funds transfer fraud cover in its crime policy with a W.R. Berkley unit, rather than the $500,000 corporate deception fraud sublimit.</li>
+<li>Hackers took over two Zagg employees’ email accounts in August 2024, falsified communications about FedEx changing its bank details, and diverted payments. Zagg paid about $3.6 million in valid FedEx invoices to the hackers and recovered all but roughly $1.9 million.</li>
+<li>The judge found that employees’ reliance on spoofed emails did not break the causal chain, and rejected three policy exclusions cited by Berkley. She said the fraud changed the payment destination, not Zagg’s decision to pay FedEx.</li>
+<li>The policy provided for payment up to the largest available limit when a loss was covered under more than one section. The judge rejected Zagg’s bad faith claim, finding Berkley had a bona fide coverage dispute.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/gam-ceo-larger-catastrophe-bond-allocations-counter-us-equity-index-bubble/">GAM CEO says larger catastrophe bond allocations can counter US equity index bubble - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 15.07</div><ul><li>GAM Investments CEO Albert Saporta argues investors should allocate 15%–20% of portfolios to catastrophe bonds, citing their historically low correlation with equities and credit and their floating-rate coupons.</li>
+<li>Saporta says AI and mega-cap technology have concentrated exposure in major US equity indices, leaving passive portfolios less diversified than they appear; he also highlights the equity exposure and age of baby boomers as factors in his warning.</li>
+<li>His proposed allocation stance includes a significant underweight to US equities and global technology, no high-yield bonds, and exposure to Treasuries, Brazilian bonds, natural resources, gold miners, catastrophe bonds and selected regional and event-driven equities.</li>
+<li>GAM’s Swiss Re Cat Bond strategy provides access to the global insurance-linked securities market. GAM also plans a Swiss Re Hybrid strategy combining catastrophe bonds with private reinsurance investments; the article says it is expected to offer a different risk-return profile.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/excess-insurers-lose-appeal-over-aggregate-limits/">Excess insurers lose appeal over aggregate limits - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 15.00</div><ul><li>Washington’s Court of Appeals unanimously reversed a lower-court ruling in Univar USA Inc. v. Insurance Company of the State of Pennsylvania, finding that wording in older primary liability policies was ambiguous and that the property-damage aggregate limit applied.</li>
+<li>The ruling favours Univar in its dispute with excess insurers Allstate and AIG unit Insurance Company of the State of Pennsylvania, potentially allowing access to $25 million coverage layers from each.</li>
+<li>The case concerns four primary general liability policies issued by Fireman’s Fund between 1974 and 1981, with limits of $500,000 or $1 million; Univar faced environmental-damage suits from the 1980s.</li>
+<li>The decision covers only the case’s first phase. Whether the primary policies have been exhausted will be argued later.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/parametric-market-to-grow-as-ai-data-analytics-and-trigger-designs-develop-morningstar-dbrs/">Parametric market to grow as AI, data analytics and trigger designs develop: Morningstar DBRS - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 14.65</div><ul><li>Morningstar DBRS says parametric insurance remains a small market but may grow as AI, data analytics and trigger design develop; demand has gained momentum partly because it can provide faster, predefined payouts.</li>
+<li>Parametric cover can supplement traditional insurance, including for exposures that are difficult or costly to insure. Swiss Re Institute estimated the global natural catastrophe protection gap rose from $366 billion in 2022 to $424 billion in 2025.</li>
+<li>The main trade-off is basis risk: losses may occur without a trigger being met, or a payout may exceed actual losses. The value of cover depends on trigger design, measurement and data quality, and how closely the trigger relates to the policyholder’s financial loss.</li>
+<li>For insurers, parametric products can reduce claims-adjusting costs and support competitive positioning, but rapid payouts may increase liquidity risk. Morningstar DBRS says the products do not meaningfully diversify insurers’ risks because claims correlate with traditional insurance.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/tuio-introduces-ai-powered-insurance-purchases-through-metas-muse-and-instinct-assistants/">Tuio introduces AI-powered insurance purchases through Meta&#x27;s Muse and Instinct assistants - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 13.88</div><ul><li>Spanish insurance group Tuio has integrated the Personal Agent Protocol (Poppy) into its website, enabling personal AI assistants such as Meta’s Muse and Instinct to obtain quotes, answer cover questions and support customers through purchasing, including via WhatsApp.</li>
+<li>Tuio says it has processed its first purchases and payments initiated with AI assistance. Daily enquiries from assistants rose by 10 to 15 times in fewer than five days, reaching thousands per day, the company reported.</li>
+<li>Through Poppy, assistants can access Tuio’s Leia AI system for pricing estimates and information on policy conditions, limits, exclusions and waiting periods. Tuio says this lets assistants draw on information from its own systems.</li>
+<li>Customers are asked to provide information and approvals at key stages, review pre-contractual documents and authorise payment. Tuio says the assistant supports the process but does not decide whether the customer buys; that decision remains with the customer.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/three-washington-contractors-fined-500k-over-asbestos-hazards/">Three Washington contractors fined $500k over asbestos hazards - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 12.57</div><ul><li>Washington’s Department of Labor &amp; Industries fined three contractors a combined $507,521 over workplace safety violations involving asbestos exposure.</li>
+<li>TP Home and Asbestos Removal of Puget Sound were fined $142,398 and $121,980 respectively after demolition work in Seattle. An investigation found debris dumped in an unlined container, uncertified workers, inadequate protective equipment and work continuing before asbestos-containing materials were removed; both companies are appealing.</li>
+<li>DHC Construction was fined $243,143 for asbestos-related violations, including working after its contractor licence and supervisor certification expired. It did not appeal.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/erie-indemnity-says-breach-may-have-compromised-customer-data/">Erie Indemnity says breach may have compromised customer data - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 12.20</div><ul><li>Erie Indemnity reported that an unauthorised third party accessed and exfiltrated information it holds, potentially including confidential policy and claims data.</li>
+<li>The insurer said the breach had caused only “minor” operational interruptions, although its online account services and mobile app were temporarily unavailable.</li>
+<li>Erie activated incident response and containment measures, brought in third-party experts and engaged with law enforcement. Its investigation and assessment of the incident’s materiality are ongoing.</li>
+<li>The company said the incident, investigation and possible remediation will incur expenses, but provided no estimate.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/hallmark-christmas-movie-gets-a-legal-plot-twist/">Hallmark Christmas movie gets a legal plot twist - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 11.40</div><ul><li>Portrait artist Michael Shane Neal alleges Hallmark Media Productions copied his award-winning painting for the 2020 holiday film “A Timeless Christmas”, changing the subject’s face to that of an actor.</li>
+<li>Neal says the film reproduced details including the subject’s clothing, pose, pocket-watch chain, walking cane and mahogany backdrop. He discovered the alleged infringement in December 2025 and notified Hallmark in May.</li>
+<li>Neal is seeking damages, profits attributed to the alleged infringement and an end to the film’s distribution. The article says the film remains available for broadcast and streaming.</li>
+<li>Hallmark had not responded to the news outlet’s request for comment.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/texas-lawmakers-renew-push-for-mandatory-construction-comp-coverage/">Texas lawmakers renew push for mandatory construction comp cover - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 11.27</div><ul><li>Texas H.B. 1577 would require building and construction contractors and subcontractors to provide workers’ compensation insurance to all employees on private-sector projects; current law requires cover for this work on public projects.</li>
+<li>The bill is the third related measure prefiled for the 2027 legislative session. Similar proposals have failed in previous sessions, including measures that did not advance from committee in 2019, 2021 and 2025; a 2023 bill won bipartisan committee support but did not become law.</li>
+<li>Contractors and subcontractors could obtain cover through group plans, owner-controlled consolidated insurance programmes or other methods. Existing written certification requirements for public projects would remain.</li>
+<li>The proposed changes would take effect on 1 September 2027 and apply to building and construction contracts entered into on or after that date.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/22/896764.htm">Destroyed Serbian TNT Maker Was Among Russia&#x27;s Potential Targets</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 11.14</div><ul><li>Explosions at the Prva Iskra-Namenska explosives factory near Belgrade killed 16 people and injured more than 1,700; an estimated 80% of the plant was destroyed, and homes in Baric were damaged or destroyed, prompting thousands to evacuate.</li>
+<li>People briefed on the matter said the factory was on a Russian intelligence list of potential targets, but cautioned that this does not establish Russian responsibility. Russia denied involvement; Serbian authorities have not ruled out sabotage, inadequate safety measures or mismanagement of TNT stocks.</li>
+<li>Serbia’s acting head of state said the country would seek international assistance with the investigation. European experts were expected to arrive in Belgrade as early as Monday, while local prosecutors would determine the pace and scope of assistance.</li>
+<li>The factory supplies domestic and European defence companies and has a history of deadly incidents: blasts in 1996 and 2006 killed five workers in total.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/chubb-to-buy-central-american-insurer-for-1-2-billion/">Chubb to buy Central American insurer for $1.2 billion - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 10.95</div><ul><li>Chubb has agreed to acquire ASSA Seguros, a Panama-based insurer operating in six Central American countries, for about $1.2 billion in cash.</li>
+<li>ASSA has about $1 billion in gross premiums and an 11.8% share of the Central American insurance market. It offers commercial and personal property/casualty, surety, life, and accident and health coverage.</li>
+<li>The deal is expected to close in 2027, subject to regulatory approvals.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/ils-nyc-2027-conference-our-next-group-of-expert-speakers/">ILS NYC 2027 conference: Our next group of expert speakers - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 10.77</div><ul><li>Artemis ILS NYC 2027 is scheduled as a full-day conference in New York on 5 February 2027, focused on catastrophe bonds and the wider insurance-linked securities market.</li>
+<li>Four speakers were announced: Kathleen Faries of Artex Capital Solutions; Tony Rettino of Elementum Advisors; Gina Hardy of NCIUA and NCJUA; and Richard Gray of Beazley.</li>
+<li>The event will include discussions on a 30-year milestone for the ILS market and what comes next; panel topics and further speakers are to be announced.</li>
+<li>The organisers reported that more than 400 people attended the previous year’s conference and expect similar numbers in 2027.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/lancashire-issues-250m-catastrophe-bond-for-retrocession-cover/">Lancashire issues $250M catastrophe bond for retrocession cover - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 10.02</div><ul><li>Lancashire Insurance secured $250 million of multiperil retrocession cover for five years through a catastrophe bond issued by its Bermuda-based special purpose insurer, S6 Re Limited.</li>
+<li>The bond is Lancashire’s first catastrophe bond and covers North America Named Storm and Earthquake, Japan Typhoon and Earthquake, and European Windstorm.</li>
+<li>Coverage uses a country- and state-weighted industry loss trigger.</li>
+<li>Lancashire’s CFO said the bond helps diversify the group’s protection programme.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/berkley-names-gulino-president-of-midwest-employers-casualty/">Berkley names Gulino president of Midwest Employers Casualty - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 9.75</div><ul><li>W.R. Berkley has appointed Robert J. Gulino president of Midwest Employers Casualty, effective immediately.</li>
+<li>Gulino succeeds Scott M. McDonough, who was named executive vice president of W.R. Berkley; both appointments take effect immediately.</li>
+<li>Gulino has nearly 30 years’ property and casualty insurance experience, including leadership roles in underwriting, distribution, regional management and multinational operations.</li>
+<li>Midwest Employers Casualty provides excess workers’ compensation cover to individual and group self-insured employers, and customised insurance solutions for the captive market through retail and wholesale agencies.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/cat-reinsurance-rates-to-fall-up-to-20-at-january-renewals-kbw/">Cat reinsurance rates to fall up to 20% at January renewals: KBW - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 9.02</div><ul><li>Reinsurance executives expect risk-adjusted catastrophe excess-of-loss rates to fall by 15% to 20% at the January renewals, according to Keefe, Bruyette and Woods (KBW), as reported by Artemis.</li>
+<li>Retrocessional catastrophe reinsurance pricing is also expected to decline by roughly the same mid-teens percentage.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/allianz-secures-multiyear-backing-for-lloyds-syndicate/">Allianz secures multiyear backing for Lloyd’s syndicate - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 8.90</div><ul><li>Allianz SE has launched Lloyd’s Syndicate 1891 to assume a quota share of Allianz Re’s third-party reinsurance portfolio.</li>
+<li>The syndicate is expected to begin underwriting on 1 January 2027.</li>
+<li>A multiyear agreement provides backing from capital partners GIC Private Ltd., Gallatin Point Capital LLC and Henry Costa Partners Ltd.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/axa-launches-oaktree-backed-syndicate-at-lloyds/">Axa launches Oaktree-backed syndicate at Lloyd’s - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 8.87</div><ul><li>Axa SA has launched a sidecar-style reinsurance syndicate at Lloyd’s, backed by capital from Oaktree Capital Management LP.</li>
+<li>Syndicate 2030 will exclusively reinsure Axa’s risks and aims to begin underwriting on 1 January 2027.</li>
+<li>The agreement targets around €1 billion ($1.1 billion) in ceded premiums over its duration.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/african-insurers-face-risk-concentration-concerns/">African insurers face risk concentration concerns - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 8.87</div><ul><li>Participants at a Sub-Saharan Africa roundtable at the Dubai World Insurance Congress warned that mandatory retention of insurance and reinsurance business could concentrate catastrophe risk in relatively small national markets.</li>
+<li>Efforts to keep more business within individual African countries could limit insurers’ ability to diversify risk internationally.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancetimes.co.uk/expert-views/speed-wins-the-quote-judgement-keeps-the-client-cowbell/1459827.article">Speed wins the quote, judgement keeps the client – Cowbell</a></h3><div class="meta">Source: www.insurancetimes.co.uk · Score: 8.40</div><ul><li>Cowbell’s UK chief commercial officer argues brokers should not have to trade fast cyber quotes for thorough underwriting.</li>
+<li>Cowbell says it scans businesses’ externally visible IT before quoting and throughout the policy period, rather than relying solely on information in a proposal form.</li>
+<li>The article says straightforward risks can be quoted and bound on the same day, while unusual findings should be referred to an experienced underwriter for judgement.</li>
+<li>Cowbell says ongoing scanning can help brokers identify specific, fixable cyber issues during the policy term and advise clients beyond arranging cover.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/video-post/video-the-bi-interview-with-liz-yarger-of-hub/">Video: The BI Interview with Liz Yarger of Hub - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.22</div><ul><li>Liz Yarger, practice leader for private equity and M&amp;A at Hub International, discusses private-equity investments related to law firms.</li>
+<li>The interview covers the insurance and risk-management implications of those investments.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/s6-re-cat-bond-marks-important-step-for-lancashires-capital-management-strategy-group-cfo-kershaw/">S6 Re cat bond marks important step for Lancashire’s capital management strategy: Group CFO Kershaw - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 7.17</div><ul><li>Lancashire Holdings’ inaugural catastrophe bond, S6 Re Limited (Series 2027-1), closed at $250 million after the target was increased from $175 million; pricing was finalised at the low end of the revised range.</li>
+<li>The five-year bond provides Lancashire with annual aggregate and weighted industry loss index trigger retrocessional reinsurance protection from January 2027 to December 2031.</li>
+<li>Covered perils are North America named storm and earthquake, Japan typhoon and earthquake, and European windstorm.</li>
+<li>Lancashire Group CFO Natalie Kershaw said the transaction adds a new source of reinsurance capacity, diversifies the firm’s protection programme and supports its capital management strategy.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancetimes.co.uk/news/prestige-underwriting-secures-antares-capacity-for-non-standard-home-insurance/1460655.article">Prestige Underwriting secures Antares capacity for non-standard home insurance</a></h3><div class="meta">Source: www.insurancetimes.co.uk · Score: 6.93</div><ul><li>Prestige Underwriting has secured additional capacity from Antares Insurance UK for its Coverall Home proposition, marking Antares’ first entry into the non-standard home insurance market and Prestige’s first MGA partnership with it.</li>
+<li>Aviva will continue to support the majority of the Coverall portfolio and provide capacity for business placed through Prestige’s broker portal, branded Coverall Tailored.</li>
+<li>Antares will provide capacity for business distributed through EDI platforms and selected schemes, retaining the Coverall brand.</li>
+<li>Prestige says Coverall and Coverall Tailored will have the same underwriting appetite and equivalent levels of cover.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/22/896768.htm">Hackers Claim Data Theft From Italian Law Firm Chiomenti</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 6.92</div><ul><li>A group calling itself 2027 Dataleaks claims to have stolen confidential documents from Italian law firm Chiomenti; files viewed by Bloomberg included draft acquisition agreements, tax assessments and internal documents purportedly belonging to the firm.</li>
+<li>Chiomenti said the breach resulted from social engineering involving a team member and was reported to the relevant authorities. The firm said it activated security measures, contained the incident and limited its impact to a very small number of files relating to a commercial matter not covered by legal privilege.</li>
+<li>Chiomenti said the breach had no technological or structural impact on its systems. The firm has about 450 professionals and is described by Legalcommunity as Italy’s largest independent law firm by revenue.</li>
+<li>CrowdStrike said attacks by cyber criminals and nation-state adversaries against law firms and other legal service providers almost doubled in 2026 compared with 2023.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/markel-names-grant-smith-as-new-asia-pacific-cuo/">Markel names Grant Smith as new Asia Pacific CUO - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 6.88</div><ul><li>Markel has appointed Grant Smith as Chief Underwriting Officer for Asia Pacific, effective 1 March 2027. He will relocate from London to Singapore.</li>
+<li>Smith will oversee regional underwriting, including strategy, pricing, portfolio oversight, product governance, delegated authority, distribution and agency partnerships.</li>
+<li>He will report to Sucheng Chang and work alongside Markel International CUO Tom Hillier. Smith succeeds Kevin Leung, who became Managing Director, Southeast Asia, in September 2026.</li>
+<li>Smith has more than 20 years’ specialty insurance experience and joined Markel in 2024, most recently serving as Director of Marine Transportation. Markel said it will begin searching for his replacement shortly.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/catiq-lowers-montreal-west-island-flooding-insured-loss-estimate-to-c416m/">CatIQ lowers Montreal West Island flooding insured loss estimate to C$416m - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 6.67</div><ul><li>CatIQ lowered its fourth estimate of insured industry losses from the June 2026 Montreal-area floods to CAD 416 million, down from CAD 442 million in its September estimate—about a 6% decrease.</li>
+<li>Thunderstorms on 20 and 21 June flooded hundreds of properties in Montreal’s West Island and areas south of the city. Earlier CatIQ estimates put losses at CAD 409 million initially, then CAD 411 million in August and CAD 442 million in September.</li>
+<li>CatIQ estimates that around 80% of residential claims are closed, a pace similar to the six-month mark after the 2024 and 2025 flooding events.</li>
+<li>The average closed residential claim for the 2026 event is around CAD 31,000, a few thousand dollars higher than the average for either the 2024 or 2025 events.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/green-shield-risk-solutions-extends-guardian-elite-home-insurance-programme/">Green Shield Risk Solutions extends Guardian Elite Home insurance programme - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 6.45</div><ul><li>Green Shield Risk Solutions has expanded its Guardian Elite Home homeowners programme into Arizona, Idaho, Montana, Nevada, New Mexico, Oregon, Utah, Washington and Wyoming, alongside its existing California and Colorado markets.</li>
+<li>The expansion adds a domestic HO-3 programme backed by Pinion Specialty Insurance Company, rated A- (Excellent) with a stable outlook by AM Best, alongside the established Lloyd’s-backed offering.</li>
+<li>The company says capacity is available across every ZIP code in all 11 states, including wildfire-exposed areas, but cover for individual properties remains subject to underwriting.</li>
+<li>Both programmes offer dwelling cover of up to $7 million and support properties with total insured values of up to $10 million. The Pinion-backed option also offers liability-limit choices, cover for homes with swimming pools and a range of water damage limits.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/southeast/2026/12/21/896697.htm">Florida&#x27;s Olympus Says Systems Restored After Cyberattack Disrupted Operations</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 6.37</div><ul><li>Olympus Insurance said a cyber incident involving unauthorised access had disrupted some systems; it was reportedly a ransomware attack, and the company said systems had been restored, although a caller to its main phone line reported an ongoing outage.</li>
+<li>The insurer said it would honour reinstatements and payments missed between 4 and 19 December, and asked agents to resume normal business and encourage outstanding payments.</li>
+<li>Olympus said a cybersecurity firm was monitoring its systems around the clock and that it had not identified agent, policyholder or claims data involved in the incident; it would notify agents if that changed.</li>
+<li>At the end of the third quarter, Olympus held about 76,000 Florida policies, most of them for upscale homes.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/22/896814.htm">Chubb to Acquire Top Privately Held Central American Insurer for $1.2 Billion</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 5.90</div><ul><li>Chubb has agreed to acquire ASSA Seguros, Grupo ASSA’s insurance business, for approximately $1.2 billion in cash. The deal is expected to close in 2027, subject to regulatory approvals and customary conditions.</li>
+<li>Founded in 1937 and headquartered in Panama City, ASSA Seguros operates in Panama, Costa Rica, Nicaragua, Guatemala, Honduras and El Salvador, offering commercial property and casualty, consumer, life, and accident and health insurance.</li>
+<li>ASSA Seguros has approximately $1 billion in gross premiums and an 11.8% market share across the region. It is described as the leading insurer in Panama, the second-largest private insurer in Costa Rica and the third-largest insurer in Nicaragua.</li>
+<li>Grupo ASSA will retain its other investments and continue operating. Chubb expects the acquisition to be immediately accretive to earnings per share after closing and to generate a return on invested capital well above its cost of capital.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancetimes.co.uk/news/tbig-strikes-sixth-deal-of-2026-with-5m-gwp-cheltenham-broker/1460657.article">TBIG strikes sixth deal of 2026 with £5m GWP Cheltenham broker</a></h3><div class="meta">Source: www.insurancetimes.co.uk · Score: 5.83</div><ul><li>The Broker Investment Group (TBIG) has completed its sixth deal of 2026, with Cheltenham-based commercial broker John Morgan Partnership (JMP) joining the group.</li>
+<li>Founded in 2008, JMP manages more than £5m in gross written premium; 20% of its portfolio is focused on private clients, primarily in the mid- and high-net-worth markets.</li>
+<li>JMP will retain its brand and Cheltenham premises, with managing director John Phillips and his team staying in place. Phillips said clients would continue to receive the same personal service.</li>
+<li>TBIG said it would provide investment and resources to support JMP’s growth and the development of its specialist propositions, further strengthening the group’s presence across Gloucestershire and the south west.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/neptune-surpasses-350k-policies-as-role-of-private-insurers-grows/">Neptune surpasses 350k policies as role of private insurers grows - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 5.75</div><ul><li>Neptune Flood, a subsidiary of Neptune Insurance Holdings, has surpassed 350,000 policies in force—more than 10% of the number of contracts reported by the National Flood Insurance Program (NFIP).</li>
+<li>The company said its latest 50,000 net policies were added faster than any previous 50,000-policy increase in its history.</li>
+<li>Neptune attributed its growth to its nationwide distribution network, relationships with global insurers and reinsurers, and investment in artificial intelligence, data science and insurance automation.</li>
+<li>Neptune said it plans to expand access to flood insurance and advance its proprietary technology as it enters 2027.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/atl-names-jamie-eaton-as-director-of-financial-lines/">ATL names Jamie Eaton as Director of Financial Lines - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 5.62</div><ul><li>ATL has appointed Jamie Eaton as Director – Financial Lines, based in London, to grow the business and support clients with specialist insurance requirements.</li>
+<li>Eaton has almost 20 years’ insurance experience, including senior Financial Lines roles across the London and Lloyd’s markets and international experience in the Middle East.</li>
+<li>The appointment forms part of ATL’s investment in specialist broking and its expansion beyond Energy and Marine into areas including Financial Lines and complex commercial risks.</li>
+<li>Eaton said he was attracted by the opportunity to build the business and highlighted regulatory change, cyber and operational risk among issues facing Financial Lines clients.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/22/896756.htm">Poland&#x27;s Regulator Warns Cyberattacks Threaten Payment Fintechs</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 5.53</div><ul><li>Poland’s financial regulator, KNF, said it detected more attempted breaches of Polish financial-industry security systems in November and early December than in the previous two years combined, with AI tools including the ARTEX hacking framework contributing to the escalation.</li>
+<li>KNF said third-party financial-service providers are particularly vulnerable to attacks focused on data theft. Autopay SA suffered an AI-assisted cyberattack last month that potentially exposed clients’ payment-card details and personal data.</li>
+<li>KNF chairman Jacek Jastrzebski said banks are responsible for their suppliers under new EU regulations and may reconsider which services to bring back in-house. He said banks would become less tolerant of suppliers that fail to improve cyber security.</li>
+<li>KNF considers Polish banks resilient, citing their longstanding focus on data backups, transaction security and two-factor authentication, but warned that service disruptions for clients could become more frequent.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/chubb-to-acquire-assa-seguros-for-1-2bn/">Chubb to acquire ASSA Seguros for $1.2bn - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 5.50</div><ul><li>Chubb has agreed to acquire ASSA Seguros, the insurance business of Grupo ASSA, for approximately US$1.2 billion in cash.</li>
+<li>Founded in 1937 and headquartered in Panama City, ASSA Seguros operates in Panama, Costa Rica, Nicaragua, Guatemala, Honduras and El Salvador, offering commercial property and casualty, consumer, life, and accident and health insurance.</li>
+<li>ASSA Seguros has leading positions in Panama and Costa Rica, approximately US$1 billion in gross premiums and an 11.8% market share across the region.</li>
+<li>The acquisition is expected to close in 2027, subject to regulatory approvals and customary closing conditions. Chubb expects it to be immediately accretive to earnings per share and to generate a return on invested capital above its cost of capital.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancetimes.co.uk/news/around-4000-properties-left-without-cover-following-insurance-firm-collapse-fca/1460660.article">Around 4,000 properties left without cover following insurance firm collapse – FCA</a></h3><div class="meta">Source: www.insurancetimes.co.uk · Score: 5.30</div><ul><li>Around 4,000 properties are without latent defects insurance after BCR Latent Defects entered administration; developers had paid for cover that was not put in place. About 500 residential mortgage holders are estimated to be affected.</li>
+<li>The FCA has instructed firms to arrange replacement insurance and is discussing support with insurers, but says replacement cover is not guaranteed for every property and there is no confirmed timetable.</li>
+<li>The FSCS is exploring options to protect eligible customers. From 18 December 2026, it will be able to pay 100% of eligible compensation claims for building guarantee insurance, including latent defects insurance, after an intermediary fails, up from 90%.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/igi-expands-presence-in-india-with-new-gift-city-team/">IGI expands presence in India with new GIFT City team - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 4.92</div><ul><li>IGI has appointed three senior team members in GIFT City after receiving regulatory approval to establish a branch there, as it develops its operations in India.</li>
+<li>Sunder Singh is Principal Officer, bringing more than 22 years’ insurance and reinsurance experience, including leading GIC Re’s GIFT City branch.</li>
+<li>Varun Thukral joins as Managing Director, Treaty Reinsurance, with more than two decades’ experience across treaty reinsurance, property and casualty underwriting, and analytics.</li>
+<li>Thiagarajan Natarajan is Head of Underwriting. He has more than 25 years’ experience and most recently worked in Dubai as a Senior Underwriter focused on facultative casualty business across Arab, African, Asian and CIS markets.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/22/896778.htm">Markets/Coverages: London Broker Miller Launches Cross-Class Follow Facility</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 4.50</div><ul><li>Miller has launched Xcelerate, a fast-follow facility in the London market, backed by a panel of insurers and supported by a dedicated in-house team.</li>
+<li>At launch, Xcelerate covers energy, professional and financial risks, cargo, and fine art and specie.</li>
+<li>Its modular model allows capacity to be tailored to each business line according to market conditions, market nuances and clients’ placement needs.</li>
+<li>Miller says the facility aims to provide more reliable capacity, faster placements and greater placement certainty.</li></ul></article>
+    </div>
+
+    <footer>Generated 2026-12-23T08:20:13Z. Daily digest of public sources; links included for attribution.</footer>
+  </div>
+</body>
+</html>
