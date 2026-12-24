@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Digest Run Dashboard · 2026-12-24</title>
+  <style>
+    :root {
+      --ink:#0b1f3b; --slate:#5b6b7a; --teal:#1f7a8c; --sand:#f6f4f0; --line:#d7dee6;
+      --accent:#c9a227;
+    }
+    body { margin:0; font-family:"Source Sans 3","Segoe UI",Arial,sans-serif; background:var(--sand); color:var(--ink); }
+    .wrap { max-width:1200px; margin:0 auto; padding:32px 24px 60px; }
+    header { background:linear-gradient(120deg,#0b1f3b 0%,#12345a 45%,#1f7a8c 100%); color:#fff; padding:24px 28px; border-radius:16px; }
+    header h1 { margin:0 0 6px; font-size:24px; }
+    header .meta { color:rgba(255,255,255,0.75); }
+    .controls { margin-top:14px; }
+    select { padding:8px 10px; border-radius:8px; border:1px solid var(--line); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; margin-top:20px; }
+    .card { background:#fff; border-radius:14px; padding:16px; border:1px solid var(--line); box-shadow:0 8px 16px rgba(11,31,59,0.05); }
+    .card h2 { margin-top:0; font-size:16px; color:var(--teal); }
+    table { width:100%; border-collapse:collapse; font-size:13px; }
+    th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); }
+    th { background:#f2f5f8; }
+    details.collapsible { background:#fff; border:1px solid var(--line); border-radius:12px; padding:8px 12px; box-shadow:0 8px 16px rgba(11,31,59,0.05); }
+    details.collapsible summary { cursor:pointer; font-weight:600; color:var(--teal); margin:4px 0 8px; }
+    details.collapsible[open] summary { margin-bottom:12px; }
+    .section { margin-top:24px; }
+    .section h2 { margin-bottom:10px; font-size:18px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Lloyd’s Market Digest · Run Dashboard</h1>
+      <div class="meta">Run date: 2026-12-24 · Started: 2026-Dec-24 08:00:21 · Ended: 2026-Dec-24 08:15:48 · Duration: 00:15:26</div>
+      <div class="controls">
+        <label for="runSelect">Other runs:</label>
+        <select id="runSelect" onchange="if(this.value) window.location.href=this.value;">
+          <option value='run_0af4606ba442480b8c85492b8c5fb802.html'>2026-12-24 · 08:00:21</option><option value='run_453d602335274ababbb64ba0c60d768d.html'>2026-12-23 · 08:00:13</option><option value='run_909cec377cb24a2699eb1a485b7dbc9b.html'>2026-12-22 · 08:00:17</option><option value='run_45832059059a42be981418fdbb6c1ec8.html'>2026-12-21 · 08:00:21</option><option value='run_5f08fca8ed7b48f1a5f4fa4128c964c1.html'>2026-12-20 · 08:00:18</option><option value='run_24b7b47f2b004532beb83a1923daf80b.html'>2026-12-19 · 08:00:13</option><option value='run_befaef192d7b4614b16b507345a5009b.html'>2026-12-18 · 08:00:16</option><option value='run_368d1a401b0f4fcab585185626c3d7f1.html'>2026-12-17 · 08:00:17</option><option value='run_af17191550394a6ea9f85282c3a9dc9f.html'>2026-12-16 · 08:00:17</option><option value='run_59e4818c31744038887da1e8cc483184.html'>2026-12-15 · 08:00:10</option><option value='run_7fdb9e7a24ad419bba8045b7fbb430fe.html'>2026-12-14 · 08:00:11</option><option value='run_86917280de694b639a77f1ea0d30f2d2.html'>2026-12-13 · 08:00:23</option><option value='run_0e379f70937042c0a9b96a0a63959e74.html'>2026-12-12 · 08:00:18</option><option value='run_b1adb3ad697a421f9b8f48a95dc75af5.html'>2026-12-11 · 08:00:13</option><option value='run_bd62955bf4684b1aaebc654a97cbd111.html'>2026-12-10 · 08:00:19</option><option value='run_e744957f3be24ac98c7d291b725ea89f.html'>2026-12-09 · 08:00:23</option><option value='run_ba9831cf93284f158baf9b447d19329b.html'>2026-12-08 · 08:00:22</option><option value='run_c470bdb29ad9490b9cb3e221de5601a4.html'>2026-12-07 · 08:00:10</option><option value='run_948124ad304d4da0a402645fbe2ca53c.html'>2026-12-06 · 08:00:09</option><option value='run_e04a56c4d64345869d9d9a16bdd24a25.html'>2026-12-05 · 08:00:08</option>
+        </select>
+      </div>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Sources & Candidates</h2>
+        <p>Total sources: 31</p>
+        <p>Total candidates: 1676</p>
+        <p>Filtered by age: 50</p>
+      </div>
+      <div class="card">
+        <h2>Fetch & Extract</h2>
+        <p>Fetched: 95</p>
+        <p>Extracted: 44</p>
+        <p>Articles created: 44</p>
+      </div>
+      <div class="card">
+        <h2>LLM Stages</h2>
+        <p>Relevance calls: 0</p>
+        <p>Classify calls: 0</p>
+        <p>Summarise calls: 35</p>
+        <p>Good articles selected: 35</p>
+      </div>
+      <div class="card">
+        <h2>Errors</h2>
+        <p>Total errors: 1</p>
+        <p>Notes: {"pdf_skipped": 2}</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Rejections by Stage</h2>
+      <table>
+        <tr><th>Stage</th><th>Count</th></tr>
+        <tr><td>content_blockpage</td><td>1</td></tr><tr><td>keyword_combo</td><td>1</td></tr><tr><td>keyword_core</td><td>7</td></tr>
+      </table>
+    </div>
+
+    <div class="section">
+      <h2>Render Stats (HTML + LinkedIn)</h2>
+      <table>
+        <tr><th>Stage</th><th>Model</th><th>Calls</th><th>Avg Latency (ms)</th><th>Prompt Tokens</th><th>Completion Tokens</th></tr>
+        <tr><td>render_linkedin</td><td>gpt-6-luna</td><td>1</td><td>0</td><td>4646</td><td>292</td></tr><tr><td>render_digest:chatgpt</td><td>gpt-6-luna</td><td>9</td><td>17440</td><td>18768</td><td>8381</td></tr>
+      </table>
+    </div>
+
+    <div class="section">
+      <h2>Cost Summary</h2>
+      <table>
+        <tr><th>Date</th><th>Stage</th><th>Provider</th><th>Model</th><th>Tier</th><th>Calls</th><th>Total Cost</th></tr>
+        <tr><td>2026-12-24</td><td>summarise</td><td>openai</td><td>gpt-6-luna</td><td>flex</td><td>35</td><td>$0.0033</td></tr><tr><td>2026-12-24</td><td>render_digest:chatgpt</td><td>openai</td><td>gpt-6-luna</td><td>flex</td><td>9</td><td>$0.0027</td></tr><tr><td>2026-12-24</td><td>render_linkedin</td><td>openai</td><td>gpt-6-luna</td><td>flex</td><td>1</td><td>$0.0004</td></tr>
+      </table>
+    </div>
+
+    <div class="section">
+      <h2>Run Phase Timings</h2>
+      <table>
+        <tr><th>Phase</th><th>Started</th><th>Ended</th><th>Duration</th></tr>
+        <tr><td>source_discovery</td><td>2026-Dec-24 08:00:22</td><td>2026-Dec-24 08:01:05</td><td>00:00:42</td></tr><tr><td>prefilter_hygiene</td><td>2026-Dec-24 08:01:05</td><td>2026-Dec-24 08:01:05</td><td>00:00:00</td></tr><tr><td>render</td><td>2026-Dec-24 08:15:48</td><td>2026-Dec-24 08:15:48</td><td>00:00:00</td></tr><tr><td>render_html</td><td>2026-Dec-24 08:15:49</td><td>2026-Dec-24 08:18:32</td><td>00:02:42</td></tr><tr><td>render_linkedin</td><td>2026-Dec-24 08:18:32</td><td>2026-Dec-24 08:18:37</td><td>00:00:04</td></tr><tr><td>publish_pages</td><td>2026-Dec-24 08:18:39</td><td>2026-Dec-24 08:18:54</td><td>00:00:15</td></tr><tr><td>classify</td><td></td><td></td><td>00:00:00</td></tr><tr><td>extract_clean</td><td></td><td></td><td>00:01:57</td></tr><tr><td>fetch</td><td></td><td></td><td>00:00:17</td></tr><tr><td>llm_relevance</td><td></td><td></td><td>00:00:00</td></tr><tr><td>relevance_gate</td><td></td><td></td><td>00:00:02</td></tr><tr><td>summarise</td><td></td><td></td><td>00:03:14</td></tr>
+      </table>
+    </div>
+    <div class="section">
+      <details class="collapsible">
+        <summary>Recent Errors</summary>
+        <table>
+          <tr><th>Kind</th><th>Method</th><th>Status</th><th>Error</th><th>URL</th><th>Source</th><th>Started</th></tr>
+          <tr><td>extract</td><td>crawl4ai</td><td>TOO_SHORT</td><td>crawl4ai integration stub</td><td>https://marketoversight.fca.org.uk/electronicsubmissionsystem/s/</td><td>regulatory:fca.org.uk</td><td>2026-Dec-24 08:15:37</td></tr><tr><td>extract</td><td>readability</td><td>TOO_SHORT</td><td>No content extracted</td><td>https://marketoversight.fca.org.uk/electronicsubmissionsystem/s/</td><td>regulatory:fca.org.uk</td><td>2026-Dec-24 08:15:37</td></tr><tr><td>extract</td><td>bs4_heuristic</td><td>TOO_SHORT</td><td>No content extracted</td><td>https://marketoversight.fca.org.uk/electronicsubmissionsystem/s/</td><td>regulatory:fca.org.uk</td><td>2026-Dec-24 08:15:36</td></tr><tr><td>extract</td><td>trafilatura</td><td>TOO_SHORT</td><td>No content extracted</td><td>https://marketoversight.fca.org.uk/electronicsubmissionsystem/s/</td><td>regulatory:fca.org.uk</td><td>2026-Dec-24 08:15:36</td></tr><tr><td>extract</td><td>crawl4ai</td><td>TOO_SHORT</td><td>crawl4ai integration stub</td><td>https://handbook.fca.org.uk/home</td><td>regulatory:fca.org.uk</td><td>2026-Dec-24 08:15:36</td></tr><tr><td>extract</td><td>crawl4ai</td><td>TOO_SHORT</td><td>crawl4ai integration stub</td><td>https://register.fca.org.uk/s/</td><td>regulatory:fca.org.uk</td><td>2026-Dec-24 08:15:33</td></tr><tr><td>extract</td><td>crawl4ai</td><td>TOO_SHORT</td><td>crawl4ai integration stub</td><td>https://digitaleditions.insurancetimes.co.uk/html5/reader/production/default.aspx?pubname=&amp;edid=938449b9-0258-43c1-96da-4c1dd5a70a82</td><td>secondary:insurancetimes.co.uk</td><td>2026-Dec-24 08:08:49</td></tr><tr><td>extract</td><td>readability</td><td>TOO_SHORT</td><td>No content extracted</td><td>https://digitaleditions.insurancetimes.co.uk/html5/reader/production/default.aspx?pubname=&amp;edid=938449b9-0258-43c1-96da-4c1dd5a70a82</td><td>secondary:insurancetimes.co.uk</td><td>2026-Dec-24 08:08:49</td></tr><tr><td>extract</td><td>trafilatura</td><td>TOO_SHORT</td><td>No content extracted</td><td>https://digitaleditions.insurancetimes.co.uk/html5/reader/production/default.aspx?pubname=&amp;edid=938449b9-0258-43c1-96da-4c1dd5a70a82</td><td>secondary:insurancetimes.co.uk</td><td>2026-Dec-24 08:08:48</td></tr><tr><td>extract</td><td>crawl4ai</td><td>TOO_SHORT</td><td>crawl4ai integration stub</td><td>https://www.insurancejournal.com/forums/</td><td>primary:insurancejournal.com</td><td>2026-Dec-24 08:06:04</td></tr><tr><td>extract</td><td>crawl4ai</td><td>TOO_SHORT</td><td>crawl4ai integration stub</td><td>http://newsnow.co.uk/tv/</td><td>primary:newsnow.co.uk</td><td>2026-Dec-24 08:06:02</td></tr><tr><td>extract</td><td>crawl4ai</td><td>TOO_SHORT</td><td>crawl4ai integration stub</td><td>https://c.newsnow.co.uk/A/1333125383?-14432%3A11=</td><td>primary:newsnow.co.uk</td><td>2026-Dec-24 08:06:00</td></tr><tr><td>extract</td><td>crawl4ai</td><td>TOO_SHORT</td><td>crawl4ai integration stub</td><td>https://c.newsnow.co.uk/A/1333120433?-14432%3A11=</td><td>primary:newsnow.co.uk</td><td>2026-Dec-24 08:05:59</td></tr><tr><td>extract</td><td>crawl4ai</td><td>TOO_SHORT</td><td>crawl4ai integration stub</td><td>https://c.newsnow.co.uk/A/1333131233?-14432%3A11=</td><td>primary:newsnow.co.uk</td><td>2026-Dec-24 08:05:57</td></tr><tr><td>extract</td><td>crawl4ai</td><td>TOO_SHORT</td><td>crawl4ai integration stub</td><td>https://c.newsnow.co.uk/A/1333128382?-14432%3A11=</td><td>primary:newsnow.co.uk</td><td>2026-Dec-24 08:05:56</td></tr><tr><td>extract</td><td>crawl4ai</td><td>TOO_SHORT</td><td>crawl4ai integration stub</td><td>https://c.newsnow.co.uk/A/1333131037?-14432%3A11=</td><td>primary:newsnow.co.uk</td><td>2026-Dec-24 08:05:54</td></tr><tr><td>extract</td><td>crawl4ai</td><td>TOO_SHORT</td><td>crawl4ai integration stub</td><td>https://c.newsnow.co.uk/A/1333135861?-14432%3A11=</td><td>primary:newsnow.co.uk</td><td>2026-Dec-24 08:05:51</td></tr><tr><td>extract</td><td>crawl4ai</td><td>TOO_SHORT</td><td>crawl4ai integration stub</td><td>https://c.newsnow.co.uk/A/1333123601?-14432%3A11=</td><td>primary:newsnow.co.uk</td><td>2026-Dec-24 08:05:50</td></tr><tr><td>extract</td><td>crawl4ai</td><td>TOO_SHORT</td><td>crawl4ai integration stub</td><td>https://c.newsnow.co.uk/A/1333128770?-14432%3A11=</td><td>primary:newsnow.co.uk</td><td>2026-Dec-24 08:05:48</td></tr><tr><td>extract</td><td>crawl4ai</td><td>TOO_SHORT</td><td>crawl4ai integration stub</td><td>https://c.newsnow.co.uk/A/1333133231?-14432%3A11=</td><td>primary:newsnow.co.uk</td><td>2026-Dec-24 08:05:46</td></tr><tr><td>extract</td><td>crawl4ai</td><td>TOO_SHORT</td><td>crawl4ai integration stub</td><td>https://c.newsnow.co.uk/A/1333126223?-14432%3A11=</td><td>primary:newsnow.co.uk</td><td>2026-Dec-24 08:05:45</td></tr><tr><td>extract</td><td>crawl4ai</td><td>TOO_SHORT</td><td>crawl4ai integration stub</td><td>https://c.newsnow.co.uk/A/1333126538?-461%3A2192=</td><td>primary:newsnow.co.uk</td><td>2026-Dec-24 08:05:43</td></tr><tr><td>extract</td><td>crawl4ai</td><td>TOO_SHORT</td><td>crawl4ai integration stub</td><td>https://c.newsnow.co.uk/A/1333058293?-461%3A2192=</td><td>primary:newsnow.co.uk</td><td>2026-Dec-24 08:05:41</td></tr><tr><td>extract</td><td>crawl4ai</td><td>TOO_SHORT</td><td>crawl4ai integration stub</td><td>https://c.newsnow.co.uk/A/1333120088?-461%3A2192=</td><td>primary:newsnow.co.uk</td><td>2026-Dec-24 08:05:35</td></tr><tr><td>extract</td><td>crawl4ai</td><td>TOO_SHORT</td><td>crawl4ai integration stub</td><td>https://c.newsnow.co.uk/A/1333070510?-461%3A2192=</td><td>primary:newsnow.co.uk</td><td>2026-Dec-24 08:05:33</td></tr>
+        </table>
+      </details>
+    </div>
+  </div>
+</body>
+</html>

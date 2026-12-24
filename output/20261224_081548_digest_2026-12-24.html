@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lloyd&#x27;s Market Digest · 2026-12-24</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon-16x16.png" />
+  <link rel="shortcut icon" href="../assets/favicon.ico" />
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="437496fb-55fb-49de-a10e-e6f4d61e9a73"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,600;6..72,700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f3f5f8;
+      --surface: #ffffff;
+      --surface-alt: #eef2f7;
+      --ink: #0d1b2a;
+      --ink-soft: #334a62;
+      --line: #d4dde8;
+      --brand: #0f4c81;
+      --brand-strong: #0a3559;
+      --accent: #be8f33;
+      --accent-soft: #f7ecd5;
+      --shadow: 0 18px 45px rgba(13, 27, 42, 0.1);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      font-family: "Manrope", "Avenir Next", "Segoe UI", sans-serif;
+      line-height: 1.6;
+      background:
+        radial-gradient(circle at 0% 0%, rgba(190, 143, 51, 0.18), transparent 36%),
+        radial-gradient(circle at 100% 10%, rgba(15, 76, 129, 0.16), transparent 34%),
+        linear-gradient(180deg, #f7f8fa 0%, #eef2f7 100%);
+    }
+    .page {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 30px 16px 52px;
+    }
+    header {
+      background: linear-gradient(120deg, rgba(10, 53, 89, 0.96), rgba(15, 76, 129, 0.92));
+      color: #f8fbff;
+      padding: 24px 20px;
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      position: relative;
+      overflow: hidden;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      inset: auto -80px -90px auto;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(190, 143, 51, 0.34), transparent 70%);
+      pointer-events: none;
+    }
+    header img {
+      width: 72px;
+      height: 72px;
+      object-fit: contain;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.92);
+      padding: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.65);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+      position: relative;
+      z-index: 1;
+    }
+    header .title-block {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      position: relative;
+      z-index: 1;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.45rem, 2.9vw, 2.2rem);
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+      font-family: "Newsreader", Georgia, serif;
+    }
+    header .meta {
+      color: rgba(236, 243, 250, 0.95);
+      font-size: 14px;
+    }
+    .digest-nav {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .nav-btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13px;
+      color: #ffffff;
+      background: linear-gradient(120deg, var(--brand), var(--brand-strong));
+      border: 1px solid rgba(7, 38, 65, 0.45);
+      padding: 9px 13px;
+      border-radius: 10px;
+      box-shadow: 0 10px 20px rgba(10, 53, 89, 0.18);
+      transition: transform 120ms ease, box-shadow 120ms ease;
+    }
+    .nav-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 13px 26px rgba(10, 53, 89, 0.24);
+    }
+    .nav-btn.nav-home {
+      background: linear-gradient(120deg, #113a5d, #0d2f4b);
+    }
+    .nav-btn.nav-latest {
+      background: linear-gradient(120deg, #7c5c1d, #a97a22);
+      border-color: rgba(124, 92, 29, 0.5);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: minmax(280px, 1.12fr) minmax(0, 0.88fr);
+      gap: 18px;
+      margin-top: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border-radius: 16px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      box-shadow: 0 8px 30px rgba(13, 27, 42, 0.06);
+    }
+    .card h2 {
+      margin-top: 0;
+      font-size: 1.15rem;
+      color: var(--brand-strong);
+      letter-spacing: 0.2px;
+      font-family: "Newsreader", Georgia, serif;
+    }
+    .summary {
+      font-size: 15px;
+      color: var(--ink);
+    }
+    .visual-expand {
+      margin-top: 12px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--surface-alt);
+      overflow: hidden;
+    }
+    .visual-expand summary {
+      cursor: pointer;
+      list-style: none;
+      font-weight: 700;
+      color: var(--brand-strong);
+      font-size: 13px;
+      padding: 10px 12px;
+      border-bottom: 1px solid transparent;
+    }
+    .visual-expand[open] summary {
+      border-bottom-color: var(--line);
+      background: rgba(15, 76, 129, 0.06);
+    }
+    .visual-expand .visual-body {
+      padding: 10px;
+    }
+    .visual-expand img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      display: block;
+    }
+    .visual-expand p {
+      margin: 8px 0 0;
+      font-size: 12px;
+      color: var(--ink-soft);
+    }
+    .themes ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      color: var(--ink-soft);
+    }
+    .themes li {
+      background: var(--surface-alt);
+      border: 1px solid var(--line);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--brand-strong);
+    }
+    .section-title {
+      margin: 26px 0 12px;
+      font-size: 20px;
+      color: var(--ink);
+      font-family: "Newsreader", Georgia, serif;
+    }
+    .story-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+    }
+    .story {
+      background: var(--surface);
+      border-radius: 14px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      box-shadow: 0 5px 14px rgba(13, 27, 42, 0.04);
+    }
+    .story h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+    }
+    .story a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .story a:hover {
+      text-decoration: underline;
+    }
+    .story .meta {
+      font-size: 12px;
+      color: var(--ink-soft);
+      margin-bottom: 8px;
+    }
+    .story .why {
+      font-size: 13px;
+      color: var(--brand);
+      margin-bottom: 8px;
+    }
+    .story ul {
+      padding-left: 18px;
+      margin: 0;
+      color: var(--ink-soft);
+      font-size: 13px;
+    }
+    footer {
+      margin-top: 32px;
+      font-size: 12px;
+      color: var(--ink-soft);
+      text-align: center;
+    }
+    @media (max-width: 860px) {
+      .grid { grid-template-columns: 1fr; }
+      .page { padding: 20px 12px 42px; }
+      header { padding: 20px 16px; }
+    }
+    @media print {
+      body {
+        background: white;
+        color: var(--ink);
+      }
+      header {
+        background: white !important;
+        color: var(--ink) !important;
+        box-shadow: none;
+        border-bottom: 2px solid var(--ink);
+      }
+      .card,
+      .story {
+        box-shadow: none !important;
+        border: 1px solid #ccc !important;
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <img src="London_Lloyds_Market_News_Digest.png" alt="Lloyd's Market Digest logo" />
+      <div class="title-block">
+        <h1>Lloyd's Market Executive Digest</h1>
+        <div class="meta">2026-12-24 · Executive Briefing</div>
+      </div>
+    </header>
+
+    <nav class="digest-nav">
+      <a class="nav-btn nav-home" href="../index.html">Go Back to Home</a>
+      <a class="nav-btn nav-latest" href="digest_2026-12-24.html">Go to the Latest Digest</a>
+    </nav>
+
+    <div class="grid">
+      <section class="card">
+        <h2>Executive summary</h2>
+        <div class="summary">35 highlights selected for 2026-12-24. Sources include: insurtechnews.com, www.artemis.bm, www.businessinsurance.com, www.insurancejournal.com, www.insurancetimes.co.uk.</div>
+        <details class="visual-expand">
+          <summary>View LinkedIn Visual Summary</summary>
+          <div class="visual-body">
+            <img src="{{ linkedin_image_src }}" alt="{{ linkedin_image_alt }}" />
+            <p>Generated from the same day's LinkedIn digest text.</p>
+          </div>
+        </details>
+      </section>
+      <section class="card themes">
+        <h2>Key themes</h2>
+        <ul>
+          <li>Commercial Insurance</li>
+<li>Global Market</li>
+<li>Risk</li>
+<li>Lloyds</li>
+<li>Market News</li>
+<li>London Market</li>
+        </ul>
+      </section>
+    </div>
+
+    <h2 class="section-title">Highlights</h2>
+    <div class="story-grid">
+      <article class="story"><h3><a href="https://www.businessinsurance.com/osha-chemical-hazard-rule-raises-compliance-risks/">OSHA chemical hazard rule raises compliance risks - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 21.58</div><ul><li>OSHA revised its Hazard Communication Standard in May 2024 to align more closely with the UN’s Globally Harmonized System, updating chemical hazard classifications, labels and safety data sheets.</li>
+<li>Compliance deadlines are staggered through 2028. Employers had until 20 November 2026 to update workplace labels, programmes and training as necessary; the remaining deadlines are 19 November 2027 for suppliers of chemical mixtures and 19 May 2028 for employers using them.</li>
+<li>Hazard communication was OSHA’s second most frequently cited standard in preliminary fiscal 2026 figures. Experts said deficiencies can lead inspectors to examine other areas, including respiratory protection, personal protective equipment and workplace hazard assessments.</li>
+<li>In November, OSHA proposed $1.64 million in penalties against Houston-based Outdoor Furniture Refinishing, doing business as Allied Powder Coating, after inspections identified 40 violations, including hazard communication, respiratory protection and PPE deficiencies.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/shifting-risk-disciplined-capacity-and-softening-rates-define-1-1-market-gallagher-res-mowery/">Shifting risk, disciplined capacity and softening rates define 1.1 market: Gallagher Re’s Mowery - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 19.43</div><ul><li>Gallagher Re’s Lara Mowery said reinsurers may be easing back from peak pricing ahead of the 1 January renewals after reassessing whether the market reset following the 2017–2022 catastrophe years went too far.</li>
+<li>Mowery said recent insured catastrophe losses have been driven more by frequent, lower-severity secondary perils, including severe convective storms, floods and wildfires, than by major hurricanes or earthquakes; she said reinsurers’ portfolios are less affected by this loss pattern.</li>
+<li>Tighter terms and higher attachment points shifted more day-to-day volatility to primary insurers. Rates are expected to soften further for many classes and regions, but remain above 2018 levels, while underwriters are maintaining firm boundaries around strategy and attachment points.</li>
+<li>Mowery said cedents are using current conditions to plan for long-term resilience, and reinsurers are recognising portfolio remediation and concentration management since 2022, with differentiated structures such as aggregate cover available to help manage earnings volatility.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/applied-systems-to-be-acquired-by-gtcr-as-hellman-friedman-retains-minority-stake/">Applied Systems to be acquired by GTCR as Hellman &amp; Friedman retains minority stake - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 16.28</div><ul><li>GTCR has agreed to acquire a controlling interest in Applied Systems from Hellman &amp; Friedman (H&amp;F), which will retain a minority stake. Applied’s leadership is expected to remain unchanged, with Graham Blackwell continuing as chief executive.</li>
+<li>Applied supplies software and connectivity technology for insurance agencies, brokers and carriers. Its Applied Epic and EZLynx platforms are widely used by brokerage and agency businesses in the US and Canada.</li>
+<li>Applied says its revenues have increased four-fold since 2014, during H&amp;F’s ownership. It has broadened its technology portfolio and AI capabilities through acquisitions including Planck, Cytora and Tailwind.</li>
+<li>Applied plans to invest further in AI-enabled solutions, expand connections between brokers, agencies and carriers, and pursue acquisitions and internal growth. Planned AI applications include automating data input, reviewing policy documentation and reconciling financial statements; the company says it intends to maintain its existing customer service and software offering.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/property-claims-rise-across-us-and-canada-as-verisk-reports-continued-pressure-on-rebuilding-costs/">Property claims rise across US and Canada as Verisk reports continued pressure on rebuilding costs - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 15.25</div><ul><li>Verisk’s July–September 2026 report recorded about 1.24 million US property claim assignments, up 9.59% year on year but 9.51% below the five-year average. Canadian assignments rose 37% year on year and were 26% above their five-year average.</li>
+<li>US catastrophe-related assignments increased 27.7% year on year, with severe convective storms identified as a key factor; hurricane-related claims fell 69.1%. Water damage was the largest category in the US, at 27.5% of assignments, while water-related incidents accounted for 62% of Canadian claims.</li>
+<li>Provisional average replacement cost values fell year on year in both countries: to USD 16,540 in the US and CAD 15,017 in Canada. Verisk expects both averages to rise as outstanding claims develop.</li>
+<li>Combined labour and material costs rose 4% annually in the US and 3.7% in Canada to September 2026, but Q3 increases were 0.64% and 0.92% respectively. Labour costs rose faster than material costs in both countries.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/gtcr-to-acquire-majority-stake-in-applied-systems/">GTCR to acquire majority stake in Applied Systems - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 14.90</div><ul><li>GTCR has agreed to acquire a majority stake in insurance software provider Applied Systems from Hellman &amp; Friedman; financial terms were not disclosed. Hellman &amp; Friedman and several existing investors will retain minority stakes.</li>
+<li>Applied CEO Graham Blackwell and the existing management team will remain in place. The transaction is expected to close in the first quarter of 2027.</li>
+<li>Applied provides agency management software and technology for data exchange between brokers and insurers. It has more than 3,000 employees across seven countries and says its revenue has quadrupled since 2014.</li>
+<li>GTCR plans to accelerate investment in AI and expand Applied through acquisitions and organic growth, including tools to automate data entry, policy checking and financial statement reconciliation.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/30th-anniversary-of-george-town-re-catastrophe-bond-closing-232bn-of-deals-in-thirty-years/">30th anniversary of George Town Re catastrophe bond closing - $232bn of deals in thirty years - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 14.54</div><ul><li>George Town Re Ltd., which settled on 23 December 1996, was the first transaction listed in the Artemis Deal Directory and is regarded by many as one of the first true, widely syndicated catastrophe bonds. It had quota-share coverage and structural features unlike typical later cat bonds.</li>
+<li>The deal paid its sponsor, St Paul Re, less than $1 million after protection was triggered by Hurricane Floyd, European windstorms Anatol, Lothar and Martin, the 2000 UK floods and the 2001 World Trade Centre attack.</li>
+<li>The Deal Directory records 1,342 catastrophe bonds and similarly structured ILS transactions over 30 years. Around 1,259 entries account for more than $232 billion of cumulative issuance, excluding mortgage ILS and some other reinsurance securitisations.</li>
+<li>The comparable figures five years earlier were 760 deals and $135 billion. Nearly 500 transactions added $97 billion of cumulative issuance in the intervening five years, indicating increased activity and faster issuance.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/gtcr-nears-deal-to-acquire-applied-systems-sources-say/">GTCR nears deal to acquire Applied Systems, sources say - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 14.27</div><ul><li>GTCR is nearing a deal to acquire privately held insurance-software provider Applied Systems from Hellman &amp; Friedman, according to people familiar with the matter; an announcement could come as early as Wednesday.</li>
+<li>Applied Systems CEO Graham Blackwell did not comment on a possible deal, saying the company expected its investors to remain partners for a long time. GTCR and Hellman &amp; Friedman declined to comment.</li>
+<li>Applied Systems’ software helps insurance agencies and brokerages manage customer relationships, policy administration and other workflows. Its customers include HUB International, Insurance Office of America and the Baldwin Group.</li>
+<li>Reuters previously reported that Hellman &amp; Friedman was exploring a sale that could value Applied Systems at up to $10 billion; the company generates more than $550 million in annual EBITDA.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/23/897003.htm">People Moves: Acrisure Re Int&#x27;l Names Ross as MD; Starr Taps AIG&#x27;s Freitag to Lead Casualty, Germany; Mapfre Announces Key Leadership Appointments, New Structure</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 12.95</div><ul><li>Acrisure Re appointed Andrew Ross managing director of Acrisure Re International from 1 January 2027. He will retain his group chief commercial officer role and succeed Joel Hodges, who is leaving for a new leadership opportunity.</li>
+<li>Starr appointed Manfred Freitag head of Casualty, Germany and CUO for DACH. Based in Frankfurt, he will lead the development of the German casualty business and oversee regional underwriting strategy; he joins from AIG, where he held underwriting roles for almost 20 years.</li>
+<li>Mapfre announced leadership changes and a new corporate structure due to take effect after its March 2027 general shareholders’ meeting. Group CFO José Luis Jiménez Guajardo-Fajardo will also become first vice chairman, while José Manuel Inchausti will retire as an executive director but remain in non-executive roles.</li>
+<li>Mapfre CEO of Mapfre Iberia Elena Sanz is set to become third vice chair and oversee Business and Transformation; Raúl Costilla Prieto will replace her as Iberia CEO, and Mapfre Vida CEO José Manuel Corral Vázquez will join the Executive Committee.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/assured-guaranty-gets-330m-reinsurance-from-debut-munitor-re-financial-guarantee-ils/">Assured Guaranty gets $330m reinsurance from debut Munitor Re financial guarantee ILS - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 12.93</div><ul><li>Assured Guaranty issued $330 million of Munitor Re Ltd. Series 2026-1 Class A notes, using the proceeds to collateralise multi-year excess-of-loss financial guarantee reinsurance.</li>
+<li>The indemnity-triggered cover runs for 12 years, from 2027 through 2038, covering a specified public finance portfolio including infrastructure. It attaches at $700 million of aggregate losses and covers a $1.4 billion layer up to $2.1 billion.</li>
+<li>KBRA rated the notes AA. They are reported to pay investors a 3.5% spread over the yield of the collateral investments.</li>
+<li>The article describes Assured Guaranty as the second firm known to use a 144A catastrophe bond structure to transfer financial guarantee insurance risks to capital markets investors; Build America Mutual Assurance Company is identified as the other.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/gallagher-sues-two-aviation-brokers-over-move-to-sterlingrisk/">Gallagher sues two aviation brokers over move to SterlingRisk - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 12.88</div><ul><li>Arthur J. Gallagher &amp; Co. has filed two federal lawsuits against former aviation brokers John L. Wright and James “Randy” Hardy, alleging misuse of trade secrets and breaches of their employment contracts after they moved to SterlingRisk.</li>
+<li>Gallagher alleges Hardy accessed aviation-policy spreadsheets before resigning, and that at least seven accounts listed later named SterlingRisk as their broker. The complaints say both men resigned on 11 December without the 21 days’ written notice required by their contracts.</li>
+<li>Gallagher says it received 11 client letters naming SterlingRisk as broker by 17 December. It says Wright produced all 44 policies involved, representing nearly 45% of commissions on a book generating more than $1 million in annual revenue.</li>
+<li>SterlingRisk announced it had hired Wright and Hardy to lead its expansion into agricultural aviation insurance. Gallagher is seeking temporary restraining orders, injunctions and unspecified damages.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/insurers-welcome-passage-of-weather-forecasting-bill/">Insurers welcome passage of weather forecasting bill - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 12.83</div><ul><li>The US House passed the bipartisan Weather Research and Forecasting Innovation Reauthorization Act of 2026 on Monday, after Senate approval in November; it now goes to President Donald Trump for signature.</li>
+<li>The bill would modernise NOAA’s radar network, address coverage gaps and improve severe-weather forecasts and emergency warnings, including measures prompted by shortcomings exposed by the July 2025 Texas Hill Country floods.</li>
+<li>Provisions include broader weather-radio coverage where mobile service is limited, more location-specific alerts for schools and camps, and support for emergency-warning standards in flash-flood zones. It also covers aviation, coastal fog and long-range forecasting.</li>
+<li>The legislation would authorise $205 million over five years for artificial intelligence in weather forecasting. The American Property Casualty Insurance Association welcomed the bill, saying improved modelling, data collection and forecasting could help businesses and insurers anticipate risks and reduce losses.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/washington-paper-mill-faces-more-than-83k-in-safety-fines/">Washington paper mill faces more than $83K in safety fines - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 12.50</div><ul><li>A Washington paper mill faces $83,473 in fines after a state inspection found workplace safety violations during an initiative targeting chemical storage tanks at paper mills.</li>
+<li>At Port Townsend Paper, inspectors found missed external, ultrasonic-thickness and internal inspections of corrosive chemical tanks, inadequate inspection and repair records, and failures in emergency-response planning and training.</li>
+<li>The investigation also found that a worker who suffered burns from hot black liquor was not ensured to follow procedures for releasing pressure and cooling equipment or to use required personal protective equipment.</li>
+<li>The company was cited for 13 serious and two general violations and has 15 business days to appeal. The statewide initiative is expected to continue through February 2027.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/at-525m-farmers-largest-cat-bond-yet-supports-financial-resilience-of-the-exchanges-cfo/">At $525m, Farmers largest cat bond yet supports &quot;financial resilience&quot; of the Exchanges: CFO - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 12.36</div><ul><li>Farmers Insurance Group has completed its third and largest catastrophe bond sponsorship, securing $525 million of reinsurance protection through Topanga Re (Series 2026-1).</li>
+<li>The four-year cover runs to the end of 2030 and protects against US named storms, earthquakes, severe weather and fire events, on a per-occurrence indemnity basis.</li>
+<li>The notes priced at a 3.25% risk interest spread, with an initial base expected loss of 0.86%.</li>
+<li>Including the 2025 Topanga Re issuance, which remains in force, Farmers has $925 million of reinsurance capacity secured from catastrophe bond investors.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/23/896953.htm">Australia Says Criminal Groups, Not State Actors, Are Behind Wave of Cyberattacks</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 12.25</div><ul><li>Australian cybersecurity officials said the recent breaches affecting dozens of businesses and institutions were carried out by offshore criminal syndicates, not state actors; they described the attacks as opportunistic and financially motivated.</li>
+<li>The incidents targeted organisations including Woolworths, Australia’s national postal service, New South Wales’ legal aid service, Monash IVF and Bunnings. Officials said the scale was unprecedented, but did not know how many attacks involved AI.</li>
+<li>Woolworths was attacked on 4 and 8 December, exposing records for about 14 million Australian customers, including names, addresses, contact details and dates of birth. The company said payment information was not stolen.</li>
+<li>Woolworths suspended online shopping and grocery deliveries, and taking parts of its operations offline led to days of empty shelves in some stores. Supplies were returning to normal on Monday, but the date for full restoration of online services was not known.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/have-yourself-a-merry-little-insurance-claim/">Have yourself a merry little insurance claim - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 12.08</div><ul><li>Insurance.com assessed whether damage in Christmas films would be covered in real life, highlighting complications from negligence, intentional acts and policy exclusions.</li>
+<li>In “National Lampoon’s Christmas Vacation”, explosion damage is generally covered by standard homeowners policies, but negligence could complicate the claim; the Christmas tree’s incineration is described as covered, while ice damaging a neighbour’s window could involve liability insurance.</li>
+<li>In “Home Alone”, flooding caused by the Wet Bandits would generally be covered as vandalism, while injuries from Kevin’s booby traps could expose his parents to lawsuits and may not be covered.</li>
+<li>In “Die Hard”, intentional damage is generally excluded, although the limousine company’s insurance might respond to an employee’s damage to its vehicle. “Gremlins” raises the issue of exotic animal exclusions.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/delawares-chancery-court-to-allow-discovery-of-litigation-funding-deals/">Delaware’s Chancery Court to allow discovery of litigation funding deals - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 11.43</div><ul><li>Delaware’s Chancery Court will allow parties to seek discovery of whether litigation-funding agreements exist and whether funders can control any aspect of litigation.</li>
+<li>The agreements themselves cannot be discovered, but a judge may inspect relevant portions concerning contractual control rights, such as settlement approval; agreements are not admissible at trial.</li>
+<li>The rules take effect on 15 February as part of the court’s rules-modernisation project.</li>
+<li>The article says insurance industry groups have blamed third-party litigation funding for rising liability claims costs and have pressed for disclosure rules.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/arch-hires-former-sompo-exec-for-surety-role/">Arch hires former Sompo exec for surety role - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 9.80</div><ul><li>Arch Insurance North America appointed D. Matthew Olsen executive vice-president and head of surety, effective 4 January 2027.</li>
+<li>Olsen will oversee commercial, contract and transactional surety, and will be based in Scottsdale, Arizona, reporting to division president Rich Stock.</li>
+<li>Olsen was most recently global surety chief underwriting officer at Sompo; previously, he led surety at Sirius America Insurance.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/berkley-names-president-of-program-business/">Berkley names president of program business - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 9.78</div><ul><li>W.R. Berkley appointed Stacy M. Paquet president of Berkley Program Specialists, including Berkley Re Turnkey Solutions; the appointment is effective immediately.</li>
+<li>Paquet succeeds Gregory A. Douglas, who will retire after a management transition.</li>
+<li>Before joining Berkley, Paquet led Arrowhead Professional, a professional liability practice group within Brown &amp; Brown’s programme business, and was CEO of Nexus Underwriting, overseeing Nexus Specialty and Nexus Reinsurance Programs.</li>
+<li>Berkley Program Specialists provides admitted and nonadmitted insurance capacity to commercial property and casualty programme administrators nationwide.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/pelagos-insurance-capital-secures-100m-herbie-re-2027-1-catastrophe-bond/">Pelagos Insurance Capital secures $100m Herbie Re 2027-1 catastrophe bond - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 9.53</div><ul><li>Pelagos Insurance Capital priced a $100 million Herbie Re Ltd. Series 2027-1 catastrophe bond at a 21% risk interest spread, the upper end of the 18%–21% guidance.</li>
+<li>The single tranche will provide five years of annual aggregate retrocessional reinsurance protection, through the end of 2031, with two industry-loss-triggered sections.</li>
+<li>Coverage applies to US named storms and North American earthquakes, excluding Hawaii; the second section covers North American earthquakes only.</li>
+<li>The notes have a combined initial attachment probability of 21.6% and a combined initial base expected loss of 12.45%.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/hong-kong-to-launch-gold-precious-metals-insurance-pool/">Hong Kong to launch gold, precious metals insurance pool - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 9.52</div><ul><li>A Hong Kong gold and specie co-insurance pool is due to launch in January 2027, with coverage of up to HK$7.8 billion (US$1 billion) per risk location.</li>
+<li>Seven insurers have signed the pool’s framework agreement. Bank of China Group Insurance Company Ltd. and Axa XL Ltd. are co-lead underwriters.</li>
+<li>The pool will cover storage of gold and other precious metals, transport of cash and valuables, and large-scale jewellery manufacturing and wholesaling in Hong Kong.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/sanlam-clears-final-hurdles-to-santam-buyout/">Sanlam clears final hurdles to Santam buyout - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 8.98</div><ul><li>Sanlam Ltd. has met all conditions and regulatory requirements to acquire the remaining shares in South African insurer Santam Ltd.</li>
+<li>The buyout is valued at 472 million South African rand ($26 million).</li>
+<li>Sanlam expects full ownership to streamline coordination between the companies and boost property and casualty insurance sales.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/costlier-disasters-to-boost-parametric-demand-morningstar-dbrs/">Costlier disasters to boost parametric demand: Morningstar DBRS - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 8.97</div><ul><li>Morningstar DBRS expects the parametric insurance market to grow further as increasingly costly natural catastrophes place greater financial strain on businesses.</li>
+<li>The agency said advances in artificial intelligence, data analytics and trigger design have helped the market gain significant momentum in recent years.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/lancashire-debuts-250m-cat-bond/">Lancashire debuts $250M cat bond - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 8.77</div><ul><li>Lancashire Insurance Company Ltd. has secured $250 million of retrocession protection through its first catastrophe bond, according to The Royal Gazette.</li>
+<li>The five-year bond covers North American named storms and earthquakes, Japanese typhoons and earthquakes, and European windstorms.</li>
+<li>Coverage uses a country- and state-weighted industry loss trigger.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/stacy-m-paquet/">Stacy M. Paquet - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.95</div><ul><li>W.R. Berkley named Stacy M. Paquet president of Berkley Program Specialists, including Berkley Re Turnkey Solutions.</li>
+<li>Paquet succeeds Gregory A. Douglas, who will retire following a management transition.</li>
+<li>Paquet was named head of Arrowhead Professional, a professional liability practice group within Brown &amp; Brown’s programme business, in March.</li>
+<li>The excerpt provides no further detail.</li></ul></article>
+<article class="story"><h3><a href="https://insurtechnews.com/agenda/itc-london-2027">InsurTechNews | ITC London 2027</a></h3><div class="meta">Source: insurtechnews.com · Score: 6.72</div><ul><li>ITC London 2027 is scheduled for 25–26 January at The Brewery in London.</li>
+<li>The event is described as a curated, invite-only insurtech conference focused on peer dialogue and networking.</li>
+<li>Listed discussion topics include AI implementation and governance, market softening and delegated authority, claims and fraud, legacy systems and data modernisation, expansion beyond property and casualty, and regulatory compliance.</li>
+<li>The excerpt provides event details but no further information about speakers, attendees or outcomes.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/23/896948.htm">Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 6.50</div><ul><li>Two LNG tankers were attacked near the Strait of Hormuz on Tuesday. One was struck near Khor Fakkan, where a fire was extinguished; Al Shamal was damaged by an unidentified object, with no crew injuries reported.</li>
+<li>European benchmark gas futures rose by as much as 2.6% to €71.94 per megawatt-hour on Wednesday, then traded at €71.44 as of 10:26 a.m. in Singapore.</li>
+<li>European gas inventories were less than 56% full, compared with a five-year average of 74%, and were at their lowest level on record for this point in the year.</li>
+<li>Qatar extended its force majeure to Italy’s Edison SpA until early May. European gas prices had fallen nearly 20% in December but remained double the levels seen last winter.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/insurers-double-interest-in-structured-reinsurance-as-capital-management-tool-aon-poll-finds/">Insurers double interest in structured reinsurance as capital management tool, Aon poll finds - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 6.37</div><ul><li>Aon’s 2026 P&amp;C Capital Poll found that 44% of respondents plan to use structured reinsurance in 2027, up from 22% in 2024; it was the most frequently cited capital source. Structured quota shares, aggregate stop loss and other structured covers were cited by 33%, and adverse development covers or loss portfolio transfers by 11%.</li>
+<li>Use of other capital sources also rose between polls: catastrophe bonds and insurance-linked securities were cited by 15% (up from 10%), sidecars and institutional capital by 10% (up from 5%), and debt, surplus notes and hybrids by 26% (up from 22%).</li>
+<li>In the 2026 poll, 82% described their capital as adequate or in excess of their risk profile, while 18% said they were capital constrained. Aon cautioned that the 2024 comparison is directional because the question was framed differently.</li>
+<li>Among respondents with excess capital, 73% cited organic growth as a priority, 49% were considering mergers and acquisitions or portfolio acquisitions, 36% planned investment in data, analytics and technology, and 21% intended to increase dividends or share repurchases.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancetimes.co.uk/news/acrisure-re-international-promotes-for-new-managing-director/1460663.article">Acrisure Re International promotes for new managing director</a></h3><div class="meta">Source: www.insurancetimes.co.uk · Score: 6.02</div><ul><li>Acrisure Re has appointed Andrew Ross managing director of Acrisure Re International, effective 1 January 2027. He succeeds Joel Hodges, who is leaving to pursue a new leadership opportunity.</li>
+<li>Ross will retain his role as chief commercial officer of Acrisure Re Group and continue reporting to the group’s global chief executive, Simon Hedley.</li>
+<li>Ross joined Acrisure Re in 2014, held several senior casualty reinsurance broking roles, became global markets vice president in 2020 and head of global markets in 2022, and took up his current role in January 2026.</li>
+<li>Hedley said Ross’s market relationships and business knowledge would support continuity for clients and trading partners and strengthen international connectivity.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/farmers-insurance-secures-525m-multi-year-reinsurance-with-largest-cat-bond/">Farmers Insurance secures $525m multi-year reinsurance with largest cat bond - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 5.82</div><ul><li>Farmers Insurance Group completed a $525 million catastrophe bond through Topanga Re, its largest issuance to date.</li>
+<li>The Series 2026-1 Class A Notes provide four years of per-occurrence, indemnity-based reinsurance protection against certain US losses from named storms, earthquakes, severe weather and fire events.</li>
+<li>This is Farmers’ third Topanga Re catastrophe bond, following $160 million in 2021 and $400 million in 2025.</li>
+<li>Howden Capital Markets &amp; Advisory and Swiss Re Capital Markets acted as joint structuring agents and joint bookrunners.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/andrew-ross-named-as-md-of-acrisure-re-international/">Andrew Ross named as MD of Acrisure Re International - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 5.77</div><ul><li>Acrisure Re has appointed Andrew Ross Managing Director of Acrisure Re International, effective 1 January 2027. He succeeds Joel Hodges, who is leaving the business.</li>
+<li>Ross will retain his role as Acrisure Re’s Chief Commercial Officer alongside his new responsibilities and will report to Global CEO Simon Hedley.</li>
+<li>Ross joined Acrisure Re in 2014 and has held roles in casualty reinsurance broking and global markets. He became Acrisure Re’s Executive Vice President and Chief Commercial Officer in January 2026.</li>
+<li>Hedley said Ross’s London relationships and broader global responsibilities would support continuity for clients and trading partners and strengthen connections across international operations.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancetimes.co.uk/news/rising-shoplifting-exposes-gaps-in-insurers-location-risk-assessments/1460651.article">Rising shoplifting exposes gaps in insurers’ location risk assessments</a></h3><div class="meta">Source: www.insurancetimes.co.uk · Score: 5.73</div><ul><li>Seenity warned insurers against relying solely on static postcode assessments or single crime scores when underwriting commercial property, retail and hospitality businesses.</li>
+<li>Comparing recorded crime across 2,085 retail areas for July 2016–June 2019 and July 2023–June 2026, Seenity found shoplifting increased in 935 areas while burglary decreased in 1,507.</li>
+<li>Across 850 London retail centres with comparable data, the median centre recorded a 50% rise in shoplifting.</li>
+<li>Neighbourhood fire incidents increased in 35% of 5,550 comparable English retail areas; the figures did not specifically measure fires at commercial premises.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancetimes.co.uk/news/admiral-launches-uk-embedded-insurance-offering-with-tesla/1460661.article">Admiral launches UK embedded insurance offering with Tesla</a></h3><div class="meta">Source: www.insurancetimes.co.uk · Score: 5.12</div><ul><li>Admiral has launched an embedded motor insurance proposition with Tesla, enabling UK customers to obtain quotes and buy cover through the Tesla app after ordering a new vehicle.</li>
+<li>The proposition matches vehicle details to the customer’s purchase, so customers do not need to enter them separately through price comparison websites or other insurance channels.</li>
+<li>The offering was developed by Admiral Pioneer and builds on an existing relationship that began as a referral initiative within Admiral’s UK motor business.</li>
+<li>Admiral says the partnership expands Admiral Pioneer’s embedded insurance portfolio and supports its ambition to develop new distribution models in mobility.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/howden-marine-germany-announces-planned-ceo-and-leadership-transition/">Howden Marine Germany announces planned CEO and leadership transition - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 4.16</div><ul><li>Jan Riedesel is due to succeed Stefan Gläbe as CEO and Head of Marine at Howden Marine Germany GmbH from 1 January 2027, leading alongside the other Managing Directors.</li>
+<li>Gläbe will become Chairman of the newly established Advisory Board and remain commercially active and closely involved with the business.</li>
+<li>Howden executives said Gläbe’s continued involvement would preserve his contribution and experience, and described the German marine business as an important part of Howden’s global marine business.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/arch-insurance-north-america-appoints-matt-olsen-as-head-of-surety/">Arch Insurance North America appoints Matt Olsen as Head of Surety - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 3.97</div><ul><li>Arch Insurance North America has appointed D. Matthew (Matt) Olsen Executive Vice President and Head of Surety, effective 4 January 2027.</li>
+<li>Olsen will oversee Commercial, Contract and Transactional Surety operations and will report to Rich Stock, Division President, Casualty and Surety. He will be based in Scottsdale, Arizona.</li>
+<li>Olsen has more than 25 years’ industry experience. He joins from Sompo, where he was Global Surety Chief Underwriting Officer, and previously led the Surety operation at Sirius America Insurance Company.</li>
+<li>He has also held underwriting and leadership roles at Tokio Marine HCC, Chubb and Travelers.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/sixth-street-managed-investment-vehicles-complete-acquisition-of-majority-stake-in-monument-re/">Sixth Street-managed investment vehicles complete acquisition of majority stake in Monument Re - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 3.73</div><ul><li>Investment vehicles managed or advised by Sixth Street completed the previously announced acquisition of a majority stake in Monument Re, following receipt of all required regulatory approvals.</li>
+<li>The transaction was completed within six months of being signed and announced, and forms part of Sixth Street’s long-term strategic growth plan.</li>
+<li>Hannover Re will remain a key Monument Re shareholder and is reportedly committed to the business’s strategy.</li>
+<li>Monument Re focuses on acquiring and managing in-force life insurance portfolios across Europe.</li></ul></article>
+    </div>
+
+    <footer>Generated 2026-12-24T08:15:48Z. Daily digest of public sources; links included for attribution.</footer>
+  </div>
+</body>
+</html>
