@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lloyd&#x27;s Market Digest · 2026-12-25</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon-16x16.png" />
+  <link rel="shortcut icon" href="../assets/favicon.ico" />
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="437496fb-55fb-49de-a10e-e6f4d61e9a73"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,600;6..72,700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f3f5f8;
+      --surface: #ffffff;
+      --surface-alt: #eef2f7;
+      --ink: #0d1b2a;
+      --ink-soft: #334a62;
+      --line: #d4dde8;
+      --brand: #0f4c81;
+      --brand-strong: #0a3559;
+      --accent: #be8f33;
+      --accent-soft: #f7ecd5;
+      --shadow: 0 18px 45px rgba(13, 27, 42, 0.1);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      font-family: "Manrope", "Avenir Next", "Segoe UI", sans-serif;
+      line-height: 1.6;
+      background:
+        radial-gradient(circle at 0% 0%, rgba(190, 143, 51, 0.18), transparent 36%),
+        radial-gradient(circle at 100% 10%, rgba(15, 76, 129, 0.16), transparent 34%),
+        linear-gradient(180deg, #f7f8fa 0%, #eef2f7 100%);
+    }
+    .page {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 30px 16px 52px;
+    }
+    header {
+      background: linear-gradient(120deg, rgba(10, 53, 89, 0.96), rgba(15, 76, 129, 0.92));
+      color: #f8fbff;
+      padding: 24px 20px;
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      position: relative;
+      overflow: hidden;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      inset: auto -80px -90px auto;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(190, 143, 51, 0.34), transparent 70%);
+      pointer-events: none;
+    }
+    header img {
+      width: 72px;
+      height: 72px;
+      object-fit: contain;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.92);
+      padding: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.65);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+      position: relative;
+      z-index: 1;
+    }
+    header .title-block {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      position: relative;
+      z-index: 1;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.45rem, 2.9vw, 2.2rem);
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+      font-family: "Newsreader", Georgia, serif;
+    }
+    header .meta {
+      color: rgba(236, 243, 250, 0.95);
+      font-size: 14px;
+    }
+    .digest-nav {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .nav-btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13px;
+      color: #ffffff;
+      background: linear-gradient(120deg, var(--brand), var(--brand-strong));
+      border: 1px solid rgba(7, 38, 65, 0.45);
+      padding: 9px 13px;
+      border-radius: 10px;
+      box-shadow: 0 10px 20px rgba(10, 53, 89, 0.18);
+      transition: transform 120ms ease, box-shadow 120ms ease;
+    }
+    .nav-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 13px 26px rgba(10, 53, 89, 0.24);
+    }
+    .nav-btn.nav-home {
+      background: linear-gradient(120deg, #113a5d, #0d2f4b);
+    }
+    .nav-btn.nav-latest {
+      background: linear-gradient(120deg, #7c5c1d, #a97a22);
+      border-color: rgba(124, 92, 29, 0.5);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: minmax(280px, 1.12fr) minmax(0, 0.88fr);
+      gap: 18px;
+      margin-top: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border-radius: 16px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      box-shadow: 0 8px 30px rgba(13, 27, 42, 0.06);
+    }
+    .card h2 {
+      margin-top: 0;
+      font-size: 1.15rem;
+      color: var(--brand-strong);
+      letter-spacing: 0.2px;
+      font-family: "Newsreader", Georgia, serif;
+    }
+    .summary {
+      font-size: 15px;
+      color: var(--ink);
+    }
+    .visual-expand {
+      margin-top: 12px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--surface-alt);
+      overflow: hidden;
+    }
+    .visual-expand summary {
+      cursor: pointer;
+      list-style: none;
+      font-weight: 700;
+      color: var(--brand-strong);
+      font-size: 13px;
+      padding: 10px 12px;
+      border-bottom: 1px solid transparent;
+    }
+    .visual-expand[open] summary {
+      border-bottom-color: var(--line);
+      background: rgba(15, 76, 129, 0.06);
+    }
+    .visual-expand .visual-body {
+      padding: 10px;
+    }
+    .visual-expand img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      display: block;
+    }
+    .visual-expand p {
+      margin: 8px 0 0;
+      font-size: 12px;
+      color: var(--ink-soft);
+    }
+    .themes ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      color: var(--ink-soft);
+    }
+    .themes li {
+      background: var(--surface-alt);
+      border: 1px solid var(--line);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--brand-strong);
+    }
+    .section-title {
+      margin: 26px 0 12px;
+      font-size: 20px;
+      color: var(--ink);
+      font-family: "Newsreader", Georgia, serif;
+    }
+    .story-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+    }
+    .story {
+      background: var(--surface);
+      border-radius: 14px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      box-shadow: 0 5px 14px rgba(13, 27, 42, 0.04);
+    }
+    .story h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+    }
+    .story a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .story a:hover {
+      text-decoration: underline;
+    }
+    .story .meta {
+      font-size: 12px;
+      color: var(--ink-soft);
+      margin-bottom: 8px;
+    }
+    .story .why {
+      font-size: 13px;
+      color: var(--brand);
+      margin-bottom: 8px;
+    }
+    .story ul {
+      padding-left: 18px;
+      margin: 0;
+      color: var(--ink-soft);
+      font-size: 13px;
+    }
+    footer {
+      margin-top: 32px;
+      font-size: 12px;
+      color: var(--ink-soft);
+      text-align: center;
+    }
+    @media (max-width: 860px) {
+      .grid { grid-template-columns: 1fr; }
+      .page { padding: 20px 12px 42px; }
+      header { padding: 20px 16px; }
+    }
+    @media print {
+      body {
+        background: white;
+        color: var(--ink);
+      }
+      header {
+        background: white !important;
+        color: var(--ink) !important;
+        box-shadow: none;
+        border-bottom: 2px solid var(--ink);
+      }
+      .card,
+      .story {
+        box-shadow: none !important;
+        border: 1px solid #ccc !important;
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <img src="London_Lloyds_Market_News_Digest.png" alt="Lloyd's Market Digest logo" />
+      <div class="title-block">
+        <h1>Lloyd's Market Executive Digest</h1>
+        <div class="meta">2026-12-25 · Executive Briefing</div>
+      </div>
+    </header>
+
+    <nav class="digest-nav">
+      <a class="nav-btn nav-home" href="../index.html">Go Back to Home</a>
+      <a class="nav-btn nav-latest" href="digest_2026-12-25.html">Go to the Latest Digest</a>
+    </nav>
+
+    <div class="grid">
+      <section class="card">
+        <h2>Executive summary</h2>
+        <div class="summary">24 highlights selected for 2026-12-25. Sources include: www.artemis.bm, www.businessinsurance.com, www.insurancetimes.co.uk, www.reinsurancene.ws.</div>
+        <details class="visual-expand">
+          <summary>View LinkedIn Visual Summary</summary>
+          <div class="visual-body">
+            <img src="{{ linkedin_image_src }}" alt="{{ linkedin_image_alt }}" />
+            <p>Generated from the same day's LinkedIn digest text.</p>
+          </div>
+        </details>
+      </section>
+      <section class="card themes">
+        <h2>Key themes</h2>
+        <ul>
+          <li>Lloyds</li>
+<li>Commercial Insurance</li>
+<li>Global Market</li>
+<li>Market News</li>
+<li>Risk</li>
+<li>Catastrophe</li>
+        </ul>
+      </section>
+    </div>
+
+    <h2 class="section-title">Highlights</h2>
+    <div class="story-grid">
+      <article class="story"><h3><a href="https://www.artemis.bm/news/northern-re-to-enter-2027-with-1-2bn-of-in-force-premium-targets-wider-capital-base-anthony-mckelvy/">Northern Re to enter 2027 with $1.2bn of in-force premium, targets wider capital base: Anthony McKelvy - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 19.32</div><ul><li>Northern Re expects to enter 2027 with roughly $1.2 billion of in-force premium, after exceeding $1 billion in September.</li>
+<li>The company says it has expanded from individual programme treaties into whole-account transactions, larger structured deals and retrocession opportunities; since launching in 2023, it has written more than 100 bespoke reinsurance contracts.</li>
+<li>Northern Re describes property catastrophe pricing as having given back much of the hard market, while casualty remains more disciplined and continues to absorb prior-year development.</li>
+<li>The firm sees its best opportunities in structured quota shares on specialty casualty programmes, using terms and conditions to align interests.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/2026-the-year-in-five-charts/">2026: The year in five charts - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 17.63</div><ul><li>AI concerns, falling premiums and slower organic growth triggered a February sell-off in major brokerage shares. Recovery was uneven: Marsh and Arthur J. Gallagher outperformed the S&amp;P 500, while Aon and Brown &amp; Brown remained below their year-opening levels as of 22 December.</li>
+<li>Commercial property premiums fell by an average of 6.2% in the third quarter of 2026. By contrast, commercial auto premiums rose 6.7%, their 61st consecutive quarterly increase, while general liability and umbrella premiums also increased.</li>
+<li>Organic revenue growth at major brokers generally moderated to the mid-single digits by the third quarter, from high-single-digit or double-digit rates at several firms during parts of 2024. Executives put greater emphasis on new business, producer recruitment and productivity.</li>
+<li>Preliminary estimates put global insured natural catastrophe losses at $90 billion in 2026, below $100 billion for the first time in seven years. A quiet Atlantic hurricane season limited losses, while severe thunderstorms caused at least $53 billion in insured losses worldwide.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/the-mad-hot-summer-of-1996-and-the-closing-of-george-town-re/">The Mad Hot Summer of 1996 and the Closing of George Town Re - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 15.14</div><ul><li>Michael Millette reflects on the 30th anniversary of George Town Re Ltd.’s catastrophe bond closing on 23 December 1996, describing it as a formative milestone for the catastrophe bond and insurance-linked securities (ILS) markets.</li>
+<li>George Town Re closed with just under $70 million of Rule 144A securities, after the team worked through tax and ERISA complexities and sought state regulatory rulings on the bonds’ status.</li>
+<li>The article says the market went on to complete a steady stream of deals from 1997, reaching $1–2 billion a year by the early 2000s; it also projects more than $25 billion of catastrophe bond deals in 2026.</li>
+<li>Millette says ILS helped bring insurance and capital markets closer together, widened investor interest in diversification, and became an additional tool for protection buyers alongside reinsurance.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/insurer-defeats-suit-over-premium-pricing-algorithm/">Insurer defeats suit over premium pricing algorithm - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 14.35</div><ul><li>A federal appeals court upheld dismissal of a proposed class action against a workers compensation insurer over its alleged use of an undisclosed premium-pricing algorithm.</li>
+<li>The court said the Illinois employer had not plausibly alleged that the algorithm caused it to pay more than it would have under the insurer’s filed rating plan; its rating multipliers were within the plan’s stated range.</li>
+<li>The employer sought $78,855 in schedule-rating charges, bringing claims including breach of contract, fraud and violations of Illinois consumer protection law.</li>
+<li>The appeals court did not decide whether use of the algorithm breached the policy, and noted that the Illinois Department of Insurance has procedures for complaints and compensation.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/nephila-returns-with-250m-aggregate-retro-target-for-atela-re-2027-1-catastrophe-bond/">Nephila returns with $250m aggregate retro target for Atela Re 2027-1 catastrophe bond - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 14.13</div><ul><li>Nephila Capital is seeking at least $250 million of annual aggregate, industry-loss-based retrocessional reinsurance for Lloyd’s Syndicate 2357 through its second Atela Re catastrophe bond, Series 2027-1.</li>
+<li>Atela Re is offering three tranches covering US named storms and earthquakes, with PCS as the reporting agent. The protection is structured around annual aggregate and weighted industry-loss triggers, with a 250 million index-point franchise deductible for both perils.</li>
+<li>The proposed tranches are $100 million Class A, $100 million Class B and $50 million Class C. Classes A and B are structured to run until April 2030, with an initial risk period to August 2028 followed by two annual periods; Class C has a one-year term.</li>
+<li>The article reports initial base expected losses of 4.38% for Class A, 6.64% for Class B and 10.09% for Class C. Class A and B price guidance is 7%–8.25% and 11%–12.25%, respectively; Class C is offered at a discount, with guidance of 84.75%–83.5% of par.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/zurich-loses-do-coverage-dispute-over-employee-poaching-suit/">Zurich loses D&amp;O coverage dispute over employee poaching suit - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 14.02</div><ul><li>An Illinois court ruled that Zurich American Insurance must cover Sikich’s qualifying defence costs in a lawsuit alleging employee poaching, despite the policy’s antitrust exclusion.</li>
+<li>Hilco alleged that Sikich hired former employees to obtain trade secrets and induced two employees to breach non-competition and non-solicitation agreements. The suit settled in January 2026.</li>
+<li>The court found the antitrust exclusion did not unambiguously bar cover for tortious interference claims, while the infringement exclusion barred cover for trade secret misappropriation claims. Zurich did not establish that the cyber exclusion applied to the tortious interference claims.</li>
+<li>Zurich must indemnify Sikich for any covered part of the settlement. Sikich said it incurred about $2 million in defence costs and hundreds of thousands of dollars in settlement costs.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/hiscox-aims-to-upsize-ocelot-re-2027-1-cat-bond-to-as-much-as-450m/">Hiscox aims to upsize Ocelot Re 2027-1 cat bond to as much as $450m - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 12.45</div><ul><li>Hiscox has increased its target for the Ocelot Re Ltd. (Series 2027-1) catastrophe bond to as much as $450 million, from an initial target of $425 million or more, seeking multi-year retrocession protection against frequency and large single industry-loss events.</li>
+<li>The four-year coverage, running to the end of 2030, is for Hiscox’s Bermuda underwriting entity and Lloyd’s syndicates 33 and 6104. All four tranches use a weighted PCS industry-loss index trigger and cover different combinations of aggregate, per-occurrence and subsequent-event losses.</li>
+<li>The proposed tranches comprise $175 million of Class A aggregate cover, $100 million of Class B per-occurrence cover, $25 million of Class C third-and-subsequent-event cover, and $125 million to $150 million of Class D aggregate cover.</li>
+<li>Spread guidance has moved to or near the upper end of initial ranges: 5.5% for Class A, 7.75% for Class B, and 5.75% for Class C; Class D is now offered at 5.5%.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/pc-insurers-see-strong-profitability-but-slowing-premium-growth-in-2026-swiss-re/">P&amp;C insurers see strong profitability but slowing premium growth in 2026: Swiss Re - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 12.38</div><ul><li>P&amp;C insurers remained highly profitable in 2026, supported by favourable catastrophe experience, investment income and reserve releases, while premium growth slowed sharply as competition intensified. The shift towards a softer market was led by commercial property, but pricing varied by line, account size and risk quality.</li>
+<li>The US industry recorded approximately $46.5 billion in underwriting gains through September. Favourable prior-year reserve development reached a record $21.2 billion, and the absence of major hurricane landfalls supported results; Swiss Re’s Thomas Holzheu cautioned that a benign catastrophe year does not mean catastrophe risk has fallen.</li>
+<li>Casualty claims severity remained elevated, particularly in US commercial auto, general liability and excess casualty. Holzheu said competitive pricing pressure can arise before the ultimate costs of long-tail liabilities are clear.</li>
+<li>Catastrophe bond issuance reached a record $25.9 billion by 17 December, while alternative capital expanded into other structures, including casualty sidecars and collateralised reinsurance. Holzheu said this capital diversifies risk-bearing capacity and improves capital efficiency, while intensifying competition with traditional re/insurers.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/goosehead-insurance-reports-17-revenue-growth-in-q326-as-written-premiums-rise-11/">Goosehead Insurance reports 17% revenue growth in Q3&#x27;26 as written premiums rise 11% - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 11.64</div><ul><li>Goosehead Insurance reported third-quarter 2026 revenue of USD 110.1 million, up 17% year on year; core revenue rose 13% to USD 94.7 million.</li>
+<li>Written premiums increased 11% to USD 1.31 billion and policies in force rose 14% to approximately 2.1 million. The company cited an 86% client retention rate, more policies entering renewal and growth in new policies placed as contributors to higher core revenue.</li>
+<li>Total operating expenses increased to USD 87.2 million from USD 71.5 million, with the company attributing the rise primarily to investment in corporate producers and technology functions. General and administrative expenses also increased, reflecting investment in technology and professional services.</li>
+<li>Net income fell to USD 12.4 million from USD 13.9 million, while earnings per share declined 15% to USD 0.29. Adjusted earnings per share rose 31% to USD 0.51; adjusted EBITDA increased 6% to USD 33 million, but its margin fell three percentage points to 30%.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/wtw-warns-tougher-airline-insurance-renewals-will-persist-into-2027/">WTW warns tougher airline insurance renewals will persist into 2027 - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 10.47</div><ul><li>WTW expects tougher airline insurance renewal conditions to continue into 2027, with rising claims costs, geopolitical uncertainty and greater underwriting discipline putting pressure on pricing and capacity.</li>
+<li>The 2026 renewal market became more differentiated: insurers sought higher rates and scrutinised exposures more closely, particularly for airlines needing higher liability limits, operating wide-bodied aircraft or exposed to conflict-affected areas. Negotiations grew more difficult as December progressed.</li>
+<li>Rising aircraft repair and equipment costs, composite materials and higher liability awards influenced underwriting. WTW also highlighted potential third-party liability and business interruption exposure in the US, and the substantial value of leased engines that may not be separately priced in hull cover.</li>
+<li>Some established insurers reduced their participation and one managing general agent withdrew after its capital providers did not renew their commitments. New managing general agents replaced some capacity; WTW advises airlines to assess providers’ financial sustainability, licensing and claims-paying capabilities.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/jan-1-renewals-run-late-as-property-cat-pricing-faces-declines-of-up-to-20-citizens/">Jan 1 renewals run late as property cat pricing faces declines of up to 20%: Citizens - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 10.04</div><ul><li>After meetings in London ahead of the 1 January renewal, Citizens reported a strong market consensus that property catastrophe pricing could fall by a further 20%; the renewal was also described as unusually late.</li>
+<li>Citizens said it had seen no sign that property rate declines were slowing. Retro markets were showing more restraint, while deductibles appeared to be holding, with some erosion in hours clauses and strikes, riots and civil commotion cover.</li>
+<li>Citizens said significant reinsurance buyers could benefit from current conditions and expected favourable economics for Florida- and coastal-focused homeowners’ insurers at the 1 June renewals, absent a tail event before then.</li>
+<li>For US casualty, pricing remained positive, but it was unclear whether it was ahead of loss-cost trend. Citizens noted that recent accident years were less favourable than first expected, while saying they should remain profitable even with modest adverse development.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/acrisure-re-names-international-managing-director/">Acrisure Re names international managing director - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 9.97</div><ul><li>Acrisure Re named Andrew Ross managing director of Acrisure Re International, effective 1 January 2027.</li>
+<li>Ross succeeds Joel Hodges, who is leaving the company for another leadership role.</li>
+<li>London-based Ross will retain his role as executive vice-president and chief commercial officer of Acrisure Re Group, reporting to global CEO Simon Hedley.</li>
+<li>Ross joined Acrisure Re in 2014 and has held global markets leadership roles at Acrisure since 2020.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/deal-directory/atela-re-ltd-series-2027-1/">Atela Re Ltd. (Series 2027-1)</a></h3><div class="meta">Source: www.artemis.bm · Score: 9.87</div><ul><li>Nephila Capital is sponsoring its second catastrophe bond under Atela Re Ltd., targeting at least $250 million across three tranches to provide retrocessional protection to Lloyd’s Syndicate 2357.</li>
+<li>The annual aggregate protection covers industry losses from US named storms and US earthquakes, with PCS reporting insured industry events; the stated franchise deductible is 250 million index points for each peril.</li>
+<li>Class A and B notes are planned to run to the end of April 2030, with an initial risk period to the end of August 2028 followed by two annual periods. Class C has a one-year term.</li>
+<li>The proposed tranches are $100 million Class A, $100 million Class B and $50 million Class C. Their stated initial base expected losses are 4.38%, 6.64% and 10.09%, respectively; price guidance is 7%–8.25% for A, 11%–12.25% for B and 84.75%–83.5% of par for C.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/qbe-hires-former-beazley-exec-for-regional-property-role/">QBE hires former Beazley exec for regional property role - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 9.58</div><ul><li>QBE North America hired Reid Jaffe as head of commercial property for the South; he is based in Atlanta.</li>
+<li>Jaffe previously led Beazley’s excess and surplus lines property focus group for the Southeast region. He joined Beazley in 2007 and held property underwriting roles in Atlanta and San Francisco.</li>
+<li>Jaffe headed Beazley’s Atlanta office from 2017 to 2020.</li>
+<li>Zurich Insurance Group completed its $10.9 billion acquisition of Beazley on 1 October.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/apcia-introduces-new-centre-to-improve-cybersecurity-and-operational-resilience/">APCIA introduces new centre to improve cybersecurity and operational resilience - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 9.38</div><ul><li>The American Property Casualty Insurance Association (APCIA) has established the Insurance Operational Resilience Center (IORC) to help insurers improve cybersecurity preparedness and operational resilience.</li>
+<li>The centre will support information-sharing between insurers, engagement with regulators and policymakers, and work on vulnerabilities linked to external suppliers, technology providers and shared infrastructure.</li>
+<li>APCIA says the IORC will make specialist knowledge and resources more accessible, particularly to smaller insurers, and will focus on longer-term resilience issues specific to insurance businesses.</li>
+<li>APCIA plans to appoint an executive director to lead the centre. The IORC is intended to complement, not duplicate, the work of FS-ISAC and FSSCC.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancetimes.co.uk/news/gtcr-agrees-majority-stake-acquisition-in-applied-systems/1460666.article">GTCR agrees majority stake acquisition in Applied Systems</a></h3><div class="meta">Source: www.insurancetimes.co.uk · Score: 8.62</div><ul><li>GTCR has agreed to acquire a majority stake in insurance technology provider Applied Systems from Hellman &amp; Friedman (H&amp;F). H&amp;F will retain a minority shareholding alongside existing investors JMI Equity, CapitalG and funds managed by Stone Point Capital.</li>
+<li>Financial terms were not disclosed. Completion is expected in the first quarter of 2027, subject to customary closing conditions; Graham Blackwell will remain chief executive alongside the existing management team.</li>
+<li>Applied’s software connects brokers, agencies and carriers across the policy lifecycle. Its products include Applied Epic and EZLynx, which serve brokers and agencies in the US and Canada.</li>
+<li>The new ownership arrangement is intended to support further investment in AI-powered products to automate processes including data entry, policy checking, account servicing and financial statement reconciliation.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/andrew-ross/">Andrew Ross - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 8.00</div><ul><li>Acrisure Re named Andrew Ross managing director of Acrisure Re International, effective 1 January 2027.</li>
+<li>Ross is based in London and will retain his role as executive vice-president and chief commercial officer of Acrisure Re Group.</li>
+<li>Ross succeeds Joel Hodges, who is leaving the company for another leadership role.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/reinsurance-news/page/2963/">Reinsurance News archive - page 2963</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 7.92</div><ul><li>The excerpt is a list of headlines and summaries rather than full articles, so it lacks detail.</li>
+<li>Swiss Re reported group net income of $637 million for Q2 2016; its P&amp;C Re segment was hit by catastrophe losses and reported an underwriting loss.</li>
+<li>Aspen reported Q2 catastrophe losses of $65.1 million and a combined ratio of 100.7%.</li>
+<li>Aon Benfield said global catastrophes caused $30 billion of insured losses in the first half of 2016, the highest first-half total since 2011.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/reid-jaffe/">Reid Jaffe - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.67</div><ul><li>QBE North America named Reid Jaffe head of commercial property for the South on 24 December 2026.</li>
+<li>Jaffe is based in Atlanta and previously led Beazley’s excess and surplus lines property focus group for the Southeast region.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/gic-re-secures-125m-debut-1947-re-ltd-catastrophe-bond/">GIC Re secures $125m debut 1947 Re Ltd. catastrophe bond - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 7.15</div><ul><li>GIC Re has finalised its first catastrophe bond, securing the targeted $125 million of multi-peril retrocession through 1947 Re Ltd. (Series 2026-1).</li>
+<li>The five-year protection runs through the end of 2031, covers five risk periods and benefits GIC Re’s Lloyd’s syndicate 1947 on an annual aggregate basis. It covers US named storms, North American earthquakes, European windstorm and Japanese earthquakes, using an industry-loss index trigger.</li>
+<li>The $75 million Class A tranche has an initial expected loss of 1.57% and was priced at a 3.25% initial risk interest spread. The $50 million Class B tranche has an initial expected loss of 2.69% and was priced at a 5% spread.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancetimes.co.uk/news/lloyds-broker-appoints-financial-lines-director-amid-specialty-expansion/1460667.article">Lloyd’s broker appoints financial lines director amid specialty expansion</a></h3><div class="meta">Source: www.insurancetimes.co.uk · Score: 7.11</div><ul><li>ATL has appointed Jamie Eaton as director of financial lines, based in London, to develop its financial lines proposition and support clients with complex corporate risks.</li>
+<li>Eaton has nearly 20 years of insurance industry experience, including senior financial lines roles in the London and Lloyd’s markets and internationally in the Middle East.</li>
+<li>The appointment is part of ATL’s plan to broaden its specialist broking capabilities and strengthen its presence in the London market, expanding beyond its established energy and marine operations.</li>
+<li>Eaton will develop client and insurer relationships and support growth of ATL’s financial lines portfolio.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancetimes.co.uk/news/iua-highlights-importance-of-contract-clarity-in-softening-market-conditions/1460668.article">IUA highlights importance of contract clarity in softening market conditions</a></h3><div class="meta">Source: www.insurancetimes.co.uk · Score: 4.88</div><ul><li>The International Underwriting Association (IUA) has warned insurers to keep contract clarity a priority amid softening market conditions.</li>
+<li>A paper by IUA director of underwriting Tom Hughes says pressure to broaden coverage, amend established terms and add bespoke provisions has been reported to underwriting and claims committees.</li>
+<li>The IUA says carefully considered changes can improve policyholder protection, but changes made without clear purpose or consideration of wider implications can add complexity and uncertainty that may surface when a claim arises.</li>
+<li>The paper says clarity depends on wording and on how policy terms are presented, negotiated, agreed and documented. It was issued to the IUA’s more than 80 member companies.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/carnovis-specialty-receives-lloyds-coverholder-approval/">Carnovis Specialty receives Lloyd’s Coverholder approval - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 3.90</div><ul><li>Carnovis Specialty has received approval to become a Lloyd’s Coverholder.</li>
+<li>The approval enables it to underwrite on behalf of TFP Syndicate 2126 and third-party Lloyd’s syndicates.</li>
+<li>Carnovis said the approval supports its strategy to broaden its offering to brokers and clients and expand its capacity partnerships.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancetimes.co.uk/news/high-five-catch-up-on-the-biggest-stories-this-week/1460669.article">High Five: Catch up on the biggest stories this week</a></h3><div class="meta">Source: www.insurancetimes.co.uk · Score: 3.73</div><ul><li>Admiral launched an embedded motor insurance proposition with Tesla, enabling UK customers to obtain quotes and buy cover through the Tesla app.</li>
+<li>Around 4,000 properties were left without latent defects insurance after BCR Latent Defects, formerly BCR Legal Group, entered administration, according to the FCA.</li>
+<li>Premium Credit renewed its partnership with Brown and Brown for five years, with tailored support across its offices, enhanced market insight and targeted training programmes.</li>
+<li>Allianz established Lloyd’s Syndicate 1891, which has permission to underwrite and is expected to begin operations on 1 January 2027.</li></ul></article>
+    </div>
+
+    <footer>Generated 2026-12-25T08:11:12Z. Daily digest of public sources; links included for attribution.</footer>
+  </div>
+</body>
+</html>
