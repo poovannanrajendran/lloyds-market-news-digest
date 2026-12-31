@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lloyd&#x27;s Market Digest · 2026-12-31</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon-16x16.png" />
+  <link rel="shortcut icon" href="../assets/favicon.ico" />
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="437496fb-55fb-49de-a10e-e6f4d61e9a73"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,600;6..72,700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f3f5f8;
+      --surface: #ffffff;
+      --surface-alt: #eef2f7;
+      --ink: #0d1b2a;
+      --ink-soft: #334a62;
+      --line: #d4dde8;
+      --brand: #0f4c81;
+      --brand-strong: #0a3559;
+      --accent: #be8f33;
+      --accent-soft: #f7ecd5;
+      --shadow: 0 18px 45px rgba(13, 27, 42, 0.1);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      font-family: "Manrope", "Avenir Next", "Segoe UI", sans-serif;
+      line-height: 1.6;
+      background:
+        radial-gradient(circle at 0% 0%, rgba(190, 143, 51, 0.18), transparent 36%),
+        radial-gradient(circle at 100% 10%, rgba(15, 76, 129, 0.16), transparent 34%),
+        linear-gradient(180deg, #f7f8fa 0%, #eef2f7 100%);
+    }
+    .page {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 30px 16px 52px;
+    }
+    header {
+      background: linear-gradient(120deg, rgba(10, 53, 89, 0.96), rgba(15, 76, 129, 0.92));
+      color: #f8fbff;
+      padding: 24px 20px;
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      position: relative;
+      overflow: hidden;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      inset: auto -80px -90px auto;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(190, 143, 51, 0.34), transparent 70%);
+      pointer-events: none;
+    }
+    header img {
+      width: 72px;
+      height: 72px;
+      object-fit: contain;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.92);
+      padding: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.65);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+      position: relative;
+      z-index: 1;
+    }
+    header .title-block {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      position: relative;
+      z-index: 1;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.45rem, 2.9vw, 2.2rem);
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+      font-family: "Newsreader", Georgia, serif;
+    }
+    header .meta {
+      color: rgba(236, 243, 250, 0.95);
+      font-size: 14px;
+    }
+    .digest-nav {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .nav-btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13px;
+      color: #ffffff;
+      background: linear-gradient(120deg, var(--brand), var(--brand-strong));
+      border: 1px solid rgba(7, 38, 65, 0.45);
+      padding: 9px 13px;
+      border-radius: 10px;
+      box-shadow: 0 10px 20px rgba(10, 53, 89, 0.18);
+      transition: transform 120ms ease, box-shadow 120ms ease;
+    }
+    .nav-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 13px 26px rgba(10, 53, 89, 0.24);
+    }
+    .nav-btn.nav-home {
+      background: linear-gradient(120deg, #113a5d, #0d2f4b);
+    }
+    .nav-btn.nav-latest {
+      background: linear-gradient(120deg, #7c5c1d, #a97a22);
+      border-color: rgba(124, 92, 29, 0.5);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: minmax(280px, 1.12fr) minmax(0, 0.88fr);
+      gap: 18px;
+      margin-top: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border-radius: 16px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      box-shadow: 0 8px 30px rgba(13, 27, 42, 0.06);
+    }
+    .card h2 {
+      margin-top: 0;
+      font-size: 1.15rem;
+      color: var(--brand-strong);
+      letter-spacing: 0.2px;
+      font-family: "Newsreader", Georgia, serif;
+    }
+    .summary {
+      font-size: 15px;
+      color: var(--ink);
+    }
+    .visual-expand {
+      margin-top: 12px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--surface-alt);
+      overflow: hidden;
+    }
+    .visual-expand summary {
+      cursor: pointer;
+      list-style: none;
+      font-weight: 700;
+      color: var(--brand-strong);
+      font-size: 13px;
+      padding: 10px 12px;
+      border-bottom: 1px solid transparent;
+    }
+    .visual-expand[open] summary {
+      border-bottom-color: var(--line);
+      background: rgba(15, 76, 129, 0.06);
+    }
+    .visual-expand .visual-body {
+      padding: 10px;
+    }
+    .visual-expand img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      display: block;
+    }
+    .visual-expand p {
+      margin: 8px 0 0;
+      font-size: 12px;
+      color: var(--ink-soft);
+    }
+    .themes ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      color: var(--ink-soft);
+    }
+    .themes li {
+      background: var(--surface-alt);
+      border: 1px solid var(--line);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--brand-strong);
+    }
+    .section-title {
+      margin: 26px 0 12px;
+      font-size: 20px;
+      color: var(--ink);
+      font-family: "Newsreader", Georgia, serif;
+    }
+    .story-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+    }
+    .story {
+      background: var(--surface);
+      border-radius: 14px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      box-shadow: 0 5px 14px rgba(13, 27, 42, 0.04);
+    }
+    .story h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+    }
+    .story a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .story a:hover {
+      text-decoration: underline;
+    }
+    .story .meta {
+      font-size: 12px;
+      color: var(--ink-soft);
+      margin-bottom: 8px;
+    }
+    .story .why {
+      font-size: 13px;
+      color: var(--brand);
+      margin-bottom: 8px;
+    }
+    .story ul {
+      padding-left: 18px;
+      margin: 0;
+      color: var(--ink-soft);
+      font-size: 13px;
+    }
+    footer {
+      margin-top: 32px;
+      font-size: 12px;
+      color: var(--ink-soft);
+      text-align: center;
+    }
+    @media (max-width: 860px) {
+      .grid { grid-template-columns: 1fr; }
+      .page { padding: 20px 12px 42px; }
+      header { padding: 20px 16px; }
+    }
+    @media print {
+      body {
+        background: white;
+        color: var(--ink);
+      }
+      header {
+        background: white !important;
+        color: var(--ink) !important;
+        box-shadow: none;
+        border-bottom: 2px solid var(--ink);
+      }
+      .card,
+      .story {
+        box-shadow: none !important;
+        border: 1px solid #ccc !important;
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <img src="London_Lloyds_Market_News_Digest.png" alt="Lloyd's Market Digest logo" />
+      <div class="title-block">
+        <h1>Lloyd's Market Executive Digest</h1>
+        <div class="meta">2026-12-31 · Executive Briefing</div>
+      </div>
+    </header>
+
+    <nav class="digest-nav">
+      <a class="nav-btn nav-home" href="../index.html">Go Back to Home</a>
+      <a class="nav-btn nav-latest" href="digest_2026-12-31.html">Go to the Latest Digest</a>
+    </nav>
+
+    <div class="grid">
+      <section class="card">
+        <h2>Executive summary</h2>
+        <div class="summary">31 highlights selected for 2026-12-31. Sources include: www.artemis.bm, www.businessinsurance.com, www.insurancejournal.com, www.insurancetimes.co.uk, www.reinsurancene.ws.</div>
+        <details class="visual-expand">
+          <summary>View LinkedIn Visual Summary</summary>
+          <div class="visual-body">
+            <img src="{{ linkedin_image_src }}" alt="{{ linkedin_image_alt }}" />
+            <p>Generated from the same day's LinkedIn digest text.</p>
+          </div>
+        </details>
+      </section>
+      <section class="card themes">
+        <h2>Key themes</h2>
+        <ul>
+          <li>Market News</li>
+<li>Commercial Insurance</li>
+<li>Global Market</li>
+<li>Risk</li>
+<li>Insurance News</li>
+<li>International</li>
+        </ul>
+      </section>
+    </div>
+
+    <h2 class="section-title">Highlights</h2>
+    <div class="story-grid">
+      <article class="story"><h3><a href="https://www.insurancejournal.com/news/national/2026/12/08/894921.htm">From Google to Samsung: Tracking Cyberattacks, Web Outages</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 42.78</div><ul><li>The article lists recent cyberattacks and outages affecting organisations in banking, energy, healthcare, retail, technology and other sectors. It says AI tools can help hackers find vulnerabilities faster and conduct campaigns at greater scale, while some outages followed organisations’ own efforts to patch vulnerabilities.</li>
+<li>RS Group reported disruption across Europe, the Middle East and Africa, and Asia Pacific, and said the revenue impact was unlikely to exceed £100 million.</li>
+<li>Several incidents involved personal or financial data. These included a breach at Singapore’s NHG Health affecting about 1.1 million people, and a Sainsbury’s incident in which names and contact details may have been accessed; passwords and payment card numbers were not involved.</li>
+<li>Malayan Banking said 138 customers experienced unauthorised transfers totalling $174,640 and that it would reimburse them. Banco de la Nacion said its assessment found no evidence that customer funds were affected.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/cat-bond-and-ils-adoption-accelerates-in-us-registered-funds-11-7bn-of-assets-counted/">Cat bond and ILS adoption accelerates in US registered funds. $11.7bn of assets counted - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 25.91</div><ul><li>US registered investment funds’ catastrophe bond and ILS holdings rose from $2.58bn at the end of 2019 to $10.89bn in Q2 2026; blended Q2 and available Q3 2026 data puts holdings above $11.7bn.</li>
+<li>The number of unique US mutual funds, ETFs and registered closed-end funds holding relevant cat bond or ILS debt increased from 32 to 82 between Q4 2019 and Q2 2026. The share of reporting funds with such holdings rose from about 0.3% to almost 0.6%.</li>
+<li>Rule 144A cat bonds accounted for $9.81bn of holdings in Q2 2026, or 90.2% of total ILS holdings. Private ILS and sidecar notes rose from $685.5m at year-end 2019 to $1.07bn in Q2 2026.</li>
+<li>Dedicated ILS strategies held about $7.7bn, close to 70% of the Q2 2026 total. Multi-strategy funds’ ILS holdings grew from $618.5m across 28 funds in Q4 2019 to $2.63bn across 74 funds in Q2 2026.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/30/897431.htm">Singapore Reels From Cyberattacks as AI Raises the Threat Level</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 18.05</div><ul><li>Singapore has raised its national cyber threat alert level after a series of breaches affecting organisations including Changi Airport Group, Singapore Pools, healthcare providers and financial firms. The article says Singapore Pools reported personal data compromised for about 494,000 people, while Changi Airport Group reported passport information stolen for about 1.7 million passengers.</li>
+<li>The Monetary Authority of Singapore put firms on heightened alert after breaches at Azalea Investment Management and UOB Kay Hian. Both said customer assets were safe; the Association of Banks in Singapore said banks would compensate customers for account losses arising from breaches of their own or outsourced providers’ cybersecurity defences.</li>
+<li>A LexisNexis Risk Solutions report cited in the article describes a market for stolen personal information on the dark web. A fraud and identity executive warned that stolen data may be sold or combined with other records and used to target people months or years later.</li>
+<li>Singapore’s authorities said basic security shortcomings, including unpatched software, contributed to many recent breaches. The government plans stronger monitoring and enforcement, while cybersecurity officials have urged company boards and executives to oversee defences.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/property-reinsurance-rates-fall-sharply-as-capital-hits-record-levels/">Property reinsurance rates fall sharply as capital hits record levels - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 17.47</div><ul><li>Global property catastrophe reinsurance rates fell sharply at year-end renewals: Gallagher Re reported a 17% decline in its risk-adjusted index, while Marsh Re and Aon reported falls of 15% and 15%–20%, respectively.</li>
+<li>Gallagher Re estimated dedicated reinsurance capital reached a record $700 billion in 2026; Marsh Re estimated $696 billion and Aon $800 billion using a broader measure. Alternative capital accounted for about 70% of capital growth, according to Marsh Re.</li>
+<li>US property catastrophe programmes generally secured risk-adjusted rate reductions of 15%–20%, with reinsurers commonly offering 20%–30% more capacity than insurers sought. Reinsurers were more willing to cut prices than to offer substantially lower attachment points.</li>
+<li>Casualty pricing remained pressured. Gallagher Re reported US general liability excess-of-loss rates flat to down 8% for loss-free programmes, while Aon reported US casualty rates flat to up 5% and international casualty rates flat to down 15%.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/mayflower-specialty-secures-funding-and-expands-reinsurance-capacity-for-2027/">Mayflower Specialty secures funding and expands reinsurance capacity for 2027 - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 17.35</div><ul><li>Mayflower Specialty, a US insurer focused on liability cover for businesses using AI, announced investment from Clocktower Ventures and Antler and said it had secured additional reinsurance capacity ahead of 2027. Financial details were not disclosed.</li>
+<li>The insurer covers claims and regulatory proceedings arising from AI-system decisions. Its founder, Jeremy Epstein, said businesses may remain legally responsible for decisions made using third-party AI, even where the model developer has capped its own liability.</li>
+<li>Mayflower Specialty cited early settlements involving recruitment, tenant-screening and loan-assessment technology, ranging from US$365,000 to US$2.5 million. It also said a federal judge allowed a nationwide lawsuit against a recruitment-platform developer to proceed; the developer denies the allegations.</li>
+<li>The company reported that customer insurance requirements are generating demand for dedicated AI cover. It cited a technology business seeking US$10 million of cover to meet a major customer’s contract condition, and a hospital system requiring a supplier to have AI insurance.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/southeast/2026/12/29/897329.htm">For a Price, War Coverage Available for Florida Properties Fearing Cuba Retaliation</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 15.31</div><ul><li>Most insurance policies exclude acts of war. Some insurers offer war, political violence and sabotage cover for businesses, commercial residential properties and high-end homes, but brokers said it can be costly; one example given was about $100,000 for $10 million of cover for certain Florida businesses.</li>
+<li>Whether an incident is classified as war, terrorism or another peril can determine which policy responds. Brokers said an unprovoked drone attack might normally fall under standard terrorism or sabotage cover, while retaliation during an active war would probably require war cover.</li>
+<li>Aon had not seen an increase in Florida insureds seeking war cover, though a broker expected clients across Florida and other southern US states to review their options. He advised brokers to present options and leave the coverage decision to clients.</li>
+<li>A broker warned that damage left unrepaired could affect property insurance at renewal, with underwriters potentially dropping cover. She said a temporary moratorium on cancellations or non-renewals was likely in the event of major Cuban retaliation, but framed this as a prediction.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/buyers-bank-and-build-at-reinsurance-renewal-as-new-capital-finds-its-way-in-gallagher-re/">Buyers bank and build at reinsurance renewal, as new capital finds its way in: Gallagher Re - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 14.72</div><ul><li>Gallagher Re said competitive conditions at the January 2027 renewals drove risk-adjusted property catastrophe reinsurance prices down by 10% to 20%. Its Global Property Catastrophe Pricing Index fell 17%, while most US catastrophe programmes renewed with reductions of 15% to 20%.</li>
+<li>Global reinsurance capital reached a record US$700 billion, up 8% year on year, according to Gallagher Re. Alternative capital has grown at an annual compound rate of 10% since 2021, twice the pace of traditional capital over that period.</li>
+<li>Gallagher Re reported that buyers used increased choice to save, expand their programmes or both. New capacity and structures included catastrophe bonds, sidecars, collateralised quota shares and tracker vehicles, with capital also supporting middle and lower layers, aggregate structures, casualty and specialty risks.</li>
+<li>Gallagher Re expects competitive conditions to continue if there are no major market losses or disruptions, but highlighted rising property loss costs, elevated casualty claims severity, geopolitical instability and technological change. It said buyers could use current conditions to reassess retentions, broaden protection and secure structures suited to changing exposures.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/reckitt-to-pay-up-to-425-million-to-settle-over-15000-us-baby-formula-claims/">Reckitt to pay up to $425 million to settle over 15,000 US baby formula claims - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 14.30</div><ul><li>Reckitt agreed to pay up to $425 million to settle more than 15,000 US claims alleging its Mead Johnson unit’s Enfamil preterm baby formula caused necrotising enterocolitis (NEC); the company rejects the allegations.</li>
+<li>The agreement covers more than 10,600 filed claims and about 4,400 unfiled claims. Reckitt said around 600 cases involving roughly 2,600 claims will remain pending in US federal and state courts after the settlement.</li>
+<li>Reckitt suspended a £500 million share buyback and plans to fund the settlement from existing cash. Final payment is expected between 2027 and 2028.</li>
+<li>J.P. Morgan estimated Reckitt’s residual liabilities at about £70 million and total liabilities, including the settlement, at roughly £400 million.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/snap-to-pay-up-to-500-million-in-teen-safety-harm-settlement/">Snap to pay up to $500 million in teen safety harm settlement - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 14.27</div><ul><li>Snap agreed to pay about $350 million to settle claims by 38 US state and territorial attorneys general and the District of Columbia over allegations that Snapchat encouraged addiction among young users and misled the public about safety; the amount could rise to $500 million if more jurisdictions join.</li>
+<li>The 10-year agreement includes daily time limits, restrictions on nighttime access, fewer notifications during school hours and greater parental controls for users aged 13 to 17.</li>
+<li>Snap also committed to enhanced age assurance and giving parents more visibility into teenagers’ interactions, including information about friendship lists and group chats. Changes will apply to under-18s in participating jurisdictions once approved by a court.</li>
+<li>Snap is the second social media company to reach a sweeping settlement with state attorneys general over young users; Meta reached settlements worth up to $18 billion with 52 states and US territories in August.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/google-confirms-cyberattack-targeting-gemini-ai-models/">Google confirms cyberattack targeting Gemini AI models - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 12.65</div><ul><li>Google said an attacker accessed a standalone cloud testing environment on 24 and 25 December by exploiting a vulnerability involving an employee credential.</li>
+<li>The attacker obtained copies of code from two widely available models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google said it blocked access and found no signs of model tampering, insider involvement or access to customer, user or training data, or to other models.</li>
+<li>Google said it is working with law enforcement and has identified attempts to access, distil or exfiltrate AI-model code from Google and other companies.</li>
+<li>Google said it is deploying automated detection, anti-distillation sampling and rapid account enforcement alongside controls under its Secure AI Framework, and called for industry collaboration against cyber threats.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/calif-comp-administrators-warned-of-penalties-over-mileage-underpayments/">Calif. comp administrators warned of penalties over mileage underpayments - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 12.45</div><ul><li>The California Workers’ Compensation Institute urged claims administrators to update their systems after the medical mileage reimbursement rate rose from 76 cents to 76.5 cents per mile, effective 1 January 2027.</li>
+<li>The institute warned that underpayments could lead to penalties. The new rate applies to travel on or after 1 January, regardless of the date of injury; the 76-cent rate applies to travel from 1 July to 31 December 2026.</li>
+<li>California law ties reimbursement for injured workers’ medical travel to the rate adopted for certain state employees, which is linked to the IRS mileage rate.</li>
+<li>The institute said it had notified the California Division of Workers’ Compensation, which was expected to issue a notice and update its mileage reimbursement forms.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/perspectives/vertafore/how-bkcw-grew-revenue-per-employee-to-300000.htm">How BKCW Grew Revenue per Employee to $300,000</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 11.72</div><ul><li>BKCW Insurance, which has four offices across Texas and serves property and casualty and employee benefits clients, aims to grow organically by 10% annually.</li>
+<li>The agency introduced Vertafore’s WorkSmart, integrated with its AMS360 management system, to route tasks between specialised teams while maintaining a central client record.</li>
+<li>BKCW starts renewal work 120 days before policy expiry and uses workflows to distribute renewal tasks, track progress and retain supporting documents in AMS360.</li>
+<li>After simplifying and standardising processes and overhauling training, BKCW’s internal workflow audit scores rose from around 85% to 95%–98%; the agency also reported faster onboarding for new hires and employees joining through acquisitions.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/chubb-names-global-cyber-chairman-ai-liability-underwriting-officer/">Chubb names global cyber chairman, AI liability underwriting officer - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 11.38</div><ul><li>Chubb named AI specialist Zachary Korman vice-president of Chubb Group, global cyber insurance chairman and AI liability underwriting officer, effective 4 January.</li>
+<li>Korman will be based in New York. He will report to Chief Risk Officer Fran O’Brien in his AI liability role, and to Chairman and CEO Evan Greenberg and President and COO John Keogh in his cyber insurance role.</li>
+<li>Korman previously co-founded and led AI agent monitoring company Embroidery. He was also chief technology officer and vice-president of engineering at cybersecurity company Pistachio, and held engineering and architecture leadership roles at Aller Media.</li>
+<li>In October, Greenberg said insurers would manage AI liability risks through a combination of coverage clarifications, exclusions and separate coverage. Chubb named Sean Ringsted chief scientist and executive vice-president in September to oversee its global AI, data and analytics strategy.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/property-reinsurance-rates-fell-by-up-to-25-across-emea-and-apac-at-jan-1-aon/">Property reinsurance rates fell by up to 25% across EMEA and APAC at Jan 1: Aon - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 10.53</div><ul><li>At the 1 January renewals, property catastrophe reinsurance rates fell across much of EMEA and APAC as capacity and competition increased; outcomes still varied by country, programme and loss experience.</li>
+<li>In EMEA, demand for traditional property catastrophe excess of loss cover rose by about 5% on average, with particularly strong growth in Greece, Israel, Italy and Turkey. Buyers showed greater interest in earnings protection, including sublayers, second-event covers and aggregate excess of loss programmes.</li>
+<li>Risk-adjusted property catastrophe rates fell by 10%–20% across much of EMEA, with some reductions above 20%; Portugal was an exception, with double-digit increases after storms in January and February. Non-catastrophe rates generally declined by 5%–10%.</li>
+<li>In APAC, rates fell by 15%–25% across many loss-free programmes. Reductions were generally larger where pricing had been above technical levels, while loss-affected programmes faced tougher renewals and rate increases in some markets.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/property-catastrophe-reinsurance-rates-fall-15-20-globally-at-1-1-renewal-aon/">Property catastrophe reinsurance rates fall 15-20% globally at 1/1 renewal: Aon - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 10.20</div><ul><li>Aon estimates global property catastrophe reinsurance rates fell by 15%–20% at the 1 January 2027 renewals, with record sector capital, growing insurance-linked securities capacity and stronger competition supporting buying conditions.</li>
+<li>Reinsurance demand rose by an estimated 5% as cedents sought additional limits and volatility protection. Capacity was especially abundant for property risks, contributing to a later-than-normal renewal season.</li>
+<li>Aon reported terms and conditions as flat to improving, while pro-rata commissions were flat to up by 2%. Regional property catastrophe rate declines were 15%–20% in the US, 10%–20% in EMEA and generally 15%–25% for loss-free APAC programmes on a risk-adjusted basis.</li>
+<li>Buyers also sought coverage and structure changes: US demand included volatility covers, extended top layers and multi-year reinsurance; EMEA buyers focused on earnings protection, frequency covers and aggregate excess-of-loss; APAC cedents targeted greater programme flexibility.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/reinsurers-must-strengthen-specialist-expertise-to-address-emerging-risks-in-2027-everests-beggs/">Reinsurers must strengthen specialist expertise to address emerging risks in 2027: Everest&#x27;s Beggs - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 9.72</div><ul><li>Everest’s reinsurance chief Jill Beggs expects substantial capital and stronger competition to put further pressure on reinsurance pricing in 2027, especially in property catastrophe; she said conditions will vary by class and region.</li>
+<li>Beggs said reinsurers should maintain underwriting discipline, with pricing and terms reflecting underlying risks, and invest in specialist expertise and deeper understanding of emerging exposures.</li>
+<li>She identified cyber, artificial intelligence and climate-related risks as challenging traditional underwriting, saying AI-enabled tools can improve risk assessment and efficiency while experienced underwriting judgement remains important.</li>
+<li>Beggs said the Middle East and parts of Asia offer growth potential, with opportunities linked to economic development, infrastructure investment, the energy transition and parametric solutions for climate-related protection gaps.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/u-s-attacks-on-cuba-put-caribbean-shipping-at-risk/">U.S. attacks on Cuba put Caribbean shipping at risk - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 9.17</div><ul><li>U.S. strikes on Cuba’s port of Havana on Monday raised concerns about commercial shipping and maritime supply chains across the Caribbean.</li>
+<li>UK-based maritime security firm Ambrey warned that escalating tensions could restrict navigation and increase vessel inspections.</li>
+<li>Vessels carrying cargo to Cuba face a higher risk of inspection, interdiction and sanctions enforcement.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/cyber-threats-force-dutch-banks-to-restrict-online-services/">Cyber threats force Dutch banks to restrict online services - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 9.15</div><ul><li>NIBC Bank NV, Ayvens Bank NV and BNG Bank NV suspended access to some online services amid heightened cybersecurity threats, according to Yahoo Finance, citing Reuters.</li>
+<li>The Dutch central bank identified cyberattacks—whose threat it said was being fuelled by rapid advances in artificial intelligence—as a major risk to the Netherlands’ financial stability.</li>
+<li>The excerpt does not specify which services were suspended or how long the restrictions would last.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/alternative-reinsurance-capital-on-track-for-146b-marsh-re-a-m-best/">Alternative reinsurance capital on track for $146B: Marsh Re, A.M. Best - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 9.13</div><ul><li>Dedicated alternative reinsurance capital is projected to grow 19% to $146 billion by year-end, according to Marsh Re and A.M. Best, as reported by Artemis.</li>
+<li>Traditional reinsurer capital is expected to rise 2% to $550 billion, bringing total dedicated reinsurance capital to $696 billion.</li>
+<li>The projected total is below the firms’ previous forecast of $705 billion.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/india-clears-allianz-unit-to-offer-general-insurance/">India clears Allianz unit to offer general insurance - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 9.02</div><ul><li>Jio Allianz General Insurance Ltd. has received approval from India’s Insurance Regulatory and Development Authority to offer general insurance in the country.</li>
+<li>The registration follows an agreement between Mumbai-based Jio Financial Services Ltd. and Germany’s Allianz SE to establish a general and health insurance joint venture in India.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/ppl/zachary-korman/">Zachary Korman - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 7.93</div><ul><li>Chubb named Zachary Korman vice-president of Chubb Group and chairman of global cyber insurance and underwriting officer for AI liability, effective 4 January.</li>
+<li>Korman will be based in New York. He previously served as CEO of AI agent monitoring company Embroidery, which he co-founded.</li>
+<li>The excerpt provides no further detail on the appointment or the role.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/30/897461.htm">Two LNG Tankers Alter Course From Florida Straits After US Strikes on Cuba: Data Shows</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 7.44</div><ul><li>Two laden LNG tankers, the Pearl LNG and BW Magnolia, changed course from the Florida Straits towards the Yucatan Channel after US forces struck military facilities in Cuba; six LNG vessels remained underway through the Florida Straits.</li>
+<li>Marine Traffic said a Yucatan Channel diversion could add about 500 nautical miles and 1.5 sailing days per voyage, raising transport costs. Further diversions could reduce vessel availability, increase freight rates and push up insurance premiums.</li>
+<li>Kpler recorded 71 LNG vessel transits through the Florida Straits last week, compared with 10 through the Yucatan Channel. About 72% of US LNG exports went to Europe last week, according to Marine Traffic.</li>
+<li>An analyst said the shipping risk was very small compared with the Strait of Hormuz, noting that the Florida Straits and Yucatan Channel are four to five times wider and that Cuba lacks Iran’s military capabilities.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/31/897567.htm">Cyberattack on IT Provider Affects Dozens of Italian Financial Firms, Sources Say</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 7.42</div><ul><li>A cyberattack on shared IT provider Xchanging Italy in late September and early October affected around 30 financial firms, including Italian operations of Deutsche Bank and Intesa Sanpaolo’s Eurizon, according to people cited in the report.</li>
+<li>Customers were notified only recently; discussions with Italy’s data protection authority about a possible coordinated disclosure delayed notifications, according to one source. The authority said it was investigating.</li>
+<li>Eurizon told customers that personal data relating to mutual fund holdings had been stolen. Saxo SIM said data stolen in the breach included clients’ and former clients’ addresses and social security numbers, but not account details or login credentials.</li>
+<li>The report says the breach highlights risks from financial firms relying on shared third-party IT providers. ECB supervisor Frank Elderson said around 40% of major incidents reported by large banks originate from suppliers.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/31/897514.htm">Anglo American Sets Up $100 Million Fund for Chile Mine Spill Victims</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 6.96</div><ul><li>Anglo American has made $100 million available for farmers, businesses and individuals directly affected by spills from its Los Bronces copper mine in Chile. It says the funding is for immediate needs while the full impact is assessed and is offered without admission of legal liability.</li>
+<li>Anglo is working with the Chilean government on a mechanism to distribute the money and has committed to remediation of the Mapocho River. Further funding will be determined after the spills’ impact is evaluated.</li>
+<li>Chile’s Mining Minister said Anglo will administer the fund directly and that the government is pressing for payments to begin in January. Authorities have not yet quantified the full extent of the damage; investigations and sanctioning proceedings will continue independently.</li>
+<li>Anglo has completed 14 of 22 projects required by authorities to address the emergency. Los Bronces remains under a suspension order, although no fresh spills or seepage were recorded on Tuesday or Wednesday.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/gic-res-syndicate-1947-secures-125m-of-retro-reinsurance-with-debut-cat-bond/">GIC Re’s Syndicate 1947 secures $125m of retro reinsurance with debut cat bond - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 6.78</div><ul><li>GIC Re Syndicate 1947 has secured its first catastrophe bond, a $125 million issuance through Bermuda-based 1947 Re Ltd. (Series 2026-1), arranged with Asta Managing Agency.</li>
+<li>The bond provides annual aggregate retrocession protection against losses from US-named storms, North American earthquakes, European windstorm and Japanese earthquakes, using an industry loss index trigger.</li>
+<li>GIC Re said the bond adds an alternative source of capital alongside existing reinsurance arrangements and protects the syndicate’s peak catastrophe exposures.</li>
+<li>Lockton Re Capital Markets, LLC acted as sole structuring agent and bookrunner. Its representative said the transaction secures five years of global peak-zone aggregate coverage.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/iron-pine-specialty-names-carol-dimaano-as-vp-of-casualty-programmes/">Iron Pine Specialty names Carol Dimaano as VP of Casualty Programmes - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 6.70</div><ul><li>Iron Pine Specialty, the MGA operated by Leavitt Group, has appointed Carol Dimaano as Vice President of Casualty Programmes, overseeing programme development, underwriting strategy and portfolio performance.</li>
+<li>Dimaano has almost 24 years’ insurance experience across claims, commercial lines, business development and underwriting. Before joining Iron Pine, she headed The Hartford’s Western Division of its Complex Liability Solutions Department.</li>
+<li>Her initial priority will be leading Iron Pine Specialty’s manufacturing programme, which is expected to begin operations in early 2027 and will offer admitted and non-admitted insurance capabilities.</li>
+<li>Dimaano will also help develop the wider casualty business, with responsibility for executive leadership and technical underwriting supervision as further programmes are introduced.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/reinsurer-capital-up-5-in-2026-as-alternative-growth-accelerates-marsh-re-am-best/">Reinsurer capital up 5% in 2026 as alternative growth accelerates: Marsh Re, AM Best - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 6.57</div><ul><li>Global dedicated reinsurer capital rose by USD 34 billion (5%) in 2026 to a record USD 696 billion. Traditional capital grew 2% to USD 550 billion, while alternative capital increased 19% to USD 146 billion.</li>
+<li>Marsh Re said strong reinsurance returns were increasingly used for dividends and share buybacks in 2026, rather than retained earnings. Returns on average equity remained above the market-implied cost of equity, and Marsh Re expects this to continue through 2028.</li>
+<li>Global insured catastrophe losses in 2026 were estimated at approximately USD 105 billion, another below-average year; no single natural catastrophe event exceeded USD 10 billion in insured losses. Severe convective storms accounted for 63% of the total.</li>
+<li>Reinsurers’ share of global insured catastrophe losses fell from approximately 20% in 2017–2022 to around 13% following the 2023 market reset, which Marsh Re linked to higher attachment points and a retreat from frequency losses.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancetimes.co.uk/news/insurance-times-review-of-the-year-q2-2026/1460671.article">Insurance Times Review of the Year – Q2 2026</a></h3><div class="meta">Source: www.insurancetimes.co.uk · Score: 5.38</div><ul><li>W.I.S.E. Underwriting Agency, a London-based marine cargo MGA established in 1997, ceased trading and regulated activity. FRP Advisory Trading and Birchwood Bond were appointed joint administrators.</li>
+<li>Ageas UK said its combined workforce with Esure was expected to fall from about 3,800 to 2,000 by 2029, while outsourced roles were expected to rise from 400 to 900. It cited removing duplicated roles, office consolidation, digitisation, automation and natural attrition, and said affected employees would receive support.</li>
+<li>Lockton plans to move from the St Botolph Building, where it occupies about 130,000 square feet, to a 250,000-square-foot development at 47–50 Mark Lane. Practical completion is targeted for Q1 2029; the site will be headquarters for its international operations outside North America, and Lockton Re will also relocate.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/reinsurance-news/page/2965/">Reinsurance News archive - page 2965</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 4.07</div><ul><li>The excerpt lists headlines from 20–25 July 2016 but does not include the full articles, so it lacks detail.</li>
+<li>Headlines report Swiss Re highlighting the need for greater insurance penetration after flooding in China, and industry reports that it was in talks to sell a $1bn stake in Admin Re.</li>
+<li>Aon Benfield reported $30bn in global catastrophe insured losses in the first half of 2016, the highest first-half total since 2011.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/pelagos-secures-five-year-annual-aggregate-retro-protection-with-100m-cat-bond/">Pelagos secures five-year annual aggregate retro protection with $100m cat bond - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 3.40</div><ul><li>Pelagos Insurance Capital Bermuda Limited placed a $100 million catastrophe bond through the Herbie Re Ltd. programme, providing the wider group with annual aggregate collateralised retrocessional reinsurance protection for five years, through the end of 2031.</li>
+<li>Issued as Series 2027-1 Class A Principal-at-Risk Variable Rate Notes, it was priced on 22 December 2026 and closed on 29 December 2026; it was Herbie Re’s ninth series of notes.</li>
+<li>The bond provides annual aggregate, industry-loss-triggered protection against U.S. (excluding Hawaii) named storms and North America (excluding Hawaii) earthquakes, within the specified covered areas.</li>
+<li>Aon Securities LLC acted as sole structuring agent and sole bookrunner; Willkie Farr &amp; Gallagher (UK) LLP acted as counsel for Pelagos Insurance Capital and Herbie Re.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/chubb-appoints-zachary-korman-as-vp-chairman-of-global-cyber-insurance-and-underwriting-officer-for-ai-liability/">Chubb appoints Zachary Korman as VP, Chairman of Global Cyber Insurance and Underwriting Officer for AI Liability - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 3.17</div><ul><li>Zachary Korman will join Chubb on 4 January 2027 as Vice President, Chubb Group, Chairman, Global Cyber Insurance and Underwriting Officer for AI Liability.</li>
+<li>He joins from Embroidery, an AI oversight company he co-founded and led as chief executive. Previously, he held technology leadership roles at Pistachio and Aller Media.</li>
+<li>Korman will be based in New York. For AI liability underwriting, he will report to Chief Risk Officer Fran O’Brien; in his cyber insurance role, he will report to Evan Greenberg and John Keogh.</li>
+<li>Chubb chairman and CEO Evan Greenberg said the company’s risk insights and capabilities need to evolve to manage AI-related opportunities and threats.</li></ul></article>
+    </div>
+
+    <footer>Generated 2026-12-31T08:13:00Z. Daily digest of public sources; links included for attribution.</footer>
+  </div>
+</body>
+</html>
