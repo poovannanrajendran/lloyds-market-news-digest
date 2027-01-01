@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lloyd&#39;s Market Digest · 2027-01-01</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon-16x16.png" />
+  <link rel="shortcut icon" href="../assets/favicon.ico" />
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="437496fb-55fb-49de-a10e-e6f4d61e9a73"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,600;6..72,700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f3f5f8;
+      --surface: #ffffff;
+      --surface-alt: #eef2f7;
+      --ink: #0d1b2a;
+      --ink-soft: #334a62;
+      --line: #d4dde8;
+      --brand: #0f4c81;
+      --brand-strong: #0a3559;
+      --accent: #be8f33;
+      --accent-soft: #f7ecd5;
+      --shadow: 0 18px 45px rgba(13, 27, 42, 0.1);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      font-family: "Manrope", "Avenir Next", "Segoe UI", sans-serif;
+      line-height: 1.6;
+      background:
+        radial-gradient(circle at 0% 0%, rgba(190, 143, 51, 0.18), transparent 36%),
+        radial-gradient(circle at 100% 10%, rgba(15, 76, 129, 0.16), transparent 34%),
+        linear-gradient(180deg, #f7f8fa 0%, #eef2f7 100%);
+    }
+    .page {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 30px 16px 52px;
+    }
+    header {
+      background: linear-gradient(120deg, rgba(10, 53, 89, 0.96), rgba(15, 76, 129, 0.92));
+      color: #f8fbff;
+      padding: 24px 20px;
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      position: relative;
+      overflow: hidden;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      inset: auto -80px -90px auto;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(190, 143, 51, 0.34), transparent 70%);
+      pointer-events: none;
+    }
+    header img {
+      width: 72px;
+      height: 72px;
+      object-fit: contain;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.92);
+      padding: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.65);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+      position: relative;
+      z-index: 1;
+    }
+    header .title-block {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      position: relative;
+      z-index: 1;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.45rem, 2.9vw, 2.2rem);
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+      font-family: "Newsreader", Georgia, serif;
+    }
+    header .meta {
+      color: rgba(236, 243, 250, 0.95);
+      font-size: 14px;
+    }
+    .digest-nav {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .nav-btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13px;
+      color: #ffffff;
+      background: linear-gradient(120deg, var(--brand), var(--brand-strong));
+      border: 1px solid rgba(7, 38, 65, 0.45);
+      padding: 9px 13px;
+      border-radius: 10px;
+      box-shadow: 0 10px 20px rgba(10, 53, 89, 0.18);
+      transition: transform 120ms ease, box-shadow 120ms ease;
+    }
+    .nav-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 13px 26px rgba(10, 53, 89, 0.24);
+    }
+    .nav-btn.nav-home {
+      background: linear-gradient(120deg, #113a5d, #0d2f4b);
+    }
+    .nav-btn.nav-latest {
+      background: linear-gradient(120deg, #7c5c1d, #a97a22);
+      border-color: rgba(124, 92, 29, 0.5);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: minmax(280px, 1.12fr) minmax(0, 0.88fr);
+      gap: 18px;
+      margin-top: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border-radius: 16px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      box-shadow: 0 8px 30px rgba(13, 27, 42, 0.06);
+    }
+    .card h2 {
+      margin-top: 0;
+      font-size: 1.15rem;
+      color: var(--brand-strong);
+      letter-spacing: 0.2px;
+      font-family: "Newsreader", Georgia, serif;
+    }
+    .summary {
+      font-size: 15px;
+      color: var(--ink);
+    }
+    .visual-expand {
+      margin-top: 12px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--surface-alt);
+      overflow: hidden;
+    }
+    .visual-expand summary {
+      cursor: pointer;
+      list-style: none;
+      font-weight: 700;
+      color: var(--brand-strong);
+      font-size: 13px;
+      padding: 10px 12px;
+      border-bottom: 1px solid transparent;
+    }
+    .visual-expand[open] summary {
+      border-bottom-color: var(--line);
+      background: rgba(15, 76, 129, 0.06);
+    }
+    .visual-expand .visual-body {
+      padding: 10px;
+    }
+    .visual-expand img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      display: block;
+    }
+    .visual-expand p {
+      margin: 8px 0 0;
+      font-size: 12px;
+      color: var(--ink-soft);
+    }
+    .themes ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      color: var(--ink-soft);
+    }
+    .themes li {
+      background: var(--surface-alt);
+      border: 1px solid var(--line);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--brand-strong);
+    }
+    .section-title {
+      margin: 26px 0 12px;
+      font-size: 20px;
+      color: var(--ink);
+      font-family: "Newsreader", Georgia, serif;
+    }
+    .story-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+    }
+    .story {
+      background: var(--surface);
+      border-radius: 14px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      box-shadow: 0 5px 14px rgba(13, 27, 42, 0.04);
+    }
+    .story h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+    }
+    .story a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .story a:hover {
+      text-decoration: underline;
+    }
+    .story .meta {
+      font-size: 12px;
+      color: var(--ink-soft);
+      margin-bottom: 8px;
+    }
+    .story .why {
+      font-size: 13px;
+      color: var(--brand);
+      margin-bottom: 8px;
+    }
+    .story ul {
+      padding-left: 18px;
+      margin: 0;
+      color: var(--ink-soft);
+      font-size: 13px;
+    }
+    footer {
+      margin-top: 32px;
+      font-size: 12px;
+      color: var(--ink-soft);
+      text-align: center;
+    }
+    @media (max-width: 860px) {
+      .grid { grid-template-columns: 1fr; }
+      .page { padding: 20px 12px 42px; }
+      header { padding: 20px 16px; }
+    }
+    @media print {
+      body {
+        background: white;
+        color: var(--ink);
+      }
+      header {
+        background: white !important;
+        color: var(--ink) !important;
+        box-shadow: none;
+        border-bottom: 2px solid var(--ink);
+      }
+      .card,
+      .story {
+        box-shadow: none !important;
+        border: 1px solid #ccc !important;
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <img src="London_Lloyds_Market_News_Digest.png" alt="Lloyd's Market Digest logo" />
+      <div class="title-block">
+        <h1>Lloyd's Market Executive Digest</h1>
+        <div class="meta">2027-01-01 · Executive Briefing</div>
+      </div>
+    </header>
+
+    <nav class="digest-nav">
+      <a class="nav-btn nav-home" href="../index.html">Go Back to Home</a>
+      <a class="nav-btn nav-latest" href="digest_2027-01-01.html">Go to the Latest Digest</a>
+    </nav>
+
+    <div class="grid">
+      <section class="card">
+        <h2>Executive summary</h2>
+        <div class="summary">January 2027 renewals point to softer property catastrophe and facultative pricing as capacity and competition expand, while casualty conditions remain mixed and cyber reinsurance demand rises amid AI-related concerns. Aegis Specialty has established a DIFC presence; US legislation extended TRIP and reauthorised EXIM. Larger ILS capital and continued catastrophe-bond interest reinforce the broader shift in reinsurance conditions. The supplied excerpts offer limited detail, so implications for…</div>
+        <details class="visual-expand">
+          <summary>View LinkedIn Visual Summary</summary>
+          <div class="visual-body">
+            <img src="../assets/linkedin_image_2027-01-01.png" alt="LinkedIn digest visual summary for 2027-01-01" />
+            <p>Generated from the same day's LinkedIn digest text.</p>
+          </div>
+        </details>
+      </section>
+      <section class="card themes">
+        <h2>Key themes</h2>
+        <ul>
+          <li>FCA warnings on unauthorised firms and clone-firm impersonation</li>
+<li>Counterparty and contact verification</li>
+<li>Insurtech industry events</li>
+<li>Reinsurance capital and pricing: headlines report falling property reinsurance rates and rising alternative capital.</li>
+<li>Cyber and geopolitical risk: reported cyber incidents and shipping threats may be relevant to specialty underwriting and risk management.</li>
+<li>Market and regulatory developments: headlines cover an India general insurance approval, a Danish portfolio transfer, a U.S. terrorism-risk program extension, and insurer leadership appointments.</li>
+        </ul>
+      </section>
+    </div>
+
+    <h2 class="section-title">Highlights</h2>
+    <div class="story-grid">
+      <article class="story"><h3><a href="https://www.fca.org.uk/news/warnings/kng-international-advisors">KNG International Advisors</a></h3><div class="meta">Source: fca.org.uk</div><div class="why"><strong>Why it matters:</strong> The FCA says KNG International Advisors is unauthorised and may be targeting people in the UK, making the notice relevant to screening prospective financial-services counterparties.</div><ul><li>The FCA says the firm may be providing or promoting financial services or products without its permission.</li>
+<li>The notice lists the name KNG International Advisors and the website www.kngadvisors.com.</li>
+<li>The FCA advises avoiding dealings with the firm and warns that contact details supplied by firms may be incorrect or may change.</li></ul></article>
+<article class="story"><h3><a href="https://www.fca.org.uk/news/warnings/jb-managementnet-jb-managementcc-clone-fca-authorised-firm">jb-management.net / jb-management.cc (Clone of FCA authorised firm)</a></h3><div class="meta">Source: fca.org.uk</div><div class="why"><strong>Why it matters:</strong> The FCA identifies jb-management.net and jb-management.cc as a clone firm impersonating an authorised firm, highlighting the need to verify counterparties through independently confirmed channels.</div><ul><li>The FCA says the firm is not authorised and has been contacting people while pretending to be an authorised firm.</li>
+<li>The notice lists the domains jb-management.net and jb-management.cc and multiple telephone numbers.</li>
+<li>The supplied excerpt does not identify the authorised firm being impersonated or provide further details of the alleged activity.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/alternative-reinsurance-capital-on-track-for-146b-marsh-re-a-m-best/">Alternative reinsurance capital on track for $146B: Marsh Re, A.M. Best - Business Insurance</a></h3><div class="meta">Source: businessinsurance.com</div><div class="why"><strong>Why it matters:</strong> The headline cites an estimate of $146 billion in alternative reinsurance capital, a potentially material indicator for global reinsurance capacity.</div><ul><li>Marsh Re and A.M. Best are named in the headline.</li>
+<li>The figure is described as being on track; the excerpt provides no methodology or timing detail.</li>
+<li>Additional capital could affect capacity and competition, but market consequences are not specified.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/property-reinsurance-rates-fall-sharply-as-capital-hits-record-levels/">Property reinsurance rates fall sharply as capital hits record levels - Business Insurance</a></h3><div class="meta">Source: businessinsurance.com</div><div class="why"><strong>Why it matters:</strong> The headline reports sharp declines in property reinsurance rates alongside record capital levels, a relevant signal for renewal discussions.</div><ul><li>The headline links rate reductions with record capital levels.</li>
+<li>No rate changes, regions, or renewal periods are specified in the excerpt.</li>
+<li>The reported trend could influence placement negotiations, though its scope is unclear.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/shipowners-scramble-to-replace-coverage-for-lng-cargo/">Shipowners scramble to replace coverage for LNG cargo - Business Insurance</a></h3><div class="meta">Source: businessinsurance.com</div><div class="why"><strong>Why it matters:</strong> The headline indicates shipowners are seeking replacement coverage for LNG cargo, an issue relevant to marine and specialty markets.</div><ul><li>The coverage concerns LNG cargo, according to the headline.</li>
+<li>The excerpt does not identify the affected owners, routes, insurers, or reason coverage needs replacing.</li>
+<li>Potential capacity or pricing effects cannot be assessed from the available detail.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/houthis-warn-more-saudi-ports-could-be-hit/">Houthis warn more Saudi ports could be hit - Business Insurance</a></h3><div class="meta">Source: businessinsurance.com</div><div class="why"><strong>Why it matters:</strong> The headline reports a warning that more Saudi ports could be targeted, potentially relevant to marine and political violence risk assessment.</div><ul><li>The warning is attributed to the Houthis in the headline.</li>
+<li>No ports, timing, or supporting details are supplied in the excerpt.</li>
+<li>Any implications for shipping or insurance remain uncertain on the information provided.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/u-s-attacks-on-cuba-put-caribbean-shipping-at-risk/">U.S. attacks on Cuba put Caribbean shipping at risk - Business Insurance</a></h3><div class="meta">Source: businessinsurance.com</div><div class="why"><strong>Why it matters:</strong> The headline says U.S. attacks on Cuba put Caribbean shipping at risk, a development potentially relevant to marine risk monitoring.</div><ul><li>The headline identifies Caribbean shipping as potentially at risk.</li>
+<li>The excerpt does not describe the attacks, affected routes, or specific exposures.</li>
+<li>Possible insurance implications cannot be established from the limited source detail.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/national/2026/12/31/897627.htm">Trump Signs Federal Terrorism Insurance Backstop Bill Into Law</a></h3><div class="meta">Source: insurancejournal.com</div><div class="why"><strong>Why it matters:</strong> The extension provides a longer-term framework for terrorism risk in the U.S. commercial insurance market and avoids the previously scheduled 2027 expiry.</div><ul><li>The Terrorism Risk Insurance Program Reauthorization Act of 2026 extends the federal backstop through 2034.</li>
+<li>The program allows private insurers to cover terrorism risk, with federal support for extreme catastrophic losses.</li>
+<li>The excerpt says reauthorization ahead of the prior sunset avoided potential marketplace confusion as insurers and policyholders negotiated policies extending beyond 2027.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/31/897608.htm">Maybank Singapore Cyber Hacker Exploited Authentication Gaps</a></h3><div class="meta">Source: insurancejournal.com</div><div class="why"><strong>Why it matters:</strong> The reported authentication weaknesses and unauthorized transfers highlight cyber exposures relevant to financial institutions and their insurers; the excerpt does not quantify losses or describe coverage.</div><ul><li>Authorities said an attacker exploited weaknesses in Maybank’s Singapore banking platform to make unauthorized transfers from customer funds.</li>
+<li>The reported flaws involved the application’s authentication process and bypassing second-factor authentication.</li>
+<li>Maybank said it had addressed both weaknesses, with external cybersecurity specialists independently validating the effectiveness of the remediation.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/perspectives/oip/why-the-operation-that-worked-at-50m-breaks-at-150m.htm">Why the Operation That Worked at $50M Breaks at $150M</a></h3><div class="meta">Source: insurancejournal.com</div><div class="why"><strong>Why it matters:</strong> The article frames operational scaling as a potential specialty-insurance margin challenge, relevant to insurers and managing businesses; it is a partner perspective rather than independent market evidence.</div><ul><li>OIP Insurtech describes specialty operations where growth in premiums and new business has not translated into improved margins.</li>
+<li>The perspective attributes a potential source of pressure to cost structures designed for smaller businesses that were not reorganized as they grew.</li>
+<li>The excerpt offers no quantified results or detail on specific insurers, syndicates or operational interventions.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/31/897612.htm">Australia&#39;s Woolworths Loses $647M in Sales to Cyberattacks, Recovery Underway</a></h3><div class="meta">Source: insurancejournal.com</div><div class="why"><strong>Why it matters:</strong> The reported revenue impact and service disruption illustrate the potential scale of cyber-related business interruption, although the excerpt provides no insurance or recovery-cost details.</div><ul><li>Woolworths reported about A$1 billion in lost sales between December 8 and 30, with the greatest impact in the week before Christmas.</li>
+<li>The company said it expected to restore online shopping services in Australia by the end of January.</li>
+<li>The excerpt says hackers accessed data of 14 million customers and that online shopping and loyalty services were shut down following further suspected intrusions.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/31/897616.htm">Italy&#39;s Brunello Cucinelli Says Data Stolen in Cyberattack, Receives Payment Demand</a></h3><div class="meta">Source: insurancejournal.com</div><div class="why"><strong>Why it matters:</strong> The incident combines a payment demand with possible personal-data exposure, highlighting cyber and extortion-related exposures; the extent of the breach remained under assessment.</div><ul><li>Brunello Cucinelli said unidentified individuals demanded payment and threatened to disclose data they claimed to have stolen.</li>
+<li>The company said the incident may be linked to a cybersecurity event disclosed on December 16; it did not disclose the amount demanded.</li>
+<li>Potentially affected information could include personal data, while the company said it had found no evidence of data tampering and operations continued as normal.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancetimes.co.uk/news/insurance-times-review-of-the-year-q3-and-q4-2026/1460672.article">Insurance Times Review of the Year – Q3 and Q4 2026</a></h3><div class="meta">Source: insurancetimes.co.uk</div><div class="why"><strong>Why it matters:</strong> Aviva’s stated AI plans are relevant to insurers evaluating automation, claims operations and workforce planning; the excerpt does not establish implementation outcomes or expected job reductions.</div><ul><li>Aviva was examining how AI could improve productivity and influence future workforce needs.</li>
+<li>Plans included a virtual assistant and an AI-enabled claims agent, alongside wider investment in automation and data.</li>
+<li>Aviva’s UK and Ireland general insurance chief executive did not make definitive assumptions about AI-related job losses.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/aegist-specialty-establishes-presence-in-difc/">Aegist Specialty establishes presence in DIFC - Reinsurance News</a></h3><div class="meta">Source: reinsurancene.ws</div><div class="why"><strong>Why it matters:</strong> Aegist Specialty’s DIFC establishment extends its operating footprint beyond France and signals an intended regional commitment, relevant to specialty reinsurance capacity and partnerships across its stated focus markets.</div><ul><li>The Paris-based platform says it now operates from France and the DIFC.</li>
+<li>It offers facultative and treaty specialty underwriting, focused on Europe, the Middle East and Africa.</li>
+<li>The excerpt cites the DIFC’s insurance ecosystem and connectivity; it does not specify new capacity, products or business volumes.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/facultative-renewal-outcomes-diverge-across-us-and-international-markets-marsh-re/">Facultative renewal outcomes diverge across US and international markets: Marsh Re - Reinsurance News</a></h3><div class="meta">Source: reinsurancene.ws</div><div class="why"><strong>Why it matters:</strong> Marsh Re reports divergent facultative renewal conditions, with London property pricing leading the softening trend and US casualty remaining comparatively firm; the excerpt suggests further property rate reductions may be possible.</div><ul><li>The January 2027 report says further property facultative rate reductions are expected on both sides of the Atlantic.</li>
+<li>London pricing was reported as more aggressive than US domestic markets, with reductions of around 20%–30% for 2026.</li>
+<li>The excerpt says continued rate declines could prompt some markets to step back from facultative business, though their positions may change during the year.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/us-casualty-concerns-drive-global-reinsurance-market-shift-as-alternative-capital-expands-gallagher-re/">US casualty concerns drive global reinsurance market shift as alternative capital expands: Gallagher Re - Reinsurance News</a></h3><div class="meta">Source: reinsurancene.ws</div><div class="why"><strong>Why it matters:</strong> Gallagher Re’s account highlights a split in casualty reinsurance conditions: US claims uncertainty is constraining appetite, while stronger international results are encouraging competition. Alternative capital is also identified as a market factor.</div><ul><li>The report covers pricing, capacity deployment, reserve development and alternative capital at the 1 January 2027 renewals.</li>
+<li>Uncertainty around historical US claims experience continues to influence reinsurers’ approach to casualty business.</li>
+<li>The excerpt indicates more favourable international results are encouraging competition but provides no specific pricing or capacity figures.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/cyber-reinsurance-demand-increases-as-ai-risks-continue-to-evolve-aon/">Cyber reinsurance demand increases as AI risks continue to evolve: Aon - Reinsurance News</a></h3><div class="meta">Source: reinsurancene.ws</div><div class="why"><strong>Why it matters:</strong> Aon reports higher cyber reinsurance purchasing at the January 2027 renewal, reflecting insurers’ response to concerns about AI and cyber security; this may indicate increased demand for protection, though the excerpt gives limited detail on terms and pricing.</div><ul><li>January is described as a significant renewal period, accounting for approximately 60% of cyber reinsurance portfolios.</li>
+<li>Insurers sought to strengthen programmes, producing a low double-digit percentage increase in total limits purchased.</li>
+<li>Aon says this marks a shift away from the recent trend toward higher retentions; the excerpt does not quantify pricing changes.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/property-cat-reinsurance-pricing-falls-up-to-20-as-market-dynamics-shift-howden/">Property cat reinsurance pricing falls up to 20% as market dynamics shift: Howden - Reinsurance News</a></h3><div class="meta">Source: reinsurancene.ws</div><div class="why"><strong>Why it matters:</strong> Howden reports sizable property catastrophe rate reductions at the 1 January 2027 renewals, linking the more competitive phase to capital availability, earnings and investor appetite.</div><ul><li>Risk-adjusted property catastrophe pricing fell 15%–20% across North America and Europe.</li>
+<li>The report attributes widespread reductions to record capital levels, solid earnings and continued investor appetite.</li>
+<li>Asia Pacific cedents also achieved rate reductions, according to the excerpt, but no range is provided.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/liquidity-and-market-independence-make-cat-bonds-a-key-pillar-for-portfolios-sage-advisory/">Liquidity and market independence make cat bonds a key pillar for portfolios: Sage Advisory - Artemis.bm</a></h3><div class="meta">Source: artemis.bm</div><div class="why"><strong>Why it matters:</strong> The Sage Advisory view highlights catastrophe bonds’ claimed portfolio characteristics, relevant to institutional capital allocation and the potential investor base for ILS.</div><ul><li>Bob Smith describes floating-rate collateral protection, liquidity and mathematical independence from global financial markets as key attributes.</li>
+<li>The paper compares catastrophe bonds and ILS, represented by the Swiss Re Global Cat Bond Total Return Index, with six alternative asset benchmarks over a trailing five-year period.</li>
+<li>The excerpt says the index emerged as the highest risk-adjusted performer; it does not provide the full comparison or underlying figures.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/stone-ridge-mutual-ils-assets-surpass-7-82bn-cat-bond-fund-returns-12-41-interval-26/">Stone Ridge mutual ILS assets surpass $7.82bn. Cat bond fund returns 12.41%, Interval ~26% - Artemis.bm</a></h3><div class="meta">Source: artemis.bm</div><div class="why"><strong>Why it matters:</strong> Stone Ridge’s reported asset growth and fund returns provide a snapshot of investor activity and recent performance in catastrophe bond and ILS strategies.</div><ul><li>Stone Ridge reported mutual fund catastrophe bond and ILS assets of $7.82 billion.</li>
+<li>The excerpt reports a 12.41% total return for its cat bond strategy and almost 26% for its Interval fund structure.</li>
+<li>The figures relate to reported recent performance; the excerpt does not specify the measurement period for each return or indicate that performance will continue.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/a-landmark-year-for-ils-outlook-for-2027-constructive-on-more-than-just-growth-pennay-aon/">A landmark year for ILS. Outlook for 2027 constructive, on more than just growth: Pennay, Aon - Artemis.bm</a></h3><div class="meta">Source: artemis.bm</div><div class="why"><strong>Why it matters:</strong> Aon’s assessment connects ILS expansion with reinsurance capital supply and offers a broker perspective on the market outlook for 2027.</div><ul><li>Aon estimated third-party capital outstanding in reinsurance exceeded $150 billion in the fourth quarter of 2026 for the first time.</li>
+<li>Richard Pennay identified catastrophe bonds and reinsurance sidecars as key drivers of the expanding investor-backed capital pool.</li>
+<li>Aon’s outlook is described as constructive but about more than growth; the excerpt does not specify the other factors.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/property-cat-pricing-falls-up-to-20-retrocession-declines-15-at-jan-2027-renewal-howden/">Property cat pricing falls up to 20%, retrocession declines 15% at Jan 2027 renewal: Howden - Artemis.bm</a></h3><div class="meta">Source: artemis.bm</div><div class="why"><strong>Why it matters:</strong> Howden’s renewal estimates quantify softer pricing in property catastrophe reinsurance and retrocession, relevant to market participants assessing renewal conditions.</div><ul><li>Howden estimated risk-adjusted property catastrophe reinsurance pricing fell 15–20% across North America and Europe at the January 2027 renewals.</li>
+<li>Property retrocession pricing was estimated to have declined approximately 15%.</li>
+<li>Howden attributed widespread reductions to record capital, strong earnings and continued investor appetite; the excerpt provides no account-level or syndicate-specific outcomes.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/five-new-years-resolutions-for-the-catastrophe-bond-and-ils-market-in-2027/">Five New Year’s resolutions for the catastrophe bond and ILS market in 2027 - Artemis.bm</a></h3><div class="meta">Source: artemis.bm</div><div class="why"><strong>Why it matters:</strong> The year-end overview consolidates reported ILS market scale and the softer renewal backdrop, framing strategic issues for the market entering 2027.</div><ul><li>The article describes 2026 catastrophe bond issuance as reaching a new record high and the outstanding market as surpassing $70 billion for the first time.</li>
+<li>It cites alternative reinsurance capital of more than $150 billion, according to Aon, and softer pricing at the January 2027 renewals.</li>
+<li>The title promises five resolutions, but the excerpt does not list them; it identifies discipline, structure and strategic relevance as familiar themes.</li></ul></article>
+<article class="story"><h3><a href="https://insurtechnews.com/agenda?date=2027-01-26+12%3A00%3A00">InsurTechNews | Appointments for January 26, 2027</a></h3><div class="meta">Source: insurtechnews.com</div><div class="why"><strong>Why it matters:</strong> The listing identifies upcoming insurtech events that may be relevant for market participants monitoring industry discussion, though it provides no agenda or insurance-market developments.</div><ul><li>ITC London 2027 is listed for January 25, 2027, as a two-day, curated, invite-only event.</li>
+<li>Insurtech Insights Europe 2027 is listed for March 3, 2027, and described as a two-day event in London.</li>
+<li>The excerpt does not provide speakers, agenda topics or confirmed business outcomes.</li></ul></article>
+    </div>
+
+    <footer>Daily digest of public sources. Links included for attribution. Created by Poovannan Rajendran.</footer>
+  </div>
+</body>
+</html>

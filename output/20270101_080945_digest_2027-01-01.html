@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lloyd&#x27;s Market Digest · 2027-01-01</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon-16x16.png" />
+  <link rel="shortcut icon" href="../assets/favicon.ico" />
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="437496fb-55fb-49de-a10e-e6f4d61e9a73"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,600;6..72,700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f3f5f8;
+      --surface: #ffffff;
+      --surface-alt: #eef2f7;
+      --ink: #0d1b2a;
+      --ink-soft: #334a62;
+      --line: #d4dde8;
+      --brand: #0f4c81;
+      --brand-strong: #0a3559;
+      --accent: #be8f33;
+      --accent-soft: #f7ecd5;
+      --shadow: 0 18px 45px rgba(13, 27, 42, 0.1);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      font-family: "Manrope", "Avenir Next", "Segoe UI", sans-serif;
+      line-height: 1.6;
+      background:
+        radial-gradient(circle at 0% 0%, rgba(190, 143, 51, 0.18), transparent 36%),
+        radial-gradient(circle at 100% 10%, rgba(15, 76, 129, 0.16), transparent 34%),
+        linear-gradient(180deg, #f7f8fa 0%, #eef2f7 100%);
+    }
+    .page {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 30px 16px 52px;
+    }
+    header {
+      background: linear-gradient(120deg, rgba(10, 53, 89, 0.96), rgba(15, 76, 129, 0.92));
+      color: #f8fbff;
+      padding: 24px 20px;
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      position: relative;
+      overflow: hidden;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      inset: auto -80px -90px auto;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(190, 143, 51, 0.34), transparent 70%);
+      pointer-events: none;
+    }
+    header img {
+      width: 72px;
+      height: 72px;
+      object-fit: contain;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.92);
+      padding: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.65);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+      position: relative;
+      z-index: 1;
+    }
+    header .title-block {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      position: relative;
+      z-index: 1;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.45rem, 2.9vw, 2.2rem);
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+      font-family: "Newsreader", Georgia, serif;
+    }
+    header .meta {
+      color: rgba(236, 243, 250, 0.95);
+      font-size: 14px;
+    }
+    .digest-nav {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .nav-btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13px;
+      color: #ffffff;
+      background: linear-gradient(120deg, var(--brand), var(--brand-strong));
+      border: 1px solid rgba(7, 38, 65, 0.45);
+      padding: 9px 13px;
+      border-radius: 10px;
+      box-shadow: 0 10px 20px rgba(10, 53, 89, 0.18);
+      transition: transform 120ms ease, box-shadow 120ms ease;
+    }
+    .nav-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 13px 26px rgba(10, 53, 89, 0.24);
+    }
+    .nav-btn.nav-home {
+      background: linear-gradient(120deg, #113a5d, #0d2f4b);
+    }
+    .nav-btn.nav-latest {
+      background: linear-gradient(120deg, #7c5c1d, #a97a22);
+      border-color: rgba(124, 92, 29, 0.5);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: minmax(280px, 1.12fr) minmax(0, 0.88fr);
+      gap: 18px;
+      margin-top: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border-radius: 16px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      box-shadow: 0 8px 30px rgba(13, 27, 42, 0.06);
+    }
+    .card h2 {
+      margin-top: 0;
+      font-size: 1.15rem;
+      color: var(--brand-strong);
+      letter-spacing: 0.2px;
+      font-family: "Newsreader", Georgia, serif;
+    }
+    .summary {
+      font-size: 15px;
+      color: var(--ink);
+    }
+    .visual-expand {
+      margin-top: 12px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--surface-alt);
+      overflow: hidden;
+    }
+    .visual-expand summary {
+      cursor: pointer;
+      list-style: none;
+      font-weight: 700;
+      color: var(--brand-strong);
+      font-size: 13px;
+      padding: 10px 12px;
+      border-bottom: 1px solid transparent;
+    }
+    .visual-expand[open] summary {
+      border-bottom-color: var(--line);
+      background: rgba(15, 76, 129, 0.06);
+    }
+    .visual-expand .visual-body {
+      padding: 10px;
+    }
+    .visual-expand img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      display: block;
+    }
+    .visual-expand p {
+      margin: 8px 0 0;
+      font-size: 12px;
+      color: var(--ink-soft);
+    }
+    .themes ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      color: var(--ink-soft);
+    }
+    .themes li {
+      background: var(--surface-alt);
+      border: 1px solid var(--line);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--brand-strong);
+    }
+    .section-title {
+      margin: 26px 0 12px;
+      font-size: 20px;
+      color: var(--ink);
+      font-family: "Newsreader", Georgia, serif;
+    }
+    .story-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+    }
+    .story {
+      background: var(--surface);
+      border-radius: 14px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      box-shadow: 0 5px 14px rgba(13, 27, 42, 0.04);
+    }
+    .story h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+    }
+    .story a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .story a:hover {
+      text-decoration: underline;
+    }
+    .story .meta {
+      font-size: 12px;
+      color: var(--ink-soft);
+      margin-bottom: 8px;
+    }
+    .story .why {
+      font-size: 13px;
+      color: var(--brand);
+      margin-bottom: 8px;
+    }
+    .story ul {
+      padding-left: 18px;
+      margin: 0;
+      color: var(--ink-soft);
+      font-size: 13px;
+    }
+    footer {
+      margin-top: 32px;
+      font-size: 12px;
+      color: var(--ink-soft);
+      text-align: center;
+    }
+    @media (max-width: 860px) {
+      .grid { grid-template-columns: 1fr; }
+      .page { padding: 20px 12px 42px; }
+      header { padding: 20px 16px; }
+    }
+    @media print {
+      body {
+        background: white;
+        color: var(--ink);
+      }
+      header {
+        background: white !important;
+        color: var(--ink) !important;
+        box-shadow: none;
+        border-bottom: 2px solid var(--ink);
+      }
+      .card,
+      .story {
+        box-shadow: none !important;
+        border: 1px solid #ccc !important;
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <img src="London_Lloyds_Market_News_Digest.png" alt="Lloyd's Market Digest logo" />
+      <div class="title-block">
+        <h1>Lloyd's Market Executive Digest</h1>
+        <div class="meta">2027-01-01 · Executive Briefing</div>
+      </div>
+    </header>
+
+    <nav class="digest-nav">
+      <a class="nav-btn nav-home" href="../index.html">Go Back to Home</a>
+      <a class="nav-btn nav-latest" href="digest_2027-01-01.html">Go to the Latest Digest</a>
+    </nav>
+
+    <div class="grid">
+      <section class="card">
+        <h2>Executive summary</h2>
+        <div class="summary">23 highlights selected for 2027-01-01. Sources include: newsnow.co.uk, www.artemis.bm, www.businessinsurance.com, www.insurancejournal.com, www.insurancetimes.co.uk.</div>
+        <details class="visual-expand">
+          <summary>View LinkedIn Visual Summary</summary>
+          <div class="visual-body">
+            <img src="{{ linkedin_image_src }}" alt="{{ linkedin_image_alt }}" />
+            <p>Generated from the same day's LinkedIn digest text.</p>
+          </div>
+        </details>
+      </section>
+      <section class="card themes">
+        <h2>Key themes</h2>
+        <ul>
+          <li>Lloyds</li>
+<li>Market News</li>
+<li>Reinsurance</li>
+<li>Catastrophe</li>
+<li>Commercial Insurance</li>
+<li>Global Market</li>
+        </ul>
+      </section>
+    </div>
+
+    <h2 class="section-title">Highlights</h2>
+    <div class="story-grid">
+      <article class="story"><h3><a href="https://www.artemis.bm/news/five-new-years-resolutions-for-the-catastrophe-bond-and-ils-market-in-2027/">Five New Year’s resolutions for the catastrophe bond and ILS market in 2027 - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 24.60</div><ul><li>Catastrophe bond issuance reached a record in 2026, with the outstanding market exceeding $70bn for the first time; alternative capital rose to more than $150bn, according to Aon.</li>
+<li>At the 1 January 2027 renewals, global property catastrophe reinsurance rates fell by 10–20%, brokers reported, while cat bond pricing cleared at the low end of or below initial guidance.</li>
+<li>The article recommends preserving key contract terms—including attachment points, hours clauses, event definitions and loss-creep protections—rather than focusing only on headline rates.</li>
+<li>It highlights renewed investor support for aggregate, multi-peril and frequency-exposed structures, and calls for pricing that reflects current and forward-looking exposure, including secondary perils.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/31/897659.htm">January Renewals Mark Return of a Reinsurance Buyers&#x27; Market</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 22.77</div><ul><li>Brokers described the 1 January reinsurance renewals as a buyers’ market, citing abundant capacity, strong reinsurer returns and a below-average Atlantic hurricane season that helped contain global insured losses.</li>
+<li>Reinsurance capital reached record levels: Aon reported $760bn globally at 30 September 2025, while Marsh Re estimated dedicated reinsurance capital grew 5% to $700bn during 2026, with 70% of that growth from alternative capital.</li>
+<li>Pricing softened across most areas, though outcomes varied by line, loss experience and programme. Gallagher Re said its Global Property Catastrophe Pricing Index fell by an average 17%, with risk-adjusted property-catastrophe pricing typically down 10% to 20%.</li>
+<li>Cedents used the more competitive conditions to seek improved terms and programme structures, including additional limits, frequency or aggregate cover; some banked renewal savings, while others used them to buy more protection.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/stone-ridge-mutual-ils-assets-surpass-7-82bn-cat-bond-fund-returns-12-41-interval-26/">Stone Ridge mutual ILS assets surpass $7.82bn. Cat bond fund returns 12.41%, Interval ~26% - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 19.52</div><ul><li>Stone Ridge’s mutual catastrophe bond and ILS funds had net assets of approximately $7.82bn at 31 October 2026, up from just over $6bn a year earlier.</li>
+<li>For the year to 31 October 2026, the High Yield Reinsurance Risk Premium Fund returned 12.41%; its five- and ten-year average annual returns were 11.29% and 6.84%, respectively. Its net assets reached $5.17bn, up more than 30.5% year on year.</li>
+<li>The Reinsurance Risk Premium Interval Fund returned 25.95% for the year to 31 October 2026, with five- and ten-year average annual returns of 25.6% and 9.56%. Its net assets reached over $1.71bn, almost 22% higher than a year earlier.</li>
+<li>Stone Ridge attributed positive performance to higher reinsurance premiums following losses from Hurricane Ian in 2022, tighter terms and conditions, relatively low catastrophe losses, and an Atlantic hurricane season in which the first hurricane formed later than in any year since 1905.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/perspectives/oip/why-the-operation-that-worked-at-50m-breaks-at-150m.htm">Why the Operation That Worked at $50M Breaks at $150M</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 17.69</div><ul><li>The article argues that specialty insurers’ margins may be constrained by workflows and cost structures that have not been reorganised as premium volumes grow. It says generalist teams can face bottlenecks as work increases and urgent submissions compete with less time-sensitive tasks.</li>
+<li>It identifies costs including staffing growth that tracks volume rather than value, slower onboarding where procedures are informal, rework caused by errors passing through policy stages, and submissions missed when processing capacity is exhausted.</li>
+<li>The article says repeated hiring can provide temporary capacity relief without changing the underlying workflow, leaving unit costs unchanged or higher and potentially limiting margin growth.</li>
+<li>It recommends separating administrative tasks from work requiring underwriting judgement, then using automation for rule-based, high-volume tasks such as document processing, data extraction, compliance checks and submission clearance.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/liquidity-and-market-independence-make-cat-bonds-a-key-pillar-for-portfolios-sage-advisory/">Liquidity and market independence make cat bonds a key pillar for portfolios: Sage Advisory - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 15.60</div><ul><li>A paper by Bob Smith of Sage Advisory Services says catastrophe bonds, represented by the Swiss Re Global Cat Bond Total Return Index, returned 10.3% annualised gross with reported volatility of 4.0% over the stated five-year period, and ranked highest on a risk-adjusted basis among six alternative-asset benchmarks.</li>
+<li>The paper reports that cat bonds fell 2.3% in 2022, then gained 19.69% in 2023, 17.2% in 2024 and 11.40% in 2025. It compares this with annualised gross returns of 10.5% for direct lending, 10.2% for broad private credit, about 15.8% for private equity, about 8.5% for hedge funds and about 1.8% for private real estate.</li>
+<li>Smith argues that cat-bond returns are driven by insured meteorological and seismic events, which he says are largely independent of economic and policy conditions. He contrasts this with the reported equity correlations of 0.81 for private equity and 0.84 for hedge funds, and a 0.88 cross-correlation between direct lending and broad private credit.</li>
+<li>The paper acknowledges that catastrophe events can cause sharp price declines or principal losses. It reports that the index fell about 10% at its first post-landfall pricing after Hurricane Ian but ended 2022 down 2.3%; Smith says peril diversification and disciplined position sizing are essential.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/us-casualty-concerns-drive-global-reinsurance-market-shift-as-alternative-capital-expands-gallagher-re/">US casualty concerns drive global reinsurance market shift as alternative capital expands: Gallagher Re - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 12.43</div><ul><li>Gallagher Re reports contrasting conditions at the January 2027 casualty renewals: continued deterioration in US loss experience weighed on reinsurer appetite, while stronger international results encouraged competition and additional capacity.</li>
+<li>Pricing varied by region and business line. US General Liability and Financial Lines quota share ceding commissions were largely unchanged; excess of loss outcomes were mixed, while Lloyd’s and EMEA excess of loss prices fell by up to double digits.</li>
+<li>Prior accident-year reserve development for other liability occurrence business totalled USD 14 billion across 2024 and 2025, easing from nearly USD 8 billion in 2024 to USD 6 billion in 2025. Ultimate loss ratios for accident years 2021–2025 converged to 69%–72%, but future profitability remains uncertain.</li>
+<li>Casualty sidecars and collateralised quota share arrangements gained traction, offering cedents additional risk-financing options, including for lower-margin, lower-volatility business lines.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/trump-signs-terrorism-risk-program-extension-through-2034/">Trump signs terrorism risk program extension through 2034 - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 12.22</div><ul><li>President Donald Trump signed a bipartisan bill extending the US federal terrorism insurance programme through 2034.</li>
+<li>The House of Representatives approved the extension on 8 December by 379 votes to 23; all opposing votes were cast by Republicans.</li>
+<li>Several insurance organisations welcomed the extension. Aon’s North America property and casualty leader called it an important step for businesses, insurers and the wider US economy.</li>
+<li>A separate bill reauthorised the Export-Import Bank through the end of 2031 and codified its authority to share risk with reinsurers, with limits of up to $1 billion per credit arrangement or $10 billion per year.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/property-cat-pricing-falls-up-to-20-retrocession-declines-15-at-jan-2027-renewal-howden/">Property cat pricing falls up to 20%, retrocession declines 15% at Jan 2027 renewal: Howden - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 11.43</div><ul><li>Howden estimated that risk-adjusted property catastrophe reinsurance pricing fell by 15–20% across North America and Europe at the January 2027 renewals; property retrocession pricing fell by about 15%.</li>
+<li>Howden attributed widespread reductions to record capital, strong earnings and continued investor appetite, with buyers also securing broader coverage, additional limits and more flexibility in programme design.</li>
+<li>The property catastrophe market was highly competitive, with buyers accessing more aggregate protection, lower-attaching covers and prepaid reinstatements. Asia Pacific also saw significant rate reductions.</li>
+<li>Howden described US casualty conditions as improving but uneven. Gross reserve additions fell from US$17 billion in 2024 to US$14 billion in 2025, while excess casualty and commercial auto remained under pressure.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/property-cat-reinsurance-pricing-falls-up-to-20-as-market-dynamics-shift-howden/">Property cat reinsurance pricing falls up to 20% as market dynamics shift: Howden - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 11.02</div><ul><li>Howden reported risk-adjusted property catastrophe reinsurance prices fell by 15–20% in North America and Europe at the 1 January 2027 renewals; Asia Pacific buyers also achieved significant reductions. The broker cited record capital, solid earnings and investor appetite amid a competitive market.</li>
+<li>Property retrocession rates fell by around 15%, while global direct and facultative reinsurance pricing declined by 17.5% on a risk-adjusted basis. Some cedents secured lower retentions or restructured programmes to obtain more cover without increasing costs.</li>
+<li>Howden described the US casualty market as improving but uneven. Gross reserve additions fell from USD 17 billion in 2024 to USD 14 billion in 2025, while IBNR ratios reached 30-year highs in key lines; London Market casualty renewals were down 12–14% on a risk-adjusted basis.</li>
+<li>Howden said specialty renewal outcomes reflected geopolitical instability, digital infrastructure investment and emerging AI-related cyber risks. It also reported renewed interest in collateralised quota shares and direct investment arrangements.</li></ul></article>
+<article class="story"><h3><a href="https://www.artemis.bm/news/a-landmark-year-for-ils-outlook-for-2027-constructive-on-more-than-just-growth-pennay-aon/">A landmark year for ILS. Outlook for 2027 constructive, on more than just growth: Pennay, Aon - Artemis.bm</a></h3><div class="meta">Source: www.artemis.bm · Score: 10.98</div><ul><li>Aon estimated that third-party reinsurance capital exceeded $150 billion for the first time in the fourth quarter of 2026; catastrophe bonds and sidecars were key contributors.</li>
+<li>Catastrophe bond and sidecar markets recorded unprecedented growth in 2026, with industry returns supported largely by an inactive claims environment. Sidecar capital reached a record $25 billion at 30 September, according to Aon Securities.</li>
+<li>Aon expects a constructive first-quarter 2027 catastrophe bond issuance environment, supported by investor demand and returning maturity proceeds. It cautioned that investors may need to adjust margin expectations: more than 86% of outstanding bonds were marked above par, according to Aon Securities.</li>
+<li>Aon said sustained growth in third-party capital will depend on new risk supply, a broader client base and diversification. It expects ILS to become more integrated into insurers’ and reinsurers’ risk-transfer and capital-management decisions, while investors maintain disciplined underwriting as margins decrease.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/facultative-renewal-outcomes-diverge-across-us-and-international-markets-marsh-re/">Facultative renewal outcomes diverge across US and international markets: Marsh Re - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 10.60</div><ul><li>Marsh Re’s January 2027 report expects US property facultative rates to fall by 10%–20% in 2027; London pricing had led the softening, down around 20%–30% for 2026. US excess and surplus lines, including MGA-originated business, are expected to be particularly competitive, with continued pressure on terms and sub-limits.</li>
+<li>US casualty rates are increasing, despite softer capacity elsewhere. Auto capacity remains constrained and appetite for general liability limited; Marsh Re also reported a mismatch between reinsurers’ target sectors and the current business pipeline.</li>
+<li>Facultative purchasing across financial lines and cyber has increased by 35%. D&amp;O and financial institutions are described as soft or flat, while cyber placements face complications over business interruption exposure and war exclusions; possible cyber rate firming in Q1 2027 is an outlook, not a confirmed trend.</li>
+<li>International property facultative rates are down 10%–20% on average, with capacity meaningfully oversubscribed. Softer pricing is allowing some coverage to return, including cyber clauses and, in some cases, terrorism and sabotage, riot and civil commotion cover.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/cyber-reinsurance-demand-increases-as-ai-risks-continue-to-evolve-aon/">Cyber reinsurance demand increases as AI risks continue to evolve: Aon - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 10.02</div><ul><li>Aon reported increased demand for cyber reinsurance at the January 2027 renewal, with total limits purchased rising by a low double-digit percentage as insurers sought additional protection.</li>
+<li>Capacity remained sufficient to meet demand. Excess-of-loss rates fell by an average of 10% to 20%, while pro-rata ceding commissions were broadly stable or rose by up to 1.5 percentage points.</li>
+<li>Insurers gave greater attention to policy wording, including exclusions for critical infrastructure failure and cyber war, and explicit provisions for AI-related exposures.</li>
+<li>Aon said uncertainty about AI-enabled threats and potential losses remains a concern. It has developed cyber catastrophe models to help insurers assess exposures and inform reinsurance decisions.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/houthis-warn-more-saudi-ports-could-be-hit/">Houthis warn more Saudi ports could be hit - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 9.30</div><ul><li>Yemen’s Iran-backed Houthis called for the immediate evacuation of all Saudi ports on the Red Sea.</li>
+<li>The Houthi-run Humanitarian Operations Coordination Center said the death toll from what it described as a Saudi airstrike on the Red Sea port city of Mocha had risen to 37; a Houthi spokesperson said the toll could rise further.</li>
+<li>The excerpt lacks further detail on the warning or any impact on port operations.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/global-industrial-supplies-firm-faces-127m-hit-from-cyberattack/">Global industrial supplies firm faces $127M hit from cyberattack - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 9.23</div><ul><li>A cyberattack disrupted RS Group plc’s operations across Europe, the Middle East, Africa and Asia-Pacific.</li>
+<li>The London-based industrial supplies distributor said the attack could reduce sales by up to £100 million ($127 million).</li>
+<li>RS Group temporarily took e-commerce sites offline in affected regions and said it would restore services in phases over the coming weeks.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/shipowners-scramble-to-replace-coverage-for-lng-cargo/">Shipowners scramble to replace coverage for LNG cargo - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 9.02</div><ul><li>Shipowners transporting Russian liquefied natural gas are seeking replacement insurance ahead of Britain’s expanded maritime services ban, due to take effect on 1 January 2027.</li>
+<li>The insurance uncertainty adds to logistical challenges for Russia’s Novatek PJSC as it seeks alternative buyers before the European Union’s import ban.</li>
+<li>The excerpt provides no further details on the coverage being replaced or the shipowners involved.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2026/12/31/897612.htm">Australia&#x27;s Woolworths Loses $647M in Sales to Cyberattacks, Recovery Underway</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 8.60</div><ul><li>Woolworths said cyberattacks caused about A$1 billion in lost sales between 8 and 30 December; about A$860 million of the impact was attributed to its Australian Food segment.</li>
+<li>The supermarket chain said hackers had accessed data belonging to 14 million customers. It shut online shopping and loyalty services after further suspected intrusions.</li>
+<li>Woolworths expects core retail systems to be operational by the end of January, while broader systems are expected to be fully restored during its fiscal third quarter. The company warned that recovery timelines could slip if new issues emerge.</li>
+<li>Woolworths said it would report the first-half financial impact by its February results; the second-half impact will depend partly on systems recovery and customers returning.</li></ul></article>
+<article class="story"><h3><a href="https://www.businessinsurance.com/darag-completes-danish-portfolio-transfer/">Darag completes Danish portfolio transfer - Business Insurance</a></h3><div class="meta">Source: www.businessinsurance.com · Score: 8.55</div><ul><li>Darag Deutschland AG completed the legal transfer of Domus Forsikring AS’ Danish change-of-ownership and building damage insurance portfolio.</li>
+<li>The companies signed the portfolio transfer agreement in August 2026.</li></ul></article>
+<article class="story"><h3><a href="http://newsnow.co.uk/h/World+News/Asia/Kashmir">Kashmir</a></h3><div class="meta">Source: newsnow.co.uk · Score: 8.05</div><ul><li>The article says the 2024 elections resulted in the National Conference forming a government led by Chief Minister Omar Abdullah; significant powers remain with the Lieutenant Governor.</li>
+<li>It reports that restoring full statehood is a central demand among local political parties and residents.</li>
+<li>The article says winter destinations have reported strong visitor numbers and the government is investing in tourism infrastructure.</li>
+<li>It describes Kashmir’s dispute as dating to the 1947 partition and notes that UN Security Council resolutions in 1948 and 1949 called for a plebiscite that has not taken place.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancetimes.co.uk/news/insurance-times-review-of-the-year-q3-and-q4-2026/1460672.article">Insurance Times Review of the Year – Q3 and Q4 2026</a></h3><div class="meta">Source: www.insurancetimes.co.uk · Score: 7.75</div><ul><li>Aviva said it was exploring how AI could improve productivity and shape future workforce needs, including plans for a virtual assistant and an AI-enabled claims agent. Jason Storah said the insurer was not making definitive assumptions about job losses.</li>
+<li>Lloyd’s International Risk Solutions broker Julia Majchrzak won Love Island 2026 with Lorenzo Alessi after a public vote; they shared the £50,000 prize.</li>
+<li>PIB Group appointed David Martin as chief executive, with him due to take up the role in early 2027. He joined from Aviva and has more than 30 years’ insurance experience, including senior roles at Zurich.</li>
+<li>After Martin’s departure, Aviva appointed Ann Owen managing director of UK commercial and Aviva Private Clients, and Kate Wells managing director of Aviva Private Clients, reporting to Owen.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/international/2027/01/">International &amp; Reinsurance News Archives - Insurance Journal</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 5.52</div><ul><li>Skip to content MyNewMarkets.</li></ul></article>
+<article class="story"><h3><a href="https://www.insurancejournal.com/news/national/2026/12/31/897627.htm">Trump Signs Federal Terrorism Insurance Backstop Bill Into Law</a></h3><div class="meta">Source: www.insurancejournal.com · Score: 4.63</div><ul><li>President Donald Trump signed legislation extending the federal Terrorism Risk Insurance Program through 2034; it had been due to expire at the end of 2027.</li>
+<li>The House passed the measure earlier this month, following unanimous-consent approval in the Senate on 28 September.</li>
+<li>The programme is a public-private backstop that allows private insurers to cover terrorism risk, with federal support for extreme catastrophic losses. It applies when the Treasury Secretary certifies an act of terrorism and losses reach a threshold, and includes insurer deductibles and copayments.</li>
+<li>The reauthorisation came a year before the programme’s scheduled expiry. The article says insurers and policyholders were already negotiating policies beyond 2027, and that construction and development rely on terrorism cover to obtain financing.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/am-best-places-lion-res-credit-ratings-under-review-with-developing-implications/">AM Best places Lion Re’s credit ratings under review with developing implications - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 4.07</div><ul><li>AM Best placed Lion Reinsurance Company Limited’s Financial Strength Rating of A (Excellent) and Long-Term Issuer Credit Rating of “a” (Excellent) under review with developing implications.</li>
+<li>The action follows Chubb’s agreement to acquire ASSA Compañía Tenedora, S.A., the insurance business of Grupo ASSA, for approximately $1.2 billion in cash. The proposed deal would indirectly change control of Lion Re, which is part of the ASSA insurance group.</li>
+<li>The transaction is expected to close in 2027, subject to regulatory approvals and customary closing conditions. Grupo ASSA will retain its other investments and continue operating.</li>
+<li>AM Best said the review reflects uncertainty about how the proposed ownership change could affect Lion Re’s financial position and operations; its ratings will remain under review while it assesses the impact.</li></ul></article>
+<article class="story"><h3><a href="https://www.reinsurancene.ws/aegist-specialty-establishes-presence-in-difc/">Aegist Specialty establishes presence in DIFC - Reinsurance News</a></h3><div class="meta">Source: www.reinsurancene.ws · Score: 3.73</div><ul><li>Aegist Specialty has established a presence in the Dubai International Financial Centre (DIFC), operating from both France and the DIFC.</li>
+<li>The Paris-based platform provides specialty reinsurance underwriting across facultative and treaty, focusing on Europe, the Middle East and Africa.</li>
+<li>Aegist Specialty said the move marks a milestone in its international expansion and reflects its long-term commitment to the region.</li>
+<li>Other firms mentioned as establishing a DIFC presence this year include Tokio Marine HCC International, RB Jones Global, Allied World and DAC Beachcroft.</li></ul></article>
+    </div>
+
+    <footer>Generated 2027-01-01T08:09:45Z. Daily digest of public sources; links included for attribution.</footer>
+  </div>
+</body>
+</html>
